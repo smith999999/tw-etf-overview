@@ -1,114 +1,114 @@
 {
-  "updateTime": "2026-11-27T18:21:56.611870",
+  "updateTime": "2026-11-30T21:36:07.087796",
   "data": {
     "0050": [
       {
         "symbol": "2330",
         "name": "台積電",
-        "weight": 59.81,
-        "shares": 675220,
-        "weightChange": 0.55,
-        "sharesChange": 1274,
-        "sharesChangePercent": 0.19,
+        "weight": 59.67,
+        "shares": 675985,
+        "weightChange": -0.14,
+        "sharesChange": 765,
+        "sharesChangePercent": 0.11,
         "isNew": false,
         "todayChange": NaN
       },
       {
         "symbol": "2454",
         "name": "聯發科",
-        "weight": 6.08,
-        "shares": 40635,
-        "weightChange": -0.08,
-        "sharesChange": 83,
-        "sharesChangePercent": 0.2,
+        "weight": 6.3,
+        "shares": 40712,
+        "weightChange": 0.22,
+        "sharesChange": 77,
+        "sharesChangePercent": 0.19,
         "isNew": false,
         "todayChange": NaN
       },
       {
         "symbol": "2317",
         "name": "鴻海",
-        "weight": 3.0,
-        "shares": 337214,
-        "weightChange": 0.01,
-        "sharesChange": 689,
-        "sharesChangePercent": 0.2,
+        "weight": 2.97,
+        "shares": 337647,
+        "weightChange": -0.03,
+        "sharesChange": 433,
+        "sharesChangePercent": 0.13,
         "isNew": false,
         "todayChange": NaN
       },
       {
         "symbol": "2308",
         "name": "台達電",
-        "weight": 2.44,
-        "shares": 53314,
-        "weightChange": 0.0,
-        "sharesChange": 109,
-        "sharesChangePercent": 0.2,
+        "weight": 2.41,
+        "shares": 53383,
+        "weightChange": -0.03,
+        "sharesChange": 69,
+        "sharesChangePercent": 0.13,
         "isNew": false,
         "todayChange": NaN
       },
       {
         "symbol": "3711",
         "name": "日月光投控",
-        "weight": 1.91,
-        "shares": 91633,
-        "weightChange": -0.01,
-        "sharesChange": 187,
-        "sharesChangePercent": 0.2,
-        "isNew": false,
-        "todayChange": NaN
-      },
-      {
-        "symbol": "2891",
-        "name": "中信金",
-        "weight": 1.37,
-        "shares": 488651,
-        "weightChange": -0.01,
-        "sharesChange": 997,
-        "sharesChangePercent": 0.2,
+        "weight": 2.0,
+        "shares": 91751,
+        "weightChange": 0.09,
+        "sharesChange": 118,
+        "sharesChangePercent": 0.13,
         "isNew": false,
         "todayChange": NaN
       },
       {
         "symbol": "1303",
         "name": "南亞",
-        "weight": 1.33,
-        "shares": 136085,
-        "weightChange": -0.03,
-        "sharesChange": 278,
-        "sharesChangePercent": 0.2,
+        "weight": 1.37,
+        "shares": 136260,
+        "weightChange": 0.04,
+        "sharesChange": 175,
+        "sharesChangePercent": 0.13,
+        "isNew": false,
+        "todayChange": NaN
+      },
+      {
+        "symbol": "2891",
+        "name": "中信金",
+        "weight": 1.3,
+        "shares": 489279,
+        "weightChange": -0.07,
+        "sharesChange": 628,
+        "sharesChangePercent": 0.13,
         "isNew": false,
         "todayChange": NaN
       },
       {
         "symbol": "2881",
         "name": "富邦金",
-        "weight": 1.31,
-        "shares": 230409,
-        "weightChange": 0.0,
-        "sharesChange": 471,
-        "sharesChangePercent": 0.2,
+        "weight": 1.26,
+        "shares": 230705,
+        "weightChange": -0.05,
+        "sharesChange": 296,
+        "sharesChangePercent": 0.13,
         "isNew": false,
         "todayChange": NaN
       },
       {
         "symbol": "2383",
         "name": "台光電",
-        "weight": 1.17,
-        "shares": 8018,
-        "weightChange": -0.03,
-        "sharesChange": 16,
-        "sharesChangePercent": 0.2,
+        "weight": 1.23,
+        "shares": 8029,
+        "weightChange": 0.06,
+        "sharesChange": 11,
+        "sharesChangePercent": 0.14,
         "isNew": false,
         "todayChange": NaN
       },
       {
         "symbol": "2303",
         "name": "聯電",
-        "weight": 1.15,
-        "shares": 322116,
-        "weightChange": -0.02,
-        "sharesChange": 658,
-        "sharesChangePercent": 0.2,
+        "weight": 1.14,
+        "shares": 322530,
+        "weightChange": -0.01,
+        "sharesChange": 414,
+        "sharesChangePercent": 0.13,
         "isNew": false,
         "todayChange": NaN
       }
@@ -117,99 +117,99 @@
       {
         "symbol": "2330",
         "name": "台積電",
-        "weight": 59.82,
-        "shares": 112574,
-        "weightChange": 0.56,
-        "sharesChange": 117,
-        "sharesChangePercent": 0.1,
+        "weight": 59.69,
+        "shares": 112603,
+        "weightChange": -0.13,
+        "sharesChange": 29,
+        "sharesChangePercent": 0.03,
         "isNew": false,
         "todayChange": NaN
       },
       {
         "symbol": "2454",
         "name": "聯發科",
-        "weight": 6.09,
-        "shares": 6791,
-        "weightChange": -0.09,
-        "sharesChange": 7,
-        "sharesChangePercent": 0.1,
+        "weight": 6.31,
+        "shares": 6793,
+        "weightChange": 0.22,
+        "sharesChange": 2,
+        "sharesChangePercent": 0.03,
         "isNew": false,
         "todayChange": NaN
       },
       {
         "symbol": "2317",
         "name": "鴻海",
-        "weight": 3.01,
-        "shares": 56328,
-        "weightChange": 0.02,
-        "sharesChange": 59,
-        "sharesChangePercent": 0.1,
+        "weight": 2.98,
+        "shares": 56342,
+        "weightChange": -0.03,
+        "sharesChange": 14,
+        "sharesChangePercent": 0.02,
         "isNew": false,
         "todayChange": NaN
       },
       {
         "symbol": "2308",
         "name": "台達電",
-        "weight": 2.44,
-        "shares": 8907,
-        "weightChange": -0.01,
-        "sharesChange": 9,
-        "sharesChangePercent": 0.1,
+        "weight": 2.41,
+        "shares": 8909,
+        "weightChange": -0.03,
+        "sharesChange": 2,
+        "sharesChangePercent": 0.02,
         "isNew": false,
         "todayChange": NaN
       },
       {
         "symbol": "3711",
         "name": "日月光投控",
-        "weight": 1.92,
-        "shares": 15305,
-        "weightChange": 0.0,
-        "sharesChange": 16,
-        "sharesChangePercent": 0.1,
-        "isNew": false,
-        "todayChange": NaN
-      },
-      {
-        "symbol": "2891",
-        "name": "中信金",
-        "weight": 1.37,
-        "shares": 81610,
-        "weightChange": -0.01,
-        "sharesChange": 84,
-        "sharesChangePercent": 0.1,
+        "weight": 2.0,
+        "shares": 15309,
+        "weightChange": 0.08,
+        "sharesChange": 4,
+        "sharesChangePercent": 0.03,
         "isNew": false,
         "todayChange": NaN
       },
       {
         "symbol": "1303",
         "name": "南亞",
-        "weight": 1.33,
-        "shares": 22723,
-        "weightChange": -0.03,
-        "sharesChange": 24,
-        "sharesChangePercent": 0.11,
+        "weight": 1.37,
+        "shares": 22728,
+        "weightChange": 0.04,
+        "sharesChange": 5,
+        "sharesChangePercent": 0.02,
+        "isNew": false,
+        "todayChange": NaN
+      },
+      {
+        "symbol": "2891",
+        "name": "中信金",
+        "weight": 1.31,
+        "shares": 81630,
+        "weightChange": -0.06,
+        "sharesChange": 20,
+        "sharesChangePercent": 0.02,
         "isNew": false,
         "todayChange": NaN
       },
       {
         "symbol": "2881",
         "name": "富邦金",
-        "weight": 1.31,
-        "shares": 38475,
-        "weightChange": 0.0,
-        "sharesChange": 39,
-        "sharesChangePercent": 0.1,
+        "weight": 1.26,
+        "shares": 38485,
+        "weightChange": -0.05,
+        "sharesChange": 10,
+        "sharesChangePercent": 0.03,
         "isNew": false,
         "todayChange": NaN
       },
       {
         "symbol": "2383",
         "name": "台光電",
-        "weight": 1.18,
+        "weight": 1.24,
         "shares": 1341,
-        "weightChange": -0.02,
-        "sharesChange": 2,
-        "sharesChangePercent": 0.15,
+        "weightChange": 0.06,
+        "sharesChange": 0,
+        "sharesChangePercent": 0.0,
         "isNew": false,
         "todayChange": NaN
       },
@@ -217,10 +217,10 @@
         "symbol": "2303",
         "name": "聯電",
         "weight": 1.15,
-        "shares": 53808,
-        "weightChange": -0.02,
-        "sharesChange": 56,
-        "sharesChangePercent": 0.1,
+        "shares": 53821,
+        "weightChange": 0.0,
+        "sharesChange": 13,
+        "sharesChangePercent": 0.02,
         "isNew": false,
         "todayChange": NaN
       }
@@ -229,9 +229,9 @@
       {
         "symbol": "2379",
         "name": "瑞昱",
-        "weight": 3.96,
+        "weight": 3.7,
         "shares": 157,
-        "weightChange": 0.14,
+        "weightChange": -0.26,
         "sharesChange": 0,
         "sharesChangePercent": 0.0,
         "isNew": false,
@@ -240,9 +240,20 @@
       {
         "symbol": "3661",
         "name": "世芯-KY",
-        "weight": 3.19,
+        "weight": 3.36,
         "shares": 26,
-        "weightChange": -0.11,
+        "weightChange": 0.17,
+        "sharesChange": 0,
+        "sharesChangePercent": 0.0,
+        "isNew": false,
+        "todayChange": NaN
+      },
+      {
+        "symbol": "3481",
+        "name": "群創",
+        "weight": 2.68,
+        "shares": 2361,
+        "weightChange": 0.12,
         "sharesChange": 0,
         "sharesChangePercent": 0.0,
         "isNew": false,
@@ -251,9 +262,9 @@
       {
         "symbol": "3034",
         "name": "聯詠",
-        "weight": 2.71,
+        "weight": 2.68,
         "shares": 183,
-        "weightChange": -0.01,
+        "weightChange": -0.03,
         "sharesChange": 0,
         "sharesChangePercent": 0.0,
         "isNew": false,
@@ -271,44 +282,11 @@
         "todayChange": NaN
       },
       {
-        "symbol": "3481",
-        "name": "群創",
-        "weight": 2.56,
-        "shares": 2361,
-        "weightChange": -0.02,
-        "sharesChange": 0,
-        "sharesChangePercent": 0.0,
-        "isNew": false,
-        "todayChange": NaN
-      },
-      {
         "symbol": "1326",
         "name": "台化",
-        "weight": 2.24,
+        "weight": 2.26,
         "shares": 1078,
-        "weightChange": -0.02,
-        "sharesChange": 0,
-        "sharesChangePercent": 0.0,
-        "isNew": false,
-        "todayChange": NaN
-      },
-      {
-        "symbol": "3044",
-        "name": "健鼎",
-        "weight": 2.16,
-        "shares": 133,
-        "weightChange": -0.06,
-        "sharesChange": 0,
-        "sharesChangePercent": 0.0,
-        "isNew": false,
-        "todayChange": NaN
-      },
-      {
-        "symbol": "2801",
-        "name": "彰銀",
-        "weight": 2.13,
-        "shares": 2495,
-        "weightChange": 0.0,
+        "weightChange": 0.02,
         "sharesChange": 0,
         "sharesChangePercent": 0.0,
         "isNew": false,
@@ -317,23 +295,45 @@
       {
         "symbol": "2313",
         "name": "華通",
-        "weight": 2.07,
+        "weight": 2.18,
         "shares": 335,
-        "weightChange": null,
-        "sharesChange": null,
-        "sharesChangePercent": null,
-        "isNew": true,
+        "weightChange": 0.11,
+        "sharesChange": 0,
+        "sharesChangePercent": 0.0,
+        "isNew": false,
+        "todayChange": NaN
+      },
+      {
+        "symbol": "3044",
+        "name": "健鼎",
+        "weight": 2.18,
+        "shares": 133,
+        "weightChange": 0.02,
+        "sharesChange": 0,
+        "sharesChangePercent": 0.0,
+        "isNew": false,
         "todayChange": NaN
       },
       {
         "symbol": "5876",
         "name": "上海商銀",
-        "weight": 2.05,
+        "weight": 2.1,
         "shares": 1234,
-        "weightChange": 0.01,
+        "weightChange": 0.05,
         "sharesChange": 0,
         "sharesChangePercent": 0.0,
         "isNew": false,
+        "todayChange": NaN
+      },
+      {
+        "symbol": "2002",
+        "name": "中鋼",
+        "weight": 2.09,
+        "shares": 3533,
+        "weightChange": null,
+        "sharesChange": null,
+        "sharesChangePercent": null,
+        "isNew": true,
         "todayChange": NaN
       }
     ],
@@ -341,9 +341,9 @@
       {
         "symbol": "2330",
         "name": "台積電",
-        "weight": 67.45,
+        "weight": 67.03,
         "shares": 45095,
-        "weightChange": 0.44,
+        "weightChange": -0.42,
         "sharesChange": 0,
         "sharesChangePercent": 0.0,
         "isNew": false,
@@ -352,9 +352,9 @@
       {
         "symbol": "2454",
         "name": "聯發科",
-        "weight": 6.88,
+        "weight": 7.09,
         "shares": 2723,
-        "weightChange": -0.11,
+        "weightChange": 0.21,
         "sharesChange": 0,
         "sharesChangePercent": 0.0,
         "isNew": false,
@@ -363,9 +363,9 @@
       {
         "symbol": "2317",
         "name": "鴻海",
-        "weight": 3.39,
+        "weight": 3.35,
         "shares": 22587,
-        "weightChange": 0.0,
+        "weightChange": -0.04,
         "sharesChange": 0,
         "sharesChangePercent": 0.0,
         "isNew": false,
@@ -374,9 +374,9 @@
       {
         "symbol": "3711",
         "name": "日月光投控",
-        "weight": 2.16,
+        "weight": 2.25,
         "shares": 6137,
-        "weightChange": -0.01,
+        "weightChange": 0.09,
         "sharesChange": 0,
         "sharesChangePercent": 0.0,
         "isNew": false,
@@ -385,9 +385,9 @@
       {
         "symbol": "2383",
         "name": "台光電",
-        "weight": 1.33,
+        "weight": 1.39,
         "shares": 538,
-        "weightChange": -0.03,
+        "weightChange": 0.06,
         "sharesChange": 0,
         "sharesChangePercent": 0.0,
         "isNew": false,
@@ -396,9 +396,9 @@
       {
         "symbol": "2303",
         "name": "聯電",
-        "weight": 1.3,
+        "weight": 1.29,
         "shares": 21577,
-        "weightChange": -0.03,
+        "weightChange": -0.01,
         "sharesChange": 0,
         "sharesChangePercent": 0.0,
         "isNew": false,
@@ -407,9 +407,9 @@
       {
         "symbol": "3017",
         "name": "奇鋐",
-        "weight": 1.14,
+        "weight": 1.17,
         "shares": 592,
-        "weightChange": -0.01,
+        "weightChange": 0.03,
         "sharesChange": 0,
         "sharesChangePercent": 0.0,
         "isNew": false,
@@ -418,9 +418,9 @@
       {
         "symbol": "3037",
         "name": "欣興",
-        "weight": 1.08,
+        "weight": 1.13,
         "shares": 2439,
-        "weightChange": -0.01,
+        "weightChange": 0.05,
         "sharesChange": 0,
         "sharesChangePercent": 0.0,
         "isNew": false,
@@ -429,9 +429,9 @@
       {
         "symbol": "2382",
         "name": "廣達",
-        "weight": 0.93,
+        "weight": 0.88,
         "shares": 4889,
-        "weightChange": -0.02,
+        "weightChange": -0.05,
         "sharesChange": 0,
         "sharesChangePercent": 0.0,
         "isNew": false,
@@ -440,12 +440,12 @@
       {
         "symbol": "2327",
         "name": "國巨*",
-        "weight": 0.69,
+        "weight": 0.71,
         "shares": 2912,
-        "weightChange": null,
-        "sharesChange": null,
-        "sharesChangePercent": null,
-        "isNew": true,
+        "weightChange": 0.02,
+        "sharesChange": 0,
+        "sharesChangePercent": 0.0,
+        "isNew": false,
         "todayChange": NaN
       }
     ],
@@ -453,66 +453,66 @@
       {
         "symbol": "1303",
         "name": "南亞",
-        "weight": 9.16,
-        "shares": 279693,
-        "weightChange": -0.04,
-        "sharesChange": 63,
-        "sharesChangePercent": 0.02,
-        "isNew": false,
-        "todayChange": NaN
-      },
-      {
-        "symbol": "2891",
-        "name": "中信金",
-        "weight": 4.46,
-        "shares": 476849,
-        "weightChange": 0.03,
-        "sharesChange": 107,
-        "sharesChangePercent": 0.02,
+        "weight": 9.54,
+        "shares": 279924,
+        "weightChange": 0.38,
+        "sharesChange": 231,
+        "sharesChangePercent": 0.08,
         "isNew": false,
         "todayChange": NaN
       },
       {
         "symbol": "2880",
         "name": "華南金",
-        "weight": 4.41,
-        "shares": 769946,
-        "weightChange": -0.18,
-        "sharesChange": 171,
-        "sharesChangePercent": 0.02,
+        "weight": 4.59,
+        "shares": 770581,
+        "weightChange": 0.18,
+        "sharesChange": 635,
+        "sharesChangePercent": 0.08,
+        "isNew": false,
+        "todayChange": NaN
+      },
+      {
+        "symbol": "2891",
+        "name": "中信金",
+        "weight": 4.32,
+        "shares": 477247,
+        "weightChange": -0.14,
+        "sharesChange": 398,
+        "sharesChangePercent": 0.08,
         "isNew": false,
         "todayChange": NaN
       },
       {
         "symbol": "2357",
         "name": "華碩",
-        "weight": 4.08,
-        "shares": 37617,
-        "weightChange": 0.03,
-        "sharesChange": 9,
-        "sharesChangePercent": 0.02,
+        "weight": 4.05,
+        "shares": 37649,
+        "weightChange": -0.03,
+        "sharesChange": 32,
+        "sharesChangePercent": 0.09,
         "isNew": false,
         "todayChange": NaN
       },
       {
         "symbol": "2890",
         "name": "永豐金",
-        "weight": 3.94,
-        "shares": 827124,
-        "weightChange": -0.02,
-        "sharesChange": 257,
-        "sharesChangePercent": 0.03,
+        "weight": 3.83,
+        "shares": 827714,
+        "weightChange": -0.11,
+        "sharesChange": 590,
+        "sharesChangePercent": 0.07,
         "isNew": false,
         "todayChange": NaN
       },
       {
         "symbol": "2886",
         "name": "兆豐金",
-        "weight": 3.79,
-        "shares": 593290,
-        "weightChange": -0.07,
-        "sharesChange": 133,
-        "sharesChangePercent": 0.02,
+        "weight": 3.74,
+        "shares": 593784,
+        "weightChange": -0.05,
+        "sharesChange": 494,
+        "sharesChangePercent": 0.08,
         "isNew": false,
         "todayChange": NaN
       },
@@ -520,43 +520,43 @@
         "symbol": "3231",
         "name": "緯創",
         "weight": 3.74,
-        "shares": 169908,
-        "weightChange": -0.09,
-        "sharesChange": 37,
-        "sharesChangePercent": 0.02,
+        "shares": 170050,
+        "weightChange": 0.0,
+        "sharesChange": 142,
+        "sharesChangePercent": 0.08,
         "isNew": false,
         "todayChange": NaN
       },
       {
         "symbol": "2603",
         "name": "長榮",
-        "weight": 3.61,
-        "shares": 106686,
-        "weightChange": -0.04,
-        "sharesChange": 24,
-        "sharesChangePercent": 0.02,
+        "weight": 3.58,
+        "shares": 106776,
+        "weightChange": -0.03,
+        "sharesChange": 90,
+        "sharesChangePercent": 0.08,
         "isNew": false,
         "todayChange": NaN
       },
       {
         "symbol": "2382",
         "name": "廣達",
-        "weight": 3.48,
-        "shares": 92078,
-        "weightChange": -0.01,
-        "sharesChange": 21,
-        "sharesChangePercent": 0.02,
+        "weight": 3.36,
+        "shares": 92154,
+        "weightChange": -0.12,
+        "sharesChange": 76,
+        "sharesChangePercent": 0.08,
         "isNew": false,
         "todayChange": NaN
       },
       {
         "symbol": "2408",
         "name": "南亞科",
-        "weight": 3.03,
-        "shares": 72488,
-        "weightChange": 0.04,
-        "sharesChange": 17,
-        "sharesChangePercent": 0.02,
+        "weight": 3.23,
+        "shares": 72549,
+        "weightChange": 0.2,
+        "sharesChange": 61,
+        "sharesChangePercent": 0.08,
         "isNew": false,
         "todayChange": NaN
       }
@@ -565,20 +565,20 @@
       {
         "symbol": "2891",
         "name": "中信金",
-        "weight": 10.45,
-        "shares": 900711,
-        "weightChange": -0.09,
-        "sharesChange": -15538,
-        "sharesChangePercent": -1.7,
+        "weight": 9.98,
+        "shares": 882525,
+        "weightChange": -0.47,
+        "sharesChange": -18186,
+        "sharesChangePercent": -2.02,
         "isNew": false,
         "todayChange": NaN
       },
       {
         "symbol": "2382",
         "name": "廣達",
-        "weight": 8.59,
+        "weight": 8.37,
         "shares": 183496,
-        "weightChange": -0.02,
+        "weightChange": -0.22,
         "sharesChange": 0,
         "sharesChangePercent": 0.0,
         "isNew": false,
@@ -587,88 +587,88 @@
       {
         "symbol": "2412",
         "name": "中華電",
-        "weight": 5.42,
-        "shares": 194469,
-        "weightChange": 0.64,
-        "sharesChange": 22466,
-        "sharesChangePercent": 13.06,
+        "weight": 5.9,
+        "shares": 217487,
+        "weightChange": 0.48,
+        "sharesChange": 23018,
+        "sharesChangePercent": 11.84,
         "isNew": false,
         "todayChange": NaN
       },
       {
         "symbol": "2357",
         "name": "華碩",
-        "weight": 5.05,
-        "shares": 37529,
-        "weightChange": -0.09,
-        "sharesChange": -978,
-        "sharesChangePercent": -2.54,
+        "weight": 4.89,
+        "shares": 36388,
+        "weightChange": -0.16,
+        "sharesChange": -1141,
+        "sharesChangePercent": -3.04,
         "isNew": false,
         "todayChange": NaN
       },
       {
         "symbol": "2882",
         "name": "國泰金",
-        "weight": 5.02,
-        "shares": 292189,
-        "weightChange": -0.45,
-        "sharesChange": -21147,
-        "sharesChangePercent": -6.75,
-        "isNew": false,
-        "todayChange": NaN
-      },
-      {
-        "symbol": "2886",
-        "name": "兆豐金",
-        "weight": 3.98,
-        "shares": 501663,
-        "weightChange": 0.22,
-        "sharesChange": 34767,
-        "sharesChangePercent": 7.45,
+        "weight": 4.64,
+        "shares": 270350,
+        "weightChange": -0.38,
+        "sharesChange": -21839,
+        "sharesChangePercent": -7.47,
         "isNew": false,
         "todayChange": NaN
       },
       {
         "symbol": "2303",
         "name": "聯電",
-        "weight": 3.9,
-        "shares": 264400,
+        "weight": 4.3,
+        "shares": 285352,
+        "weightChange": 0.4,
+        "sharesChange": 20952,
+        "sharesChangePercent": 7.92,
+        "isNew": false,
+        "todayChange": NaN
+      },
+      {
+        "symbol": "2886",
+        "name": "兆豐金",
+        "weight": 4.25,
+        "shares": 539941,
         "weightChange": 0.27,
-        "sharesChange": 19839,
-        "sharesChangePercent": 8.11,
-        "isNew": false,
-        "todayChange": NaN
-      },
-      {
-        "symbol": "2887",
-        "name": "台新新光金",
-        "weight": 3.29,
-        "shares": 563111,
-        "weightChange": -0.14,
-        "sharesChange": -18906,
-        "sharesChangePercent": -3.25,
-        "isNew": false,
-        "todayChange": NaN
-      },
-      {
-        "symbol": "3045",
-        "name": "台灣大",
-        "weight": 3.28,
-        "shares": 157449,
-        "weightChange": 0.05,
-        "sharesChange": 2072,
-        "sharesChangePercent": 1.33,
+        "sharesChange": 38278,
+        "sharesChangePercent": 7.63,
         "isNew": false,
         "todayChange": NaN
       },
       {
         "symbol": "2454",
         "name": "聯發科",
-        "weight": 3.24,
+        "weight": 3.44,
         "shares": 5234,
-        "weightChange": 0.0,
+        "weightChange": 0.2,
         "sharesChange": 0,
         "sharesChangePercent": 0.0,
+        "isNew": false,
+        "todayChange": NaN
+      },
+      {
+        "symbol": "3045",
+        "name": "台灣大",
+        "weight": 3.26,
+        "shares": 159229,
+        "weightChange": -0.02,
+        "sharesChange": 1780,
+        "sharesChangePercent": 1.13,
+        "isNew": false,
+        "todayChange": NaN
+      },
+      {
+        "symbol": "2887",
+        "name": "台新新光金",
+        "weight": 3.1,
+        "shares": 541290,
+        "weightChange": -0.19,
+        "sharesChange": -21821,
+        "sharesChangePercent": -3.88,
         "isNew": false,
         "todayChange": NaN
       }
@@ -677,9 +677,9 @@
       {
         "symbol": "2881",
         "name": "富邦金",
-        "weight": 15.07,
+        "weight": 14.99,
         "shares": 616820,
-        "weightChange": 0.22,
+        "weightChange": -0.08,
         "sharesChange": 0,
         "sharesChangePercent": 0.0,
         "isNew": false,
@@ -688,9 +688,9 @@
       {
         "symbol": "2882",
         "name": "國泰金",
-        "weight": 12.66,
+        "weight": 12.81,
         "shares": 711270,
-        "weightChange": -0.26,
+        "weightChange": 0.15,
         "sharesChange": 0,
         "sharesChangePercent": 0.0,
         "isNew": false,
@@ -699,9 +699,9 @@
       {
         "symbol": "2891",
         "name": "中信金",
-        "weight": 11.33,
+        "weight": 11.17,
         "shares": 941927,
-        "weightChange": 0.05,
+        "weightChange": -0.16,
         "sharesChange": 0,
         "sharesChangePercent": 0.0,
         "isNew": false,
@@ -710,9 +710,9 @@
       {
         "symbol": "2382",
         "name": "廣達",
-        "weight": 9.93,
+        "weight": 9.79,
         "shares": 204670,
-        "weightChange": -0.07,
+        "weightChange": -0.14,
         "sharesChange": 0,
         "sharesChangePercent": 0.0,
         "isNew": false,
@@ -721,9 +721,9 @@
       {
         "symbol": "2887",
         "name": "台新新光金",
-        "weight": 7.86,
+        "weight": 7.78,
         "shares": 1296802,
-        "weightChange": -0.1,
+        "weightChange": -0.08,
         "sharesChange": 0,
         "sharesChangePercent": 0.0,
         "isNew": false,
@@ -732,9 +732,9 @@
       {
         "symbol": "2357",
         "name": "華碩",
-        "weight": 5.47,
+        "weight": 5.53,
         "shares": 39230,
-        "weightChange": 0.02,
+        "weightChange": 0.06,
         "sharesChange": 0,
         "sharesChangePercent": 0.0,
         "isNew": false,
@@ -743,31 +743,31 @@
       {
         "symbol": "2603",
         "name": "長榮",
-        "weight": 5.02,
+        "weight": 5.07,
         "shares": 115593,
-        "weightChange": -0.04,
-        "sharesChange": 1000,
-        "sharesChangePercent": 0.87,
+        "weightChange": 0.05,
+        "sharesChange": 0,
+        "sharesChangePercent": 0.0,
         "isNew": false,
         "todayChange": NaN
       },
       {
         "symbol": "2883",
         "name": "凱基金",
-        "weight": 4.9,
+        "weight": 4.95,
         "shares": 937190,
-        "weightChange": -0.12,
-        "sharesChange": 9000,
-        "sharesChangePercent": 0.97,
+        "weightChange": 0.05,
+        "sharesChange": 0,
+        "sharesChangePercent": 0.0,
         "isNew": false,
         "todayChange": NaN
       },
       {
         "symbol": "2379",
         "name": "瑞昱",
-        "weight": 3.19,
+        "weight": 3.07,
         "shares": 24210,
-        "weightChange": 0.12,
+        "weightChange": -0.12,
         "sharesChange": 0,
         "sharesChangePercent": 0.0,
         "isNew": false,
@@ -776,9 +776,9 @@
       {
         "symbol": "3034",
         "name": "聯詠",
-        "weight": 2.81,
+        "weight": 2.86,
         "shares": 36385,
-        "weightChange": -0.01,
+        "weightChange": 0.05,
         "sharesChange": 0,
         "sharesChangePercent": 0.0,
         "isNew": false,
@@ -789,20 +789,20 @@
       {
         "symbol": "2357",
         "name": "華碩",
-        "weight": 4.14,
-        "shares": 7458,
+        "weight": 4.15,
+        "shares": 7488,
         "weightChange": 0.01,
-        "sharesChange": 0,
-        "sharesChangePercent": 0.0,
+        "sharesChange": 30,
+        "sharesChangePercent": 0.4,
         "isNew": false,
         "todayChange": NaN
       },
       {
         "symbol": "3034",
         "name": "聯詠",
-        "weight": 3.93,
+        "weight": 3.95,
         "shares": 12786,
-        "weightChange": -0.02,
+        "weightChange": 0.02,
         "sharesChange": 0,
         "sharesChangePercent": 0.0,
         "isNew": false,
@@ -811,20 +811,20 @@
       {
         "symbol": "2379",
         "name": "瑞昱",
-        "weight": 3.83,
-        "shares": 7300,
-        "weightChange": 0.14,
-        "sharesChange": 0,
-        "sharesChangePercent": 0.0,
+        "weight": 3.81,
+        "shares": 7640,
+        "weightChange": -0.02,
+        "sharesChange": 340,
+        "sharesChangePercent": 4.66,
         "isNew": false,
         "todayChange": NaN
       },
       {
         "symbol": "3045",
         "name": "台灣大",
-        "weight": 3.81,
+        "weight": 3.74,
         "shares": 44354,
-        "weightChange": -0.02,
+        "weightChange": -0.07,
         "sharesChange": 0,
         "sharesChangePercent": 0.0,
         "isNew": false,
@@ -833,9 +833,9 @@
       {
         "symbol": "2412",
         "name": "中華電",
-        "weight": 3.75,
+        "weight": 3.65,
         "shares": 32620,
-        "weightChange": -0.01,
+        "weightChange": -0.1,
         "sharesChange": 0,
         "sharesChangePercent": 0.0,
         "isNew": false,
@@ -844,20 +844,20 @@
       {
         "symbol": "2474",
         "name": "可成",
-        "weight": 3.73,
-        "shares": 26942,
-        "weightChange": 0.03,
-        "sharesChange": 0,
-        "sharesChangePercent": 0.0,
+        "weight": 3.64,
+        "shares": 27045,
+        "weightChange": -0.09,
+        "sharesChange": 103,
+        "sharesChangePercent": 0.38,
         "isNew": false,
         "todayChange": NaN
       },
       {
         "symbol": "4904",
         "name": "遠傳",
-        "weight": 3.13,
+        "weight": 3.08,
         "shares": 43291,
-        "weightChange": 0.0,
+        "weightChange": -0.05,
         "sharesChange": 0,
         "sharesChangePercent": 0.0,
         "isNew": false,
@@ -866,9 +866,9 @@
       {
         "symbol": "115/12台股期貨(FITXN12.TF)",
         "name": "115/12台股期貨(FITXN12.TF)",
-        "weight": 3.01,
+        "weight": 3.07,
         "shares": 0,
-        "weightChange": 0.0,
+        "weightChange": 0.06,
         "sharesChange": 0,
         "sharesChangePercent": 0.0,
         "isNew": false,
@@ -877,20 +877,20 @@
       {
         "symbol": "2347",
         "name": "聯強",
-        "weight": 2.95,
-        "shares": 58436,
-        "weightChange": 0.01,
-        "sharesChange": 0,
-        "sharesChangePercent": 0.0,
+        "weight": 3.03,
+        "shares": 60692,
+        "weightChange": 0.08,
+        "sharesChange": 2256,
+        "sharesChangePercent": 3.86,
         "isNew": false,
         "todayChange": NaN
       },
       {
         "symbol": "2382",
         "name": "廣達",
-        "weight": 2.92,
+        "weight": 2.85,
         "shares": 15141,
-        "weightChange": -0.03,
+        "weightChange": -0.07,
         "sharesChange": 0,
         "sharesChangePercent": 0.0,
         "isNew": false,
@@ -901,31 +901,42 @@
       {
         "symbol": "2618",
         "name": "長榮航",
-        "weight": 3.3,
-        "shares": 40539,
-        "weightChange": -0.04,
-        "sharesChange": 0,
-        "sharesChangePercent": 0.0,
-        "isNew": false,
-        "todayChange": NaN
-      },
-      {
-        "symbol": "3293",
-        "name": "鈊象",
-        "weight": 3.14,
-        "shares": 2244,
-        "weightChange": 0.0,
-        "sharesChange": 0,
-        "sharesChangePercent": 0.0,
+        "weight": 3.49,
+        "shares": 40085,
+        "weightChange": 0.19,
+        "sharesChange": -454,
+        "sharesChangePercent": -1.12,
         "isNew": false,
         "todayChange": NaN
       },
       {
         "symbol": "6505",
         "name": "台塑化",
-        "weight": 3.11,
-        "shares": 20142,
-        "weightChange": 0.02,
+        "weight": 3.21,
+        "shares": 20467,
+        "weightChange": 0.1,
+        "sharesChange": 325,
+        "sharesChangePercent": 1.61,
+        "isNew": false,
+        "todayChange": NaN
+      },
+      {
+        "symbol": "3293",
+        "name": "鈊象",
+        "weight": 3.17,
+        "shares": 2244,
+        "weightChange": 0.03,
+        "sharesChange": 0,
+        "sharesChangePercent": 0.0,
+        "isNew": false,
+        "todayChange": NaN
+      },
+      {
+        "symbol": "2610",
+        "name": "華航",
+        "weight": 3.07,
+        "shares": 77069,
+        "weightChange": 0.09,
         "sharesChange": 0,
         "sharesChangePercent": 0.0,
         "isNew": false,
@@ -934,31 +945,31 @@
       {
         "symbol": "2474",
         "name": "可成",
-        "weight": 3.09,
-        "shares": 8660,
-        "weightChange": 0.12,
-        "sharesChange": 266,
-        "sharesChangePercent": 3.17,
-        "isNew": false,
-        "todayChange": NaN
-      },
-      {
-        "symbol": "2610",
-        "name": "華航",
-        "weight": 2.98,
-        "shares": 77069,
-        "weightChange": -0.02,
-        "sharesChange": 0,
-        "sharesChangePercent": 0.0,
+        "weight": 3.04,
+        "shares": 8774,
+        "weightChange": -0.05,
+        "sharesChange": 114,
+        "sharesChangePercent": 1.32,
         "isNew": false,
         "todayChange": NaN
       },
       {
         "symbol": "6139",
         "name": "亞翔",
-        "weight": 2.88,
+        "weight": 2.93,
         "shares": 2693,
-        "weightChange": 0.0,
+        "weightChange": 0.05,
+        "sharesChange": 0,
+        "sharesChangePercent": 0.0,
+        "isNew": false,
+        "todayChange": NaN
+      },
+      {
+        "symbol": "2404",
+        "name": "漢唐",
+        "weight": 2.92,
+        "shares": 1698,
+        "weightChange": 0.1,
         "sharesChange": 0,
         "sharesChangePercent": 0.0,
         "isNew": false,
@@ -967,120 +978,8 @@
       {
         "symbol": "2451",
         "name": "創見",
-        "weight": 2.86,
+        "weight": 2.87,
         "shares": 6681,
-        "weightChange": 0.14,
-        "sharesChange": 261,
-        "sharesChangePercent": 4.07,
-        "isNew": false,
-        "todayChange": NaN
-      },
-      {
-        "symbol": "2404",
-        "name": "漢唐",
-        "weight": 2.82,
-        "shares": 1698,
-        "weightChange": 0.08,
-        "sharesChange": 12,
-        "sharesChangePercent": 0.71,
-        "isNew": false,
-        "todayChange": NaN
-      },
-      {
-        "symbol": "1476",
-        "name": "儒鴻",
-        "weight": 2.8,
-        "shares": 4244,
-        "weightChange": 0.04,
-        "sharesChange": 50,
-        "sharesChangePercent": 1.19,
-        "isNew": false,
-        "todayChange": NaN
-      },
-      {
-        "symbol": "1216",
-        "name": "統一",
-        "weight": 2.77,
-        "shares": 19862,
-        "weightChange": -0.02,
-        "sharesChange": 0,
-        "sharesChangePercent": 0.0,
-        "isNew": false,
-        "todayChange": NaN
-      }
-    ],
-    "00939": [
-      {
-        "symbol": "2881",
-        "name": "富邦金",
-        "weight": 7.78,
-        "shares": 14070,
-        "weightChange": 0.16,
-        "sharesChange": 0,
-        "sharesChangePercent": 0.0,
-        "isNew": false,
-        "todayChange": NaN
-      },
-      {
-        "symbol": "2882",
-        "name": "國泰金",
-        "weight": 6.49,
-        "shares": 16107,
-        "weightChange": -0.09,
-        "sharesChange": 0,
-        "sharesChangePercent": 0.0,
-        "isNew": false,
-        "todayChange": NaN
-      },
-      {
-        "symbol": "2887",
-        "name": "台新新光金",
-        "weight": 6.35,
-        "shares": 46283,
-        "weightChange": -0.04,
-        "sharesChange": 0,
-        "sharesChangePercent": 0.0,
-        "isNew": false,
-        "todayChange": NaN
-      },
-      {
-        "symbol": "2891",
-        "name": "中信金",
-        "weight": 5.76,
-        "shares": 21142,
-        "weightChange": 0.06,
-        "sharesChange": 0,
-        "sharesChangePercent": 0.0,
-        "isNew": false,
-        "todayChange": NaN
-      },
-      {
-        "symbol": "2357",
-        "name": "華碩",
-        "weight": 5.57,
-        "shares": 1763,
-        "weightChange": 0.06,
-        "sharesChange": 0,
-        "sharesChangePercent": 0.0,
-        "isNew": false,
-        "todayChange": NaN
-      },
-      {
-        "symbol": "2884",
-        "name": "玉山金",
-        "weight": 5.51,
-        "shares": 34465,
-        "weightChange": 0.12,
-        "sharesChange": 0,
-        "sharesChangePercent": 0.0,
-        "isNew": false,
-        "todayChange": NaN
-      },
-      {
-        "symbol": "2885",
-        "name": "元大金",
-        "weight": 5.21,
-        "shares": 20854,
         "weightChange": 0.01,
         "sharesChange": 0,
         "sharesChangePercent": 0.0,
@@ -1088,32 +987,21 @@
         "todayChange": NaN
       },
       {
-        "symbol": "2886",
-        "name": "兆豐金",
-        "weight": 5.14,
-        "shares": 27627,
-        "weightChange": -0.07,
-        "sharesChange": 0,
-        "sharesChangePercent": 0.0,
+        "symbol": "1476",
+        "name": "儒鴻",
+        "weight": 2.8,
+        "shares": 4281,
+        "weightChange": 0.0,
+        "sharesChange": 37,
+        "sharesChangePercent": 0.87,
         "isNew": false,
         "todayChange": NaN
       },
       {
-        "symbol": "2880",
-        "name": "華南金",
-        "weight": 4.73,
-        "shares": 28420,
-        "weightChange": -0.18,
-        "sharesChange": 0,
-        "sharesChangePercent": 0.0,
-        "isNew": false,
-        "todayChange": NaN
-      },
-      {
-        "symbol": "2603",
-        "name": "長榮",
-        "weight": 4.37,
-        "shares": 4441,
+        "symbol": "1513",
+        "name": "中興電",
+        "weight": 2.76,
+        "shares": 11006,
         "weightChange": null,
         "sharesChange": null,
         "sharesChangePercent": null,
@@ -1121,24 +1009,136 @@
         "todayChange": NaN
       }
     ],
+    "00939": [
+      {
+        "symbol": "2881",
+        "name": "富邦金",
+        "weight": 7.72,
+        "shares": 14062,
+        "weightChange": -0.06,
+        "sharesChange": -8,
+        "sharesChangePercent": -0.06,
+        "isNew": false,
+        "todayChange": NaN
+      },
+      {
+        "symbol": "2882",
+        "name": "國泰金",
+        "weight": 6.49,
+        "shares": 15958,
+        "weightChange": 0.0,
+        "sharesChange": -149,
+        "sharesChangePercent": -0.93,
+        "isNew": false,
+        "todayChange": NaN
+      },
+      {
+        "symbol": "2887",
+        "name": "台新新光金",
+        "weight": 6.21,
+        "shares": 45856,
+        "weightChange": -0.14,
+        "sharesChange": -427,
+        "sharesChangePercent": -0.92,
+        "isNew": false,
+        "todayChange": NaN
+      },
+      {
+        "symbol": "2891",
+        "name": "中信金",
+        "weight": 5.61,
+        "shares": 20947,
+        "weightChange": -0.15,
+        "sharesChange": -195,
+        "sharesChangePercent": -0.92,
+        "isNew": false,
+        "todayChange": NaN
+      },
+      {
+        "symbol": "2357",
+        "name": "華碩",
+        "weight": 5.56,
+        "shares": 1746,
+        "weightChange": -0.01,
+        "sharesChange": -17,
+        "sharesChangePercent": -0.96,
+        "isNew": false,
+        "todayChange": NaN
+      },
+      {
+        "symbol": "2884",
+        "name": "玉山金",
+        "weight": 5.26,
+        "shares": 34147,
+        "weightChange": -0.25,
+        "sharesChange": -318,
+        "sharesChangePercent": -0.92,
+        "isNew": false,
+        "todayChange": NaN
+      },
+      {
+        "symbol": "2885",
+        "name": "元大金",
+        "weight": 5.21,
+        "shares": 20842,
+        "weightChange": 0.0,
+        "sharesChange": -12,
+        "sharesChangePercent": -0.06,
+        "isNew": false,
+        "todayChange": NaN
+      },
+      {
+        "symbol": "2886",
+        "name": "兆豐金",
+        "weight": 5.14,
+        "shares": 27576,
+        "weightChange": 0.0,
+        "sharesChange": -51,
+        "sharesChangePercent": -0.18,
+        "isNew": false,
+        "todayChange": NaN
+      },
+      {
+        "symbol": "2880",
+        "name": "華南金",
+        "weight": 4.96,
+        "shares": 28157,
+        "weightChange": 0.23,
+        "sharesChange": -263,
+        "sharesChangePercent": -0.93,
+        "isNew": false,
+        "todayChange": NaN
+      },
+      {
+        "symbol": "2603",
+        "name": "長榮",
+        "weight": 4.36,
+        "shares": 4400,
+        "weightChange": -0.01,
+        "sharesChange": -41,
+        "sharesChangePercent": -0.92,
+        "isNew": false,
+        "todayChange": NaN
+      }
+    ],
     "00713": [
       {
         "symbol": "3045",
         "name": "台灣大",
-        "weight": 10.17,
+        "weight": 10.15,
         "shares": 82589,
-        "weightChange": -0.06,
-        "sharesChange": 45,
-        "sharesChangePercent": 0.05,
+        "weightChange": -0.02,
+        "sharesChange": 0,
+        "sharesChangePercent": 0.0,
         "isNew": false,
         "todayChange": NaN
       },
       {
         "symbol": "1216",
         "name": "統一",
-        "weight": 9.23,
+        "weight": 9.11,
         "shares": 118888,
-        "weightChange": -0.06,
+        "weightChange": -0.12,
         "sharesChange": 0,
         "sharesChangePercent": 0.0,
         "isNew": false,
@@ -1147,9 +1147,9 @@
       {
         "symbol": "2892",
         "name": "第一金",
-        "weight": 6.77,
+        "weight": 6.72,
         "shares": 190330,
-        "weightChange": -0.17,
+        "weightChange": -0.05,
         "sharesChange": 0,
         "sharesChangePercent": 0.0,
         "isNew": false,
@@ -1158,53 +1158,53 @@
       {
         "symbol": "2912",
         "name": "統一超",
-        "weight": 6.52,
+        "weight": 6.47,
         "shares": 31507,
-        "weightChange": 0.03,
-        "sharesChange": 92,
-        "sharesChangePercent": 0.29,
+        "weightChange": -0.05,
+        "sharesChange": 0,
+        "sharesChangePercent": 0.0,
         "isNew": false,
         "todayChange": NaN
       },
       {
         "symbol": "4904",
         "name": "遠傳",
-        "weight": 5.25,
-        "shares": 50641,
-        "weightChange": -0.02,
-        "sharesChange": 0,
-        "sharesChangePercent": 0.0,
+        "weight": 5.24,
+        "shares": 50581,
+        "weightChange": -0.01,
+        "sharesChange": -60,
+        "sharesChangePercent": -0.12,
         "isNew": false,
         "todayChange": NaN
       },
       {
         "symbol": "2884",
         "name": "玉山金",
-        "weight": 5.19,
-        "shares": 128550,
-        "weightChange": 0.07,
-        "sharesChange": 0,
-        "sharesChangePercent": 0.0,
+        "weight": 4.98,
+        "shares": 127650,
+        "weightChange": -0.21,
+        "sharesChange": -900,
+        "sharesChangePercent": -0.7,
         "isNew": false,
         "todayChange": NaN
       },
       {
         "symbol": "2880",
         "name": "華南金",
-        "weight": 4.35,
-        "shares": 103558,
-        "weightChange": -0.21,
-        "sharesChange": 0,
-        "sharesChangePercent": 0.0,
+        "weight": 4.62,
+        "shares": 103233,
+        "weightChange": 0.27,
+        "sharesChange": -325,
+        "sharesChangePercent": -0.31,
         "isNew": false,
         "todayChange": NaN
       },
       {
         "symbol": "5876",
         "name": "上海商銀",
-        "weight": 3.65,
+        "weight": 3.85,
         "shares": 73519,
-        "weightChange": 0.01,
+        "weightChange": 0.2,
         "sharesChange": 0,
         "sharesChangePercent": 0.0,
         "isNew": false,
@@ -1213,20 +1213,20 @@
       {
         "symbol": "1402",
         "name": "遠東新",
-        "weight": 3.59,
-        "shares": 136601,
-        "weightChange": -0.01,
-        "sharesChange": 0,
-        "sharesChangePercent": 0.0,
+        "weight": 3.53,
+        "shares": 136352,
+        "weightChange": -0.06,
+        "sharesChange": -249,
+        "sharesChangePercent": -0.18,
         "isNew": false,
         "todayChange": NaN
       },
       {
         "symbol": "2633",
         "name": "台灣高鐵",
-        "weight": 2.25,
+        "weight": 2.17,
         "shares": 86866,
-        "weightChange": 0.05,
+        "weightChange": -0.08,
         "sharesChange": 0,
         "sharesChangePercent": 0.0,
         "isNew": false,
@@ -1237,9 +1237,9 @@
       {
         "symbol": "2330",
         "name": "台積電",
-        "weight": 30.92,
+        "weight": 30.87,
         "shares": 4589,
-        "weightChange": 0.44,
+        "weightChange": -0.05,
         "sharesChange": 0,
         "sharesChangePercent": 0.0,
         "isNew": false,
@@ -1248,9 +1248,9 @@
       {
         "symbol": "2454",
         "name": "聯發科",
-        "weight": 8.78,
+        "weight": 9.1,
         "shares": 772,
-        "weightChange": -0.08,
+        "weightChange": 0.32,
         "sharesChange": 0,
         "sharesChangePercent": 0.0,
         "isNew": false,
@@ -1259,9 +1259,9 @@
       {
         "symbol": "2317",
         "name": "鴻海",
-        "weight": 4.19,
+        "weight": 4.16,
         "shares": 6194,
-        "weightChange": 0.04,
+        "weightChange": -0.03,
         "sharesChange": 0,
         "sharesChangePercent": 0.0,
         "isNew": false,
@@ -1270,9 +1270,9 @@
       {
         "symbol": "2308",
         "name": "台達電",
-        "weight": 3.35,
+        "weight": 3.31,
         "shares": 962,
-        "weightChange": 0.01,
+        "weightChange": -0.04,
         "sharesChange": 0,
         "sharesChangePercent": 0.0,
         "isNew": false,
@@ -1283,7 +1283,7 @@
         "name": "臺股期貨 202612(FITXN12.TF)",
         "weight": 2.85,
         "shares": 0,
-        "weightChange": -0.01,
+        "weightChange": 0.0,
         "sharesChange": 0,
         "sharesChangePercent": 0.0,
         "isNew": false,
@@ -1292,20 +1292,9 @@
       {
         "symbol": "3711",
         "name": "日月光投控",
-        "weight": 2.7,
+        "weight": 2.82,
         "shares": 1700,
-        "weightChange": 0.01,
-        "sharesChange": 0,
-        "sharesChangePercent": 0.0,
-        "isNew": false,
-        "todayChange": NaN
-      },
-      {
-        "symbol": "2891",
-        "name": "中信金",
-        "weight": 1.92,
-        "shares": 9034,
-        "weightChange": -0.01,
+        "weightChange": 0.12,
         "sharesChange": 0,
         "sharesChangePercent": 0.0,
         "isNew": false,
@@ -1314,9 +1303,20 @@
       {
         "symbol": "1303",
         "name": "南亞",
-        "weight": 1.84,
+        "weight": 1.89,
         "shares": 2467,
-        "weightChange": -0.02,
+        "weightChange": 0.05,
+        "sharesChange": 0,
+        "sharesChangePercent": 0.0,
+        "isNew": false,
+        "todayChange": NaN
+      },
+      {
+        "symbol": "2891",
+        "name": "中信金",
+        "weight": 1.83,
+        "shares": 9034,
+        "weightChange": -0.09,
         "sharesChange": 0,
         "sharesChangePercent": 0.0,
         "isNew": false,
@@ -1325,9 +1325,9 @@
       {
         "symbol": "2881",
         "name": "富邦金",
-        "weight": 1.83,
+        "weight": 1.76,
         "shares": 4235,
-        "weightChange": 0.01,
+        "weightChange": -0.07,
         "sharesChange": 0,
         "sharesChangePercent": 0.0,
         "isNew": false,
@@ -1338,7 +1338,7 @@
         "name": "聯電",
         "weight": 1.69,
         "shares": 6253,
-        "weightChange": -0.03,
+        "weightChange": 0.0,
         "sharesChange": 0,
         "sharesChangePercent": 0.0,
         "isNew": false,
@@ -1349,9 +1349,9 @@
       {
         "symbol": "2330",
         "name": "台積電",
-        "weight": 45.53,
+        "weight": 45.18,
         "shares": 26611,
-        "weightChange": 0.69,
+        "weightChange": -0.35,
         "sharesChange": 0,
         "sharesChangePercent": 0.0,
         "isNew": false,
@@ -1360,9 +1360,9 @@
       {
         "symbol": "2454",
         "name": "聯發科",
-        "weight": 10.24,
+        "weight": 10.55,
         "shares": 3545,
-        "weightChange": -0.08,
+        "weightChange": 0.31,
         "sharesChange": 0,
         "sharesChangePercent": 0.0,
         "isNew": false,
@@ -1371,9 +1371,9 @@
       {
         "symbol": "2317",
         "name": "鴻海",
-        "weight": 4.95,
+        "weight": 4.88,
         "shares": 28796,
-        "weightChange": 0.05,
+        "weightChange": -0.07,
         "sharesChange": 0,
         "sharesChangePercent": 0.0,
         "isNew": false,
@@ -1382,9 +1382,9 @@
       {
         "symbol": "2308",
         "name": "台達電",
-        "weight": 4.31,
+        "weight": 4.24,
         "shares": 4882,
-        "weightChange": 0.01,
+        "weightChange": -0.07,
         "sharesChange": 0,
         "sharesChangePercent": 0.0,
         "isNew": false,
@@ -1393,31 +1393,9 @@
       {
         "symbol": "3017",
         "name": "奇鋐",
-        "weight": 2.68,
+        "weight": 2.74,
         "shares": 1217,
-        "weightChange": 0.01,
-        "sharesChange": 0,
-        "sharesChangePercent": 0.0,
-        "isNew": false,
-        "todayChange": NaN
-      },
-      {
-        "symbol": "2382",
-        "name": "廣達",
-        "weight": 2.58,
-        "shares": 11837,
-        "weightChange": -0.03,
-        "sharesChange": 0,
-        "sharesChangePercent": 0.0,
-        "isNew": false,
-        "todayChange": NaN
-      },
-      {
-        "symbol": "2345",
-        "name": "智邦",
-        "weight": 2.48,
-        "shares": 2031,
-        "weightChange": -0.1,
+        "weightChange": 0.06,
         "sharesChange": 0,
         "sharesChangePercent": 0.0,
         "isNew": false,
@@ -1426,20 +1404,31 @@
       {
         "symbol": "2383",
         "name": "台光電",
-        "weight": 2.41,
+        "weight": 2.51,
         "shares": 851,
-        "weightChange": -0.04,
+        "weightChange": 0.1,
         "sharesChange": 0,
         "sharesChangePercent": 0.0,
         "isNew": false,
         "todayChange": NaN
       },
       {
-        "symbol": "2303",
-        "name": "聯電",
-        "weight": 1.87,
-        "shares": 27177,
+        "symbol": "2345",
+        "name": "智邦",
+        "weight": 2.45,
+        "shares": 2031,
         "weightChange": -0.03,
+        "sharesChange": 0,
+        "sharesChangePercent": 0.0,
+        "isNew": false,
+        "todayChange": NaN
+      },
+      {
+        "symbol": "2382",
+        "name": "廣達",
+        "weight": 2.45,
+        "shares": 11837,
+        "weightChange": -0.13,
         "sharesChange": 0,
         "sharesChangePercent": 0.0,
         "isNew": false,
@@ -1448,8 +1437,131 @@
       {
         "symbol": "3037",
         "name": "欣興",
-        "weight": 1.81,
+        "weight": 1.89,
         "shares": 3578,
+        "weightChange": 0.08,
+        "sharesChange": 0,
+        "sharesChangePercent": 0.0,
+        "isNew": false,
+        "todayChange": NaN
+      },
+      {
+        "symbol": "2303",
+        "name": "聯電",
+        "weight": 1.85,
+        "shares": 27177,
+        "weightChange": -0.02,
+        "sharesChange": 0,
+        "sharesChangePercent": 0.0,
+        "isNew": false,
+        "todayChange": NaN
+      }
+    ],
+    "00946": [
+      {
+        "symbol": "2357",
+        "name": "華碩",
+        "weight": 9.06,
+        "shares": 574,
+        "weightChange": -1.48,
+        "sharesChange": -113,
+        "sharesChangePercent": -16.45,
+        "isNew": false,
+        "todayChange": NaN
+      },
+      {
+        "symbol": "3034",
+        "name": "聯詠",
+        "weight": 8.61,
+        "shares": 978,
+        "weightChange": 0.48,
+        "sharesChange": 22,
+        "sharesChangePercent": 2.3,
+        "isNew": false,
+        "todayChange": NaN
+      },
+      {
+        "symbol": "4938",
+        "name": "和碩",
+        "weight": 7.92,
+        "shares": 4798,
+        "weightChange": 0.99,
+        "sharesChange": 519,
+        "sharesChangePercent": 12.13,
+        "isNew": false,
+        "todayChange": NaN
+      },
+      {
+        "symbol": "台指期202612(FITXN12.TF)",
+        "name": "台指期202612(FITXN12.TF)",
+        "weight": 6.36,
+        "shares": 0,
+        "weightChange": null,
+        "sharesChange": null,
+        "sharesChangePercent": null,
+        "isNew": true,
+        "todayChange": null
+      },
+      {
+        "symbol": "6669",
+        "name": "緯穎",
+        "weight": 5.15,
+        "shares": 153,
+        "weightChange": null,
+        "sharesChange": null,
+        "sharesChangePercent": null,
+        "isNew": true,
+        "todayChange": NaN
+      },
+      {
+        "symbol": "2379",
+        "name": "瑞昱",
+        "weight": 4.76,
+        "shares": 335,
+        "weightChange": -7.15,
+        "sharesChange": -487,
+        "sharesChangePercent": -59.25,
+        "isNew": false,
+        "todayChange": NaN
+      },
+      {
+        "symbol": "3260",
+        "name": "威剛",
+        "weight": 4.45,
+        "shares": 818,
+        "weightChange": null,
+        "sharesChange": null,
+        "sharesChangePercent": null,
+        "isNew": true,
+        "todayChange": NaN
+      },
+      {
+        "symbol": "8112",
+        "name": "至上",
+        "weight": 4.35,
+        "shares": 2856,
+        "weightChange": -1.34,
+        "sharesChange": -917,
+        "sharesChangePercent": -24.3,
+        "isNew": false,
+        "todayChange": NaN
+      },
+      {
+        "symbol": "6409",
+        "name": "旭隼",
+        "weight": 4.18,
+        "shares": 294,
+        "weightChange": -2.35,
+        "sharesChange": -160,
+        "sharesChangePercent": -35.24,
+        "isNew": false,
+        "todayChange": NaN
+      },
+      {
+        "symbol": "2451",
+        "name": "創見",
+        "weight": 4.14,
+        "shares": 870,
         "weightChange": null,
         "sharesChange": null,
         "sharesChangePercent": null,
@@ -1457,125 +1569,13 @@
         "todayChange": NaN
       }
     ],
-    "00946": [
-      {
-        "symbol": "2379",
-        "name": "瑞昱",
-        "weight": 11.91,
-        "shares": 822,
-        "weightChange": 0.37,
-        "sharesChange": -1,
-        "sharesChangePercent": -0.12,
-        "isNew": false,
-        "todayChange": NaN
-      },
-      {
-        "symbol": "2357",
-        "name": "華碩",
-        "weight": 10.54,
-        "shares": 687,
-        "weightChange": -0.02,
-        "sharesChange": -1,
-        "sharesChangePercent": -0.15,
-        "isNew": false,
-        "todayChange": NaN
-      },
-      {
-        "symbol": "3034",
-        "name": "聯詠",
-        "weight": 8.13,
-        "shares": 956,
-        "weightChange": -0.08,
-        "sharesChange": -2,
-        "sharesChangePercent": -0.21,
-        "isNew": false,
-        "todayChange": NaN
-      },
-      {
-        "symbol": "2382",
-        "name": "廣達",
-        "weight": 7.73,
-        "shares": 1448,
-        "weightChange": -0.1,
-        "sharesChange": -2,
-        "sharesChangePercent": -0.14,
-        "isNew": false,
-        "todayChange": NaN
-      },
-      {
-        "symbol": "4938",
-        "name": "和碩",
-        "weight": 6.93,
-        "shares": 4279,
-        "weightChange": -0.07,
-        "sharesChange": -7,
-        "sharesChangePercent": -0.16,
-        "isNew": false,
-        "todayChange": NaN
-      },
-      {
-        "symbol": "6409",
-        "name": "旭隼",
-        "weight": 6.53,
-        "shares": 454,
-        "weightChange": -0.21,
-        "sharesChange": -1,
-        "sharesChangePercent": -0.22,
-        "isNew": false,
-        "todayChange": NaN
-      },
-      {
-        "symbol": "8112",
-        "name": "至上",
-        "weight": 5.69,
-        "shares": 3773,
-        "weightChange": -0.04,
-        "sharesChange": -6,
-        "sharesChangePercent": -0.16,
-        "isNew": false,
-        "todayChange": NaN
-      },
-      {
-        "symbol": "2474",
-        "name": "可成",
-        "weight": 5.66,
-        "shares": 1479,
-        "weightChange": 0.03,
-        "sharesChange": -2,
-        "sharesChangePercent": -0.14,
-        "isNew": false,
-        "todayChange": NaN
-      },
-      {
-        "symbol": "2385",
-        "name": "群光",
-        "weight": 3.32,
-        "shares": 1710,
-        "weightChange": 0.3,
-        "sharesChange": 0,
-        "sharesChangePercent": 0.0,
-        "isNew": false,
-        "todayChange": NaN
-      },
-      {
-        "symbol": "2347",
-        "name": "聯強",
-        "weight": 3.15,
-        "shares": 2260,
-        "weightChange": 0.0,
-        "sharesChange": 0,
-        "sharesChangePercent": 0.0,
-        "isNew": false,
-        "todayChange": NaN
-      }
-    ],
     "00944": [
       {
         "symbol": "台灣證交所加權股價指數(FITXN12.TF)",
         "name": "台灣證交所加權股價指數(FITXN12.TF)",
-        "weight": 4.01,
+        "weight": 4.14,
         "shares": 0,
-        "weightChange": 0.02,
+        "weightChange": 0.13,
         "sharesChange": 0,
         "sharesChangePercent": 0.0,
         "isNew": false,
@@ -1584,31 +1584,9 @@
       {
         "symbol": "3293",
         "name": "鈊象",
-        "weight": 3.02,
+        "weight": 3.09,
         "shares": 38,
-        "weightChange": 0.01,
-        "sharesChange": 0,
-        "sharesChangePercent": 0.0,
-        "isNew": false,
-        "todayChange": NaN
-      },
-      {
-        "symbol": "1402",
-        "name": "遠東新",
-        "weight": 2.9,
-        "shares": 1080,
-        "weightChange": 0.01,
-        "sharesChange": 0,
-        "sharesChangePercent": 0.0,
-        "isNew": false,
-        "todayChange": NaN
-      },
-      {
-        "symbol": "2027",
-        "name": "大成鋼",
-        "weight": 2.83,
-        "shares": 631,
-        "weightChange": 0.02,
+        "weightChange": 0.07,
         "sharesChange": 0,
         "sharesChangePercent": 0.0,
         "isNew": false,
@@ -1617,9 +1595,31 @@
       {
         "symbol": "2618",
         "name": "長榮航",
-        "weight": 2.83,
+        "weight": 3.06,
         "shares": 612,
-        "weightChange": -0.02,
+        "weightChange": 0.23,
+        "sharesChange": 0,
+        "sharesChangePercent": 0.0,
+        "isNew": false,
+        "todayChange": NaN
+      },
+      {
+        "symbol": "2027",
+        "name": "大成鋼",
+        "weight": 2.85,
+        "shares": 631,
+        "weightChange": 0.02,
+        "sharesChange": 0,
+        "sharesChangePercent": 0.0,
+        "isNew": false,
+        "todayChange": NaN
+      },
+      {
+        "symbol": "1402",
+        "name": "遠東新",
+        "weight": 2.84,
+        "shares": 1080,
+        "weightChange": -0.06,
         "sharesChange": 0,
         "sharesChangePercent": 0.0,
         "isNew": false,
@@ -1628,9 +1628,9 @@
       {
         "symbol": "2603",
         "name": "長榮",
-        "weight": 2.79,
+        "weight": 2.81,
         "shares": 110,
-        "weightChange": -0.04,
+        "weightChange": 0.02,
         "sharesChange": 0,
         "sharesChangePercent": 0.0,
         "isNew": false,
@@ -1641,17 +1641,6 @@
         "name": "十銓",
         "weight": 2.78,
         "shares": 116,
-        "weightChange": -0.01,
-        "sharesChange": 0,
-        "sharesChangePercent": 0.0,
-        "isNew": false,
-        "todayChange": NaN
-      },
-      {
-        "symbol": "1216",
-        "name": "統一",
-        "weight": 2.74,
-        "shares": 345,
         "weightChange": 0.0,
         "sharesChange": 0,
         "sharesChangePercent": 0.0,
@@ -1661,8 +1650,19 @@
       {
         "symbol": "3231",
         "name": "緯創",
-        "weight": 2.64,
+        "weight": 2.68,
         "shares": 160,
+        "weightChange": 0.04,
+        "sharesChange": 0,
+        "sharesChangePercent": 0.0,
+        "isNew": false,
+        "todayChange": NaN
+      },
+      {
+        "symbol": "1216",
+        "name": "統一",
+        "weight": 2.68,
+        "shares": 345,
         "weightChange": -0.06,
         "sharesChange": 0,
         "sharesChangePercent": 0.0,
@@ -1672,9 +1672,9 @@
       {
         "symbol": "1102",
         "name": "亞泥",
-        "weight": 2.59,
+        "weight": 2.52,
         "shares": 765,
-        "weightChange": 0.03,
+        "weightChange": -0.07,
         "sharesChange": 0,
         "sharesChangePercent": 0.0,
         "isNew": false,
@@ -1685,9 +1685,9 @@
       {
         "symbol": "2454",
         "name": "聯發科",
-        "weight": 11.51,
+        "weight": 11.63,
         "shares": 351,
-        "weightChange": 0.04,
+        "weightChange": 0.12,
         "sharesChange": 0,
         "sharesChangePercent": 0.0,
         "isNew": false,
@@ -1696,9 +1696,9 @@
       {
         "symbol": "2308",
         "name": "台達電",
-        "weight": 10.42,
+        "weight": 10.05,
         "shares": 1040,
-        "weightChange": 0.14,
+        "weightChange": -0.37,
         "sharesChange": 0,
         "sharesChangePercent": 0.0,
         "isNew": false,
@@ -1707,9 +1707,9 @@
       {
         "symbol": "2408",
         "name": "南亞科",
-        "weight": 8.57,
+        "weight": 8.77,
         "shares": 3124,
-        "weightChange": 0.14,
+        "weightChange": 0.2,
         "sharesChange": 0,
         "sharesChangePercent": 0.0,
         "isNew": false,
@@ -1718,9 +1718,9 @@
       {
         "symbol": "3443",
         "name": "創意",
-        "weight": 8.25,
+        "weight": 8.45,
         "shares": 182,
-        "weightChange": -0.4,
+        "weightChange": 0.2,
         "sharesChange": 0,
         "sharesChangePercent": 0.0,
         "isNew": false,
@@ -1729,9 +1729,9 @@
       {
         "symbol": "2344",
         "name": "華邦電",
-        "weight": 8.0,
+        "weight": 8.16,
         "shares": 8631,
-        "weightChange": 0.12,
+        "weightChange": 0.16,
         "sharesChange": 0,
         "sharesChangePercent": 0.0,
         "isNew": false,
@@ -1740,9 +1740,9 @@
       {
         "symbol": "8299",
         "name": "群聯",
-        "weight": 7.8,
+        "weight": 7.97,
         "shares": 554,
-        "weightChange": -0.17,
+        "weightChange": 0.17,
         "sharesChange": 0,
         "sharesChangePercent": 0.0,
         "isNew": false,
@@ -1751,9 +1751,9 @@
       {
         "symbol": "3661",
         "name": "世芯-KY",
-        "weight": 7.75,
+        "weight": 7.93,
         "shares": 242,
-        "weightChange": -0.22,
+        "weightChange": 0.18,
         "sharesChange": 0,
         "sharesChangePercent": 0.0,
         "isNew": false,
@@ -1762,20 +1762,9 @@
       {
         "symbol": "5274",
         "name": "信驊",
-        "weight": 6.97,
+        "weight": 7.14,
         "shares": 81,
-        "weightChange": 0.23,
-        "sharesChange": 0,
-        "sharesChangePercent": 0.0,
-        "isNew": false,
-        "todayChange": NaN
-      },
-      {
-        "symbol": "2379",
-        "name": "瑞昱",
-        "weight": 4.02,
-        "shares": 597,
-        "weightChange": 0.18,
+        "weightChange": 0.17,
         "sharesChange": 0,
         "sharesChangePercent": 0.0,
         "isNew": false,
@@ -1784,22 +1773,33 @@
       {
         "symbol": "台指202612(FITXN12.TF)",
         "name": "台指202612(FITXN12.TF)",
-        "weight": 3.79,
+        "weight": 3.69,
         "shares": 0,
-        "weightChange": 0.03,
+        "weightChange": -0.1,
         "sharesChange": 0,
         "sharesChangePercent": 0.0,
         "isNew": false,
         "todayChange": null
+      },
+      {
+        "symbol": "2379",
+        "name": "瑞昱",
+        "weight": 3.64,
+        "shares": 597,
+        "weightChange": -0.38,
+        "sharesChange": 0,
+        "sharesChangePercent": 0.0,
+        "isNew": false,
+        "todayChange": NaN
       }
     ],
     "00981A": [
       {
         "symbol": "2330",
         "name": "台積電",
-        "weight": 15.85,
+        "weight": 15.8,
         "shares": 20216,
-        "weightChange": 0.45,
+        "weightChange": -0.05,
         "sharesChange": 0,
         "sharesChangePercent": 0.0,
         "isNew": false,
@@ -1808,41 +1808,63 @@
       {
         "symbol": "2454",
         "name": "聯發科",
-        "weight": 7.76,
-        "shares": 5861,
-        "weightChange": 0.05,
-        "sharesChange": 0,
-        "sharesChangePercent": 0.0,
+        "weight": 8.65,
+        "shares": 6316,
+        "weightChange": 0.89,
+        "sharesChange": 455,
+        "sharesChangePercent": 7.76,
         "isNew": false,
         "todayChange": NaN
       },
       {
         "symbol": "3017",
         "name": "奇鋐",
-        "weight": 7.61,
-        "shares": 7542,
-        "weightChange": 0.12,
-        "sharesChange": 0,
-        "sharesChangePercent": 0.0,
+        "weight": 8.01,
+        "shares": 7732,
+        "weightChange": 0.4,
+        "sharesChange": 190,
+        "sharesChangePercent": 2.52,
         "isNew": false,
         "todayChange": NaN
       },
       {
         "symbol": "2383",
         "name": "台光電",
-        "weight": 5.41,
-        "shares": 4172,
-        "weightChange": -0.01,
-        "sharesChange": 0,
-        "sharesChangePercent": 0.0,
+        "weight": 5.79,
+        "shares": 4256,
+        "weightChange": 0.38,
+        "sharesChange": 84,
+        "sharesChangePercent": 2.01,
         "isNew": false,
         "todayChange": NaN
       },
       {
         "symbol": "3037",
         "name": "欣興",
-        "weight": 4.59,
+        "weight": 4.8,
         "shares": 19739,
+        "weightChange": 0.21,
+        "sharesChange": 0,
+        "sharesChangePercent": 0.0,
+        "isNew": false,
+        "todayChange": NaN
+      },
+      {
+        "symbol": "3711",
+        "name": "日月光投控",
+        "weight": 4.73,
+        "shares": 24525,
+        "weightChange": 0.64,
+        "sharesChange": 2420,
+        "sharesChangePercent": 10.95,
+        "isNew": false,
+        "todayChange": NaN
+      },
+      {
+        "symbol": "3653",
+        "name": "健策",
+        "weight": 4.56,
+        "shares": 2552,
         "weightChange": 0.08,
         "sharesChange": 0,
         "sharesChangePercent": 0.0,
@@ -1852,20 +1874,9 @@
       {
         "symbol": "2345",
         "name": "智邦",
-        "weight": 4.51,
+        "weight": 4.47,
         "shares": 8056,
-        "weightChange": -0.13,
-        "sharesChange": 0,
-        "sharesChangePercent": 0.0,
-        "isNew": false,
-        "todayChange": NaN
-      },
-      {
-        "symbol": "3653",
-        "name": "健策",
-        "weight": 4.48,
-        "shares": 2552,
-        "weightChange": 0.32,
+        "weightChange": -0.04,
         "sharesChange": 0,
         "sharesChangePercent": 0.0,
         "isNew": false,
@@ -1876,29 +1887,18 @@
         "name": "台指期貨 2026/12(FITXN12.TF)",
         "weight": 4.34,
         "shares": 1,
-        "weightChange": 0.04,
+        "weightChange": 0.0,
         "sharesChange": 0,
         "sharesChangePercent": 0.0,
         "isNew": false,
         "todayChange": null
       },
       {
-        "symbol": "3711",
-        "name": "日月光投控",
-        "weight": 4.09,
-        "shares": 22105,
-        "weightChange": 0.08,
-        "sharesChange": 0,
-        "sharesChangePercent": 0.0,
-        "isNew": false,
-        "todayChange": NaN
-      },
-      {
         "symbol": "6223",
         "name": "旺矽",
-        "weight": 3.98,
+        "weight": 4.17,
         "shares": 2813,
-        "weightChange": -0.13,
+        "weightChange": 0.19,
         "sharesChange": 0,
         "sharesChangePercent": 0.0,
         "isNew": false,
@@ -1909,20 +1909,20 @@
       {
         "symbol": "2330",
         "name": "台積電",
-        "weight": 17.4,
-        "shares": 5100,
-        "weightChange": 1.31,
-        "sharesChange": 0,
-        "sharesChangePercent": 0.0,
+        "weight": 16.72,
+        "shares": 4800,
+        "weightChange": -0.68,
+        "sharesChange": -300,
+        "sharesChangePercent": -5.88,
         "isNew": false,
         "todayChange": NaN
       },
       {
         "symbol": "2383",
         "name": "台光電",
-        "weight": 8.18,
+        "weight": 8.79,
         "shares": 1450,
-        "weightChange": 0.38,
+        "weightChange": 0.61,
         "sharesChange": 0,
         "sharesChangePercent": 0.0,
         "isNew": false,
@@ -1931,9 +1931,9 @@
       {
         "symbol": "3017",
         "name": "奇鋐",
-        "weight": 7.9,
+        "weight": 8.31,
         "shares": 1800,
-        "weightChange": 0.5,
+        "weightChange": 0.41,
         "sharesChange": 0,
         "sharesChangePercent": 0.0,
         "isNew": false,
@@ -1942,9 +1942,9 @@
       {
         "symbol": "2454",
         "name": "聯發科",
-        "weight": 7.49,
+        "weight": 7.94,
         "shares": 1300,
-        "weightChange": 0.41,
+        "weightChange": 0.45,
         "sharesChange": 0,
         "sharesChangePercent": 0.0,
         "isNew": false,
@@ -1953,9 +1953,9 @@
       {
         "symbol": "2059",
         "name": "川湖",
-        "weight": 6.05,
+        "weight": 6.39,
         "shares": 550,
-        "weightChange": 0.26,
+        "weightChange": 0.34,
         "sharesChange": 0,
         "sharesChangePercent": 0.0,
         "isNew": false,
@@ -1964,9 +1964,9 @@
       {
         "symbol": "3037",
         "name": "欣興",
-        "weight": 5.87,
+        "weight": 6.29,
         "shares": 5800,
-        "weightChange": 0.39,
+        "weightChange": 0.42,
         "sharesChange": 0,
         "sharesChangePercent": 0.0,
         "isNew": false,
@@ -1975,7 +1975,7 @@
       {
         "symbol": "1303",
         "name": "南亞",
-        "weight": 5.66,
+        "weight": 5.94,
         "shares": 15000,
         "weightChange": 0.28,
         "sharesChange": 0,
@@ -1986,20 +1986,9 @@
       {
         "symbol": "3189",
         "name": "景碩",
-        "weight": 4.13,
+        "weight": 4.42,
         "shares": 5000,
-        "weightChange": 0.23,
-        "sharesChange": 0,
-        "sharesChangePercent": 0.0,
-        "isNew": false,
-        "todayChange": NaN
-      },
-      {
-        "symbol": "8046",
-        "name": "南電",
-        "weight": 4.02,
-        "shares": 3600,
-        "weightChange": 0.15,
+        "weightChange": 0.29,
         "sharesChange": 0,
         "sharesChangePercent": 0.0,
         "isNew": false,
@@ -2008,9 +1997,20 @@
       {
         "symbol": "3711",
         "name": "日月光投控",
-        "weight": 3.86,
+        "weight": 4.13,
         "shares": 4800,
-        "weightChange": 0.25,
+        "weightChange": 0.27,
+        "sharesChange": 0,
+        "sharesChangePercent": 0.0,
+        "isNew": false,
+        "todayChange": NaN
+      },
+      {
+        "symbol": "8046",
+        "name": "南電",
+        "weight": 4.11,
+        "shares": 3600,
+        "weightChange": 0.09,
         "sharesChange": 0,
         "sharesChangePercent": 0.0,
         "isNew": false,
@@ -2021,9 +2021,9 @@
       {
         "symbol": "3665",
         "name": "貿聯-KY",
-        "weight": 7.45,
+        "weight": 7.52,
         "shares": 1731,
-        "weightChange": -0.36,
+        "weightChange": 0.07,
         "sharesChange": 0,
         "sharesChangePercent": 0.0,
         "isNew": false,
@@ -2032,9 +2032,9 @@
       {
         "symbol": "2330",
         "name": "台積電",
-        "weight": 6.96,
+        "weight": 6.76,
         "shares": 1246,
-        "weightChange": 0.22,
+        "weightChange": -0.2,
         "sharesChange": 0,
         "sharesChangePercent": 0.0,
         "isNew": false,
@@ -2045,7 +2045,7 @@
         "name": "奇鋐",
         "weight": 6.62,
         "shares": 921,
-        "weightChange": 0.13,
+        "weightChange": 0.0,
         "sharesChange": 0,
         "sharesChangePercent": 0.0,
         "isNew": false,
@@ -2054,9 +2054,9 @@
       {
         "symbol": "2383",
         "name": "台光電",
-        "weight": 5.64,
+        "weight": 5.76,
         "shares": 610,
-        "weightChange": 0.01,
+        "weightChange": 0.12,
         "sharesChange": 0,
         "sharesChangePercent": 0.0,
         "isNew": false,
@@ -2065,9 +2065,9 @@
       {
         "symbol": "2345",
         "name": "智邦",
-        "weight": 5.4,
+        "weight": 5.23,
         "shares": 1355,
-        "weightChange": -0.13,
+        "weightChange": -0.17,
         "sharesChange": 0,
         "sharesChangePercent": 0.0,
         "isNew": false,
@@ -2076,9 +2076,9 @@
       {
         "symbol": "3037",
         "name": "欣興",
-        "weight": 5.02,
+        "weight": 5.12,
         "shares": 3032,
-        "weightChange": 0.11,
+        "weightChange": 0.1,
         "sharesChange": 0,
         "sharesChangePercent": 0.0,
         "isNew": false,
@@ -2087,9 +2087,9 @@
       {
         "symbol": "3008",
         "name": "大立光",
-        "weight": 4.49,
+        "weight": 4.52,
         "shares": 414,
-        "weightChange": -0.13,
+        "weightChange": 0.03,
         "sharesChange": 0,
         "sharesChangePercent": 0.0,
         "isNew": false,
@@ -2098,9 +2098,9 @@
       {
         "symbol": "2059",
         "name": "川湖",
-        "weight": 4.36,
+        "weight": 4.38,
         "shares": 242,
-        "weightChange": 0.0,
+        "weightChange": 0.02,
         "sharesChange": 0,
         "sharesChangePercent": 0.0,
         "isNew": false,
@@ -2109,9 +2109,9 @@
       {
         "symbol": "8996",
         "name": "高力",
-        "weight": 4.12,
+        "weight": 4.19,
         "shares": 1743,
-        "weightChange": -0.08,
+        "weightChange": 0.07,
         "sharesChange": 0,
         "sharesChangePercent": 0.0,
         "isNew": false,
@@ -2120,9 +2120,9 @@
       {
         "symbol": "6223",
         "name": "旺矽",
-        "weight": 3.67,
+        "weight": 3.74,
         "shares": 364,
-        "weightChange": -0.11,
+        "weightChange": 0.07,
         "sharesChange": 0,
         "sharesChangePercent": 0.0,
         "isNew": false,
@@ -2133,9 +2133,9 @@
       {
         "symbol": "2330",
         "name": "台積電",
-        "weight": 8.56,
+        "weight": 8.27,
         "shares": 70,
-        "weightChange": 0.51,
+        "weightChange": -0.29,
         "sharesChange": 0,
         "sharesChangePercent": 0.0,
         "isNew": false,
@@ -2144,9 +2144,9 @@
       {
         "symbol": "3017",
         "name": "奇鋐",
-        "weight": 8.18,
+        "weight": 8.13,
         "shares": 52,
-        "weightChange": 0.39,
+        "weightChange": -0.05,
         "sharesChange": 0,
         "sharesChangePercent": 0.0,
         "isNew": false,
@@ -2155,9 +2155,9 @@
       {
         "symbol": "2383",
         "name": "台光電",
-        "weight": 7.69,
+        "weight": 7.8,
         "shares": 38,
-        "weightChange": 0.24,
+        "weightChange": 0.11,
         "sharesChange": 0,
         "sharesChangePercent": 0.0,
         "isNew": false,
@@ -2166,20 +2166,9 @@
       {
         "symbol": "2454",
         "name": "聯發科",
-        "weight": 5.57,
+        "weight": 5.59,
         "shares": 27,
-        "weightChange": 0.21,
-        "sharesChange": 0,
-        "sharesChangePercent": 0.0,
-        "isNew": false,
-        "todayChange": NaN
-      },
-      {
-        "symbol": "3653",
-        "name": "健策",
-        "weight": 4.93,
-        "shares": 18,
-        "weightChange": 0.51,
+        "weightChange": 0.02,
         "sharesChange": 0,
         "sharesChangePercent": 0.0,
         "isNew": false,
@@ -2188,9 +2177,20 @@
       {
         "symbol": "3443",
         "name": "創意",
-        "weight": 4.86,
+        "weight": 4.93,
         "shares": 17,
-        "weightChange": -0.05,
+        "weightChange": 0.07,
+        "sharesChange": 0,
+        "sharesChangePercent": 0.0,
+        "isNew": false,
+        "todayChange": NaN
+      },
+      {
+        "symbol": "3653",
+        "name": "健策",
+        "weight": 4.86,
+        "shares": 18,
+        "weightChange": -0.07,
         "sharesChange": 0,
         "sharesChangePercent": 0.0,
         "isNew": false,
@@ -2199,20 +2199,20 @@
       {
         "symbol": "6223",
         "name": "旺矽",
-        "weight": 4.63,
+        "weight": 4.7,
         "shares": 21,
-        "weightChange": 0.88,
-        "sharesChange": 4,
-        "sharesChangePercent": 23.53,
+        "weightChange": 0.07,
+        "sharesChange": 0,
+        "sharesChangePercent": 0.0,
         "isNew": false,
         "todayChange": NaN
       },
       {
         "symbol": "3491",
         "name": "昇達科",
-        "weight": 4.32,
+        "weight": 4.38,
         "shares": 52,
-        "weightChange": 0.47,
+        "weightChange": 0.06,
         "sharesChange": 0,
         "sharesChangePercent": 0.0,
         "isNew": false,
@@ -2221,9 +2221,9 @@
       {
         "symbol": "3037",
         "name": "欣興",
-        "weight": 4.2,
+        "weight": 4.27,
         "shares": 116,
-        "weightChange": 0.2,
+        "weightChange": 0.07,
         "sharesChange": 0,
         "sharesChangePercent": 0.0,
         "isNew": false,
@@ -2232,9 +2232,9 @@
       {
         "symbol": "3665",
         "name": "貿聯-KY",
-        "weight": 4.15,
+        "weight": 4.16,
         "shares": 44,
-        "weightChange": -0.07,
+        "weightChange": 0.01,
         "sharesChange": 0,
         "sharesChangePercent": 0.0,
         "isNew": false,
@@ -2245,9 +2245,9 @@
       {
         "symbol": "2454",
         "name": "聯發科",
-        "weight": 9.07,
+        "weight": 9.19,
         "shares": 957,
-        "weightChange": -0.04,
+        "weightChange": 0.12,
         "sharesChange": 0,
         "sharesChangePercent": 0.0,
         "isNew": false,
@@ -2256,9 +2256,9 @@
       {
         "symbol": "2330",
         "name": "台積電",
-        "weight": 9.04,
+        "weight": 8.82,
         "shares": 1609,
-        "weightChange": 0.18,
+        "weightChange": -0.22,
         "sharesChange": 0,
         "sharesChangePercent": 0.0,
         "isNew": false,
@@ -2267,9 +2267,9 @@
       {
         "symbol": "3105",
         "name": "穩懋",
-        "weight": 8.08,
+        "weight": 8.29,
         "shares": 7059,
-        "weightChange": 0.02,
+        "weightChange": 0.21,
         "sharesChange": 0,
         "sharesChangePercent": 0.0,
         "isNew": false,
@@ -2278,9 +2278,9 @@
       {
         "symbol": "6531",
         "name": "愛普*",
-        "weight": 6.2,
+        "weight": 6.14,
         "shares": 4637,
-        "weightChange": -0.15,
+        "weightChange": -0.06,
         "sharesChange": 0,
         "sharesChangePercent": 0.0,
         "isNew": false,
@@ -2289,9 +2289,9 @@
       {
         "symbol": "6139",
         "name": "亞翔",
-        "weight": 6.18,
+        "weight": 6.04,
         "shares": 4018,
-        "weightChange": 0.01,
+        "weightChange": -0.14,
         "sharesChange": 0,
         "sharesChangePercent": 0.0,
         "isNew": false,
@@ -2300,9 +2300,9 @@
       {
         "symbol": "3491",
         "name": "昇達科",
-        "weight": 5.07,
+        "weight": 5.2,
         "shares": 1330,
-        "weightChange": 0.36,
+        "weightChange": 0.13,
         "sharesChange": 0,
         "sharesChangePercent": 0.0,
         "isNew": false,
@@ -2311,9 +2311,9 @@
       {
         "symbol": "2383",
         "name": "台光電",
-        "weight": 3.43,
+        "weight": 3.52,
         "shares": 369,
-        "weightChange": -0.04,
+        "weightChange": 0.09,
         "sharesChange": 0,
         "sharesChangePercent": 0.0,
         "isNew": false,
@@ -2322,9 +2322,9 @@
       {
         "symbol": "3017",
         "name": "奇鋐",
-        "weight": 3.4,
+        "weight": 3.41,
         "shares": 470,
-        "weightChange": 0.03,
+        "weightChange": 0.01,
         "sharesChange": 0,
         "sharesChangePercent": 0.0,
         "isNew": false,
@@ -2333,9 +2333,9 @@
       {
         "symbol": "6223",
         "name": "旺矽",
-        "weight": 3.05,
+        "weight": 3.13,
         "shares": 301,
-        "weightChange": -0.13,
+        "weightChange": 0.08,
         "sharesChange": 0,
         "sharesChangePercent": 0.0,
         "isNew": false,
@@ -2344,9 +2344,9 @@
       {
         "symbol": "3008",
         "name": "大立光",
-        "weight": 2.95,
+        "weight": 2.98,
         "shares": 270,
-        "weightChange": -0.12,
+        "weightChange": 0.03,
         "sharesChange": 0,
         "sharesChangePercent": 0.0,
         "isNew": false,
@@ -2357,31 +2357,20 @@
       {
         "symbol": "2330",
         "name": "台積電",
-        "weight": 13.7,
+        "weight": 13.49,
         "shares": 1583,
-        "weightChange": 0.27,
+        "weightChange": -0.21,
         "sharesChange": 0,
         "sharesChangePercent": 0.0,
         "isNew": false,
         "todayChange": NaN
       },
       {
-        "symbol": "2408",
-        "name": "南亞科",
-        "weight": 4.32,
-        "shares": 3530,
-        "weightChange": 1.37,
-        "sharesChange": 1090,
-        "sharesChangePercent": 44.67,
-        "isNew": false,
-        "todayChange": NaN
-      },
-      {
         "symbol": "2308",
         "name": "台達電",
-        "weight": 4.13,
+        "weight": 4.03,
         "shares": 926,
-        "weightChange": 0.03,
+        "weightChange": -0.1,
         "sharesChange": 0,
         "sharesChangePercent": 0.0,
         "isNew": false,
@@ -2390,9 +2379,9 @@
       {
         "symbol": "6669",
         "name": "緯穎",
-        "weight": 3.65,
+        "weight": 3.57,
         "shares": 551,
-        "weightChange": 0.23,
+        "weightChange": -0.08,
         "sharesChange": 0,
         "sharesChangePercent": 0.0,
         "isNew": false,
@@ -2401,19 +2390,19 @@
       {
         "symbol": "2383",
         "name": "台光電",
-        "weight": 3.38,
+        "weight": 3.5,
         "shares": 236,
-        "weightChange": -0.04,
+        "weightChange": 0.12,
         "sharesChange": 0,
         "sharesChangePercent": 0.0,
         "isNew": false,
         "todayChange": NaN
       },
       {
-        "symbol": "3036",
-        "name": "文曄",
-        "weight": 3.29,
-        "shares": 4791,
+        "symbol": "3711",
+        "name": "日月光投控",
+        "weight": 3.49,
+        "shares": 1659,
         "weightChange": null,
         "sharesChange": null,
         "sharesChangePercent": null,
@@ -2421,11 +2410,44 @@
         "todayChange": NaN
       },
       {
+        "symbol": "3036",
+        "name": "文曄",
+        "weight": 3.13,
+        "shares": 4791,
+        "weightChange": -0.16,
+        "sharesChange": 0,
+        "sharesChangePercent": 0.0,
+        "isNew": false,
+        "todayChange": NaN
+      },
+      {
         "symbol": "3037",
         "name": "欣興",
-        "weight": 3.03,
+        "weight": 3.13,
         "shares": 1180,
-        "weightChange": 0.03,
+        "weightChange": 0.1,
+        "sharesChange": 0,
+        "sharesChangePercent": 0.0,
+        "isNew": false,
+        "todayChange": NaN
+      },
+      {
+        "symbol": "6442",
+        "name": "光聖",
+        "weight": 3.04,
+        "shares": 781,
+        "weightChange": null,
+        "sharesChange": null,
+        "sharesChangePercent": null,
+        "isNew": true,
+        "todayChange": NaN
+      },
+      {
+        "symbol": "7769",
+        "name": "鴻勁",
+        "weight": 2.96,
+        "shares": 236,
+        "weightChange": 0.1,
         "sharesChange": 0,
         "sharesChangePercent": 0.0,
         "isNew": false,
@@ -2434,31 +2456,9 @@
       {
         "symbol": "2059",
         "name": "川湖",
-        "weight": 2.87,
+        "weight": 2.93,
         "shares": 103,
-        "weightChange": -0.05,
-        "sharesChange": 0,
-        "sharesChangePercent": 0.0,
-        "isNew": false,
-        "todayChange": NaN
-      },
-      {
-        "symbol": "7769",
-        "name": "鴻勁",
-        "weight": 2.86,
-        "shares": 236,
-        "weightChange": -0.08,
-        "sharesChange": 0,
-        "sharesChangePercent": 0.0,
-        "isNew": false,
-        "todayChange": NaN
-      },
-      {
-        "symbol": "2376",
-        "name": "技嘉",
-        "weight": 2.85,
-        "shares": 2621,
-        "weightChange": 0.01,
+        "weightChange": 0.06,
         "sharesChange": 0,
         "sharesChangePercent": 0.0,
         "isNew": false,
@@ -2469,9 +2469,9 @@
       {
         "symbol": "2330",
         "name": "台積電",
-        "weight": 10.53,
+        "weight": 10.37,
         "shares": 753,
-        "weightChange": 0.25,
+        "weightChange": -0.16,
         "sharesChange": 0,
         "sharesChangePercent": 0.0,
         "isNew": false,
@@ -2480,9 +2480,9 @@
       {
         "symbol": "2454",
         "name": "聯發科",
-        "weight": 6.26,
+        "weight": 6.39,
         "shares": 265,
-        "weightChange": 0.01,
+        "weightChange": 0.13,
         "sharesChange": 0,
         "sharesChangePercent": 0.0,
         "isNew": false,
@@ -2491,9 +2491,9 @@
       {
         "symbol": "2383",
         "name": "台光電",
-        "weight": 5.39,
+        "weight": 5.58,
         "shares": 233,
-        "weightChange": -0.04,
+        "weightChange": 0.19,
         "sharesChange": 0,
         "sharesChangePercent": 0.0,
         "isNew": false,
@@ -2502,9 +2502,9 @@
       {
         "symbol": "1303",
         "name": "南亞",
-        "weight": 4.48,
+        "weight": 4.54,
         "shares": 2900,
-        "weightChange": -0.02,
+        "weightChange": 0.06,
         "sharesChange": 0,
         "sharesChangePercent": 0.0,
         "isNew": false,
@@ -2513,9 +2513,20 @@
       {
         "symbol": "2059",
         "name": "川湖",
-        "weight": 3.79,
+        "weight": 3.86,
         "shares": 84,
-        "weightChange": -0.03,
+        "weightChange": 0.07,
+        "sharesChange": 0,
+        "sharesChangePercent": 0.0,
+        "isNew": false,
+        "todayChange": NaN
+      },
+      {
+        "symbol": "3653",
+        "name": "健策",
+        "weight": 3.02,
+        "shares": 96,
+        "weightChange": 0.01,
         "sharesChange": 0,
         "sharesChangePercent": 0.0,
         "isNew": false,
@@ -2524,42 +2535,20 @@
       {
         "symbol": "台灣證交所加權股價指數(FITXN12.TF)",
         "name": "台灣證交所加權股價指數(FITXN12.TF)",
-        "weight": 3.03,
+        "weight": 2.99,
         "shares": 0,
-        "weightChange": 0.01,
+        "weightChange": -0.04,
         "sharesChange": 0,
         "sharesChangePercent": 0.0,
         "isNew": false,
         "todayChange": null
       },
       {
-        "symbol": "3653",
-        "name": "健策",
-        "weight": 3.01,
-        "shares": 96,
-        "weightChange": 0.21,
-        "sharesChange": 0,
-        "sharesChangePercent": 0.0,
-        "isNew": false,
-        "todayChange": NaN
-      },
-      {
         "symbol": "2317",
         "name": "鴻海",
-        "weight": 2.96,
+        "weight": 2.9,
         "shares": 2108,
-        "weightChange": 0.06,
-        "sharesChange": 0,
-        "sharesChangePercent": 0.0,
-        "isNew": false,
-        "todayChange": NaN
-      },
-      {
-        "symbol": "2308",
-        "name": "台達電",
-        "weight": 2.92,
-        "shares": 404,
-        "weightChange": 0.04,
+        "weightChange": -0.06,
         "sharesChange": 0,
         "sharesChangePercent": 0.0,
         "isNew": false,
@@ -2568,9 +2557,20 @@
       {
         "symbol": "3017",
         "name": "奇鋐",
-        "weight": 2.83,
+        "weight": 2.86,
         "shares": 157,
-        "weightChange": 0.04,
+        "weightChange": 0.03,
+        "sharesChange": 0,
+        "sharesChangePercent": 0.0,
+        "isNew": false,
+        "todayChange": NaN
+      },
+      {
+        "symbol": "2308",
+        "name": "台達電",
+        "weight": 2.84,
+        "shares": 404,
+        "weightChange": -0.08,
         "sharesChange": 0,
         "sharesChangePercent": 0.0,
         "isNew": false,
@@ -2581,9 +2581,9 @@
       {
         "symbol": "3017",
         "name": "奇鋐",
-        "weight": 3.89,
+        "weight": 3.97,
         "shares": 120,
-        "weightChange": 0.02,
+        "weightChange": 0.08,
         "sharesChange": 0,
         "sharesChangePercent": 0.0,
         "isNew": false,
@@ -2592,9 +2592,9 @@
       {
         "symbol": "6505",
         "name": "台塑化",
-        "weight": 3.72,
+        "weight": 3.68,
         "shares": 3730,
-        "weightChange": 0.04,
+        "weightChange": -0.04,
         "sharesChange": 0,
         "sharesChangePercent": 0.0,
         "isNew": false,
@@ -2603,9 +2603,9 @@
       {
         "symbol": "1303",
         "name": "南亞",
-        "weight": 3.21,
+        "weight": 3.26,
         "shares": 1151,
-        "weightChange": -0.01,
+        "weightChange": 0.05,
         "sharesChange": 0,
         "sharesChangePercent": 0.0,
         "isNew": false,
@@ -2614,20 +2614,9 @@
       {
         "symbol": "2603",
         "name": "長榮",
-        "weight": 2.89,
+        "weight": 2.8,
         "shares": 1003,
-        "weightChange": -0.03,
-        "sharesChange": 0,
-        "sharesChangePercent": 0.0,
-        "isNew": false,
-        "todayChange": NaN
-      },
-      {
-        "symbol": "2395",
-        "name": "研華",
-        "weight": 2.5,
-        "shares": 360,
-        "weightChange": 0.07,
+        "weightChange": -0.09,
         "sharesChange": 0,
         "sharesChangePercent": 0.0,
         "isNew": false,
@@ -2636,9 +2625,20 @@
       {
         "symbol": "2059",
         "name": "川湖",
-        "weight": 2.44,
+        "weight": 2.5,
         "shares": 30,
-        "weightChange": -0.02,
+        "weightChange": 0.06,
+        "sharesChange": 0,
+        "sharesChangePercent": 0.0,
+        "isNew": false,
+        "todayChange": NaN
+      },
+      {
+        "symbol": "2395",
+        "name": "研華",
+        "weight": 2.43,
+        "shares": 360,
+        "weightChange": -0.07,
         "sharesChange": 0,
         "sharesChangePercent": 0.0,
         "isNew": false,
@@ -2647,7 +2647,7 @@
       {
         "symbol": "1326",
         "name": "台化",
-        "weight": 2.38,
+        "weight": 2.37,
         "shares": 3306,
         "weightChange": -0.01,
         "sharesChange": 0,
@@ -2658,9 +2658,9 @@
       {
         "symbol": "2330",
         "name": "台積電",
-        "weight": 2.34,
+        "weight": 2.32,
         "shares": 93,
-        "weightChange": 0.05,
+        "weightChange": -0.02,
         "sharesChange": 0,
         "sharesChangePercent": 0.0,
         "isNew": false,
@@ -2669,9 +2669,9 @@
       {
         "symbol": "3711",
         "name": "日月光投控",
-        "weight": 2.22,
+        "weight": 2.31,
         "shares": 374,
-        "weightChange": 0.03,
+        "weightChange": 0.09,
         "sharesChange": 0,
         "sharesChangePercent": 0.0,
         "isNew": false,
@@ -2680,9 +2680,9 @@
       {
         "symbol": "2408",
         "name": "南亞科",
-        "weight": 2.2,
+        "weight": 2.29,
         "shares": 619,
-        "weightChange": 0.03,
+        "weightChange": 0.09,
         "sharesChange": 0,
         "sharesChangePercent": 0.0,
         "isNew": false,
@@ -2693,9 +2693,9 @@
       {
         "symbol": "2330",
         "name": "台積電",
-        "weight": 16.04,
+        "weight": 15.92,
         "shares": 8750,
-        "weightChange": 0.28,
+        "weightChange": -0.12,
         "sharesChange": 0,
         "sharesChangePercent": 0.0,
         "isNew": false,
@@ -2704,31 +2704,31 @@
       {
         "symbol": "3017",
         "name": "奇鋐",
-        "weight": 6.56,
-        "shares": 2780,
-        "weightChange": 0.22,
-        "sharesChange": 80,
-        "sharesChangePercent": 2.96,
+        "weight": 6.82,
+        "shares": 2830,
+        "weightChange": 0.26,
+        "sharesChange": 50,
+        "sharesChangePercent": 1.8,
         "isNew": false,
         "todayChange": NaN
       },
       {
         "symbol": "2454",
         "name": "聯發科",
-        "weight": 6.04,
-        "shares": 1950,
-        "weightChange": -0.03,
-        "sharesChange": 0,
-        "sharesChangePercent": 0.0,
+        "weight": 6.38,
+        "shares": 2000,
+        "weightChange": 0.34,
+        "sharesChange": 50,
+        "sharesChangePercent": 2.56,
         "isNew": false,
         "todayChange": NaN
       },
       {
         "symbol": "3653",
         "name": "健策",
-        "weight": 4.23,
+        "weight": 4.28,
         "shares": 1030,
-        "weightChange": 0.26,
+        "weightChange": 0.05,
         "sharesChange": 0,
         "sharesChangePercent": 0.0,
         "isNew": false,
@@ -2737,9 +2737,9 @@
       {
         "symbol": "3037",
         "name": "欣興",
-        "weight": 3.91,
+        "weight": 4.08,
         "shares": 7200,
-        "weightChange": 0.02,
+        "weightChange": 0.17,
         "sharesChange": 0,
         "sharesChangePercent": 0.0,
         "isNew": false,
@@ -2748,20 +2748,20 @@
       {
         "symbol": "2383",
         "name": "台光電",
-        "weight": 3.64,
-        "shares": 1200,
-        "weightChange": -0.05,
-        "sharesChange": 0,
-        "sharesChangePercent": 0.0,
+        "weight": 3.98,
+        "shares": 1256,
+        "weightChange": 0.34,
+        "sharesChange": 56,
+        "sharesChangePercent": 4.67,
         "isNew": false,
         "todayChange": NaN
       },
       {
         "symbol": "3443",
         "name": "創意",
-        "weight": 3.43,
+        "weight": 3.57,
         "shares": 800,
-        "weightChange": -0.19,
+        "weightChange": 0.14,
         "sharesChange": 0,
         "sharesChangePercent": 0.0,
         "isNew": false,
@@ -2770,9 +2770,9 @@
       {
         "symbol": "6223",
         "name": "旺矽",
-        "weight": 3.07,
+        "weight": 3.21,
         "shares": 930,
-        "weightChange": -0.14,
+        "weightChange": 0.14,
         "sharesChange": 0,
         "sharesChangePercent": 0.0,
         "isNew": false,
@@ -2781,9 +2781,9 @@
       {
         "symbol": "1303",
         "name": "南亞",
-        "weight": 3.06,
+        "weight": 3.12,
         "shares": 15100,
-        "weightChange": -0.03,
+        "weightChange": 0.06,
         "sharesChange": 0,
         "sharesChangePercent": 0.0,
         "isNew": false,
@@ -2792,11 +2792,11 @@
       {
         "symbol": "6669",
         "name": "緯穎",
-        "weight": 2.68,
-        "shares": 1910,
-        "weightChange": 0.16,
-        "sharesChange": 0,
-        "sharesChangePercent": 0.0,
+        "weight": 2.7,
+        "shares": 1950,
+        "weightChange": 0.02,
+        "sharesChange": 40,
+        "sharesChangePercent": 2.09,
         "isNew": false,
         "todayChange": NaN
       }
@@ -2807,287 +2807,287 @@
       {
         "symbol": "2383",
         "name": "台光電",
-        "change": 1.17
+        "change": 1.23
       },
       {
         "symbol": "2882",
         "name": "國泰金",
-        "change": -1.14
+        "change": -1.09
       },
       {
-        "symbol": "2308",
-        "name": "台達電",
-        "change": 0.31
+        "symbol": "2454",
+        "name": "聯發科",
+        "change": -0.23
       },
       {
         "symbol": "2330",
         "name": "台積電",
-        "change": -0.29
+        "change": -0.13
       },
       {
-        "symbol": "2317",
-        "name": "鴻海",
-        "change": -0.15
+        "symbol": "2308",
+        "name": "台達電",
+        "change": 0.11
       }
     ],
     "006208": [
       {
         "symbol": "2383",
         "name": "台光電",
-        "change": 1.18
+        "change": 1.24
       },
       {
         "symbol": "2882",
         "name": "國泰金",
-        "change": -1.14
+        "change": -1.1
+      },
+      {
+        "symbol": "2454",
+        "name": "聯發科",
+        "change": -0.22
       },
       {
         "symbol": "2308",
         "name": "台達電",
-        "change": 0.3
-      },
-      {
-        "symbol": "2330",
-        "name": "台積電",
-        "change": -0.29
-      },
-      {
-        "symbol": "2317",
-        "name": "鴻海",
-        "change": -0.15
-      }
-    ],
-    "0051": [
-      {
-        "symbol": "2002",
-        "name": "中鋼",
-        "change": -2.18
-      },
-      {
-        "symbol": "2313",
-        "name": "華通",
-        "change": 2.07
-      },
-      {
-        "symbol": "3044",
-        "name": "健鼎",
-        "change": 0.22
-      },
-      {
-        "symbol": "2379",
-        "name": "瑞昱",
-        "change": 0.18
-      },
-      {
-        "symbol": "5876",
-        "name": "上海商銀",
-        "change": -0.16
-      }
-    ],
-    "0052": [
-      {
-        "symbol": "2357",
-        "name": "華碩",
-        "change": -0.71
-      },
-      {
-        "symbol": "2327",
-        "name": "國巨*",
-        "change": 0.69
-      },
-      {
-        "symbol": "2330",
-        "name": "台積電",
-        "change": -0.63
-      },
-      {
-        "symbol": "2317",
-        "name": "鴻海",
-        "change": -0.19
-      },
-      {
-        "symbol": "2383",
-        "name": "台光電",
-        "change": 0.19
-      }
-    ],
-    "0056": [
-      {
-        "symbol": "2408",
-        "name": "南亞科",
-        "change": 3.03
-      },
-      {
-        "symbol": "1216",
-        "name": "統一",
-        "change": -2.89
-      },
-      {
-        "symbol": "1303",
-        "name": "南亞",
-        "change": 0.88
-      },
-      {
-        "symbol": "2880",
-        "name": "華南金",
-        "change": -0.79
-      },
-      {
-        "symbol": "2886",
-        "name": "兆豐金",
-        "change": -0.63
-      }
-    ],
-    "00878": [
-      {
-        "symbol": "2412",
-        "name": "中華電",
-        "change": 5.42
-      },
-      {
-        "symbol": "2603",
-        "name": "長榮",
-        "change": -4.58
+        "change": 0.11
       },
       {
         "symbol": "2303",
         "name": "聯電",
-        "change": 3.9
+        "change": -0.09
+      }
+    ],
+    "0051": [
+      {
+        "symbol": "2801",
+        "name": "彰銀",
+        "change": -2.19
+      },
+      {
+        "symbol": "2313",
+        "name": "華通",
+        "change": 2.18
+      },
+      {
+        "symbol": "2379",
+        "name": "瑞昱",
+        "change": 0.13
+      },
+      {
+        "symbol": "3481",
+        "name": "群創",
+        "change": 0.11
+      },
+      {
+        "symbol": "3034",
+        "name": "聯詠",
+        "change": 0.06
+      }
+    ],
+    "0052": [
+      {
+        "symbol": "2327",
+        "name": "國巨*",
+        "change": 0.71
+      },
+      {
+        "symbol": "2357",
+        "name": "華碩",
+        "change": -0.69
+      },
+      {
+        "symbol": "2330",
+        "name": "台積電",
+        "change": -0.42
+      },
+      {
+        "symbol": "2454",
+        "name": "聯發科",
+        "change": -0.31
+      },
+      {
+        "symbol": "2383",
+        "name": "台光電",
+        "change": 0.16
+      }
+    ],
+    "0056": [
+      {
+        "symbol": "2890",
+        "name": "永豐金",
+        "change": -0.55
+      },
+      {
+        "symbol": "2886",
+        "name": "兆豐金",
+        "change": -0.54
+      },
+      {
+        "symbol": "1303",
+        "name": "南亞",
+        "change": 0.41
+      },
+      {
+        "symbol": "2408",
+        "name": "南亞科",
+        "change": 0.29
       },
       {
         "symbol": "2880",
         "name": "華南金",
-        "change": -3.86
-      },
-      {
-        "symbol": "2881",
-        "name": "富邦金",
-        "change": -3.4
+        "change": -0.21
       }
     ],
-    "00919": [
+    "00878": [
       {
-        "symbol": "2891",
-        "name": "中信金",
-        "change": -0.54
-      },
-      {
-        "symbol": "2881",
-        "name": "富邦金",
-        "change": -0.53
-      },
-      {
-        "symbol": "2382",
-        "name": "廣達",
-        "change": 0.51
+        "symbol": "2303",
+        "name": "聯電",
+        "change": 4.3
       },
       {
         "symbol": "2603",
         "name": "長榮",
-        "change": 0.36
+        "change": -4.16
       },
       {
-        "symbol": "2887",
-        "name": "台新新光金",
-        "change": -0.2
-      }
-    ],
-    "00929": [
-      {
-        "symbol": "115/12台股期貨(FITXN12.TF)",
-        "name": "115/12台股期貨(FITXN12.TF)",
-        "change": 3.01
-      },
-      {
-        "symbol": "115/12台股期貨(FITXN*1.TF)",
-        "name": "115/12台股期貨(FITXN*1.TF)",
-        "change": -3.0
+        "symbol": "2880",
+        "name": "華南金",
+        "change": -3.51
       },
       {
         "symbol": "3045",
         "name": "台灣大",
-        "change": -0.34
+        "change": 3.26
       },
       {
         "symbol": "2412",
         "name": "中華電",
+        "change": 2.25
+      }
+    ],
+    "00919": [
+      {
+        "symbol": "2887",
+        "name": "台新新光金",
         "change": -0.29
+      },
+      {
+        "symbol": "2379",
+        "name": "瑞昱",
+        "change": 0.19
+      },
+      {
+        "symbol": "2881",
+        "name": "富邦金",
+        "change": -0.18
+      },
+      {
+        "symbol": "2883",
+        "name": "凱基金",
+        "change": -0.18
+      },
+      {
+        "symbol": "3034",
+        "name": "聯詠",
+        "change": 0.14
+      }
+    ],
+    "00929": [
+      {
+        "symbol": "2379",
+        "name": "瑞昱",
+        "change": 0.3
+      },
+      {
+        "symbol": "3034",
+        "name": "聯詠",
+        "change": 0.16
       },
       {
         "symbol": "4904",
         "name": "遠傳",
-        "change": -0.27
+        "change": -0.13
+      },
+      {
+        "symbol": "3045",
+        "name": "台灣大",
+        "change": -0.12
+      },
+      {
+        "symbol": "2357",
+        "name": "華碩",
+        "change": -0.09
       }
     ],
     "00940": [
-      {
-        "symbol": "6505",
-        "name": "台塑化",
-        "change": 3.11
-      },
-      {
-        "symbol": "6139",
-        "name": "亞翔",
-        "change": 2.88
-      },
-      {
-        "symbol": "2451",
-        "name": "創見",
-        "change": 2.86
-      },
       {
         "symbol": "1476",
         "name": "儒鴻",
         "change": 2.8
       },
       {
-        "symbol": "3034",
-        "name": "聯詠",
-        "change": -2.67
+        "symbol": "1216",
+        "name": "統一",
+        "change": -2.68
+      },
+      {
+        "symbol": "6505",
+        "name": "台塑化",
+        "change": 0.39
+      },
+      {
+        "symbol": "2404",
+        "name": "漢唐",
+        "change": 0.17
+      },
+      {
+        "symbol": "3293",
+        "name": "鈊象",
+        "change": 0.1
       }
     ],
     "00939": [
       {
         "symbol": "2883",
         "name": "凱基金",
-        "change": -4.39
+        "change": -4.47
       },
       {
         "symbol": "2603",
         "name": "長榮",
-        "change": 4.37
+        "change": 4.36
       },
       {
         "symbol": "2886",
         "name": "兆豐金",
-        "change": -0.67
+        "change": -0.62
+      },
+      {
+        "symbol": "2887",
+        "name": "台新新光金",
+        "change": -0.2
       },
       {
         "symbol": "2880",
         "name": "華南金",
-        "change": -0.66
-      },
-      {
-        "symbol": "2882",
-        "name": "國泰金",
-        "change": 0.2
+        "change": -0.19
       }
     ],
     "00713": [
       {
-        "symbol": "2880",
-        "name": "華南金",
-        "change": -0.61
-      },
-      {
         "symbol": "2892",
         "name": "第一金",
-        "change": -0.53
+        "change": -0.66
       },
       {
-        "symbol": "3045",
-        "name": "台灣大",
+        "symbol": "2884",
+        "name": "玉山金",
         "change": -0.18
+      },
+      {
+        "symbol": "2880",
+        "name": "華南金",
+        "change": -0.17
       },
       {
         "symbol": "1216",
@@ -3095,387 +3095,387 @@
         "change": 0.14
       },
       {
-        "symbol": "4904",
-        "name": "遠傳",
-        "change": -0.07
+        "symbol": "2912",
+        "name": "統一超",
+        "change": 0.13
       }
     ],
     "00850": [
       {
+        "symbol": "2454",
+        "name": "聯發科",
+        "change": -0.39
+      },
+      {
         "symbol": "臺股期貨 202612(FITXN12.TF)",
         "name": "臺股期貨 202612(FITXN12.TF)",
-        "change": 2.85
-      },
-      {
-        "symbol": "臺股期貨 202612(FITXN*1.TF)",
-        "name": "臺股期貨 202612(FITXN*1.TF)",
-        "change": -2.48
-      },
-      {
-        "symbol": "2308",
-        "name": "台達電",
-        "change": 0.41
+        "change": 0.35
       },
       {
         "symbol": "2330",
         "name": "台積電",
-        "change": -0.28
+        "change": -0.18
       },
       {
-        "symbol": "2317",
-        "name": "鴻海",
-        "change": -0.23
+        "symbol": "2303",
+        "name": "聯電",
+        "change": -0.15
+      },
+      {
+        "symbol": "2308",
+        "name": "台達電",
+        "change": 0.14
       }
     ],
     "00881": [
       {
         "symbol": "3037",
         "name": "欣興",
-        "change": 1.81
+        "change": 1.89
       },
       {
         "symbol": "3231",
         "name": "緯創",
-        "change": -1.79
+        "change": -1.75
       },
       {
         "symbol": "2330",
         "name": "台積電",
-        "change": -1.26
+        "change": -0.75
       },
       {
-        "symbol": "2308",
-        "name": "台達電",
-        "change": 0.45
+        "symbol": "2454",
+        "name": "聯發科",
+        "change": -0.56
       },
       {
-        "symbol": "2317",
-        "name": "鴻海",
-        "change": -0.37
+        "symbol": "3017",
+        "name": "奇鋐",
+        "change": 0.29
       }
     ],
     "00946": [
       {
-        "symbol": "2357",
-        "name": "華碩",
-        "change": -0.43
+        "symbol": "2382",
+        "name": "廣達",
+        "change": -7.91
       },
       {
-        "symbol": "2474",
-        "name": "可成",
-        "change": -0.36
-      },
-      {
-        "symbol": "2385",
-        "name": "群光",
-        "change": 0.36
+        "symbol": "台指期202612(FITXN12.TF)",
+        "name": "台指期202612(FITXN12.TF)",
+        "change": 6.36
       },
       {
         "symbol": "2379",
         "name": "瑞昱",
-        "change": 0.33
+        "change": -6.27
       },
       {
-        "symbol": "8112",
-        "name": "至上",
-        "change": 0.15
+        "symbol": "2474",
+        "name": "可成",
+        "change": -5.89
+      },
+      {
+        "symbol": "6669",
+        "name": "緯穎",
+        "change": 5.15
       }
     ],
     "00944": [
       {
         "symbol": "台灣證交所加權股價指數(FITXN12.TF)",
         "name": "台灣證交所加權股價指數(FITXN12.TF)",
-        "change": 4.01
+        "change": 4.14
       },
       {
         "symbol": "台灣證交所加權股價指數(FITXN*1.TF)",
         "name": "台灣證交所加權股價指數(FITXN*1.TF)",
-        "change": -3.88
+        "change": -4.0
       },
       {
-        "symbol": "3231",
-        "name": "緯創",
-        "change": 2.64
+        "symbol": "2027",
+        "name": "大成鋼",
+        "change": -0.16
       },
       {
-        "symbol": "3045",
-        "name": "台灣大",
-        "change": -2.56
+        "symbol": "3293",
+        "name": "鈊象",
+        "change": 0.13
       },
       {
-        "symbol": "4967",
-        "name": "十銓",
+        "symbol": "2618",
+        "name": "長榮航",
         "change": 0.11
       }
     ],
     "00947": [
       {
-        "symbol": "台指202612(FITXN*1.TF)",
-        "name": "台指202612(FITXN*1.TF)",
-        "change": -3.85
-      },
-      {
-        "symbol": "台指202612(FITXN12.TF)",
-        "name": "台指202612(FITXN12.TF)",
-        "change": 3.79
-      },
-      {
-        "symbol": "3443",
-        "name": "創意",
-        "change": -2.79
-      },
-      {
-        "symbol": "2308",
-        "name": "台達電",
-        "change": 1.63
+        "symbol": "2454",
+        "name": "聯發科",
+        "change": -0.69
       },
       {
         "symbol": "5274",
         "name": "信驊",
-        "change": 0.58
+        "change": 0.68
+      },
+      {
+        "symbol": "3443",
+        "name": "創意",
+        "change": -0.43
+      },
+      {
+        "symbol": "2408",
+        "name": "南亞科",
+        "change": 0.4
+      },
+      {
+        "symbol": "8299",
+        "name": "群聯",
+        "change": 0.31
       }
     ],
     "00981A": [
       {
-        "symbol": "台指期貨 2026/12(FITXN12.TF)",
-        "name": "台指期貨 2026/12(FITXN12.TF)",
-        "change": 4.34
+        "symbol": "3017",
+        "name": "奇鋐",
+        "change": 1.52
       },
       {
-        "symbol": "2327",
-        "name": "國巨*",
-        "change": -3.29
+        "symbol": "3711",
+        "name": "日月光投控",
+        "change": 1.38
       },
       {
-        "symbol": "2330",
-        "name": "台積電",
-        "change": -2.37
+        "symbol": "2383",
+        "name": "台光電",
+        "change": 0.93
       },
       {
-        "symbol": "2454",
-        "name": "聯發科",
-        "change": -1.51
+        "symbol": "3653",
+        "name": "健策",
+        "change": 0.92
       },
       {
-        "symbol": "6223",
-        "name": "旺矽",
-        "change": -0.53
+        "symbol": "2345",
+        "name": "智邦",
+        "change": 0.56
       }
     ],
     "00991A": [
       {
-        "symbol": "2454",
-        "name": "聯發科",
-        "change": -1.3
-      },
-      {
         "symbol": "2330",
         "name": "台積電",
-        "change": -1.09
+        "change": 3.57
       },
       {
-        "symbol": "8046",
-        "name": "南電",
-        "change": -0.93
+        "symbol": "3017",
+        "name": "奇鋐",
+        "change": 2.51
       },
       {
-        "symbol": "3189",
-        "name": "景碩",
-        "change": -0.7
+        "symbol": "2383",
+        "name": "台光電",
+        "change": 2.28
+      },
+      {
+        "symbol": "2059",
+        "name": "川湖",
+        "change": 1.94
       },
       {
         "symbol": "3037",
         "name": "欣興",
-        "change": -0.59
+        "change": 1.59
       }
     ],
     "00992A": [
       {
         "symbol": "3008",
         "name": "大立光",
-        "change": 4.49
+        "change": 4.52
       },
       {
         "symbol": "2059",
         "name": "川湖",
-        "change": 4.36
+        "change": 4.38
       },
       {
-        "symbol": "3443",
-        "name": "創意",
-        "change": -4.08
+        "symbol": "2454",
+        "name": "聯發科",
+        "change": -3.89
       },
       {
         "symbol": "1815",
         "name": "富喬",
-        "change": -3.75
+        "change": -3.7
       },
       {
-        "symbol": "8996",
-        "name": "高力",
-        "change": -0.71
+        "symbol": "2330",
+        "name": "台積電",
+        "change": -0.47
       }
     ],
     "00987A": [
       {
         "symbol": "6223",
         "name": "旺矽",
-        "change": 4.63
-      },
-      {
-        "symbol": "3665",
-        "name": "貿聯-KY",
-        "change": 4.15
-      },
-      {
-        "symbol": "6510",
-        "name": "精測",
-        "change": -3.97
+        "change": 4.7
       },
       {
         "symbol": "1815",
         "name": "富喬",
-        "change": -3.85
+        "change": -3.48
       },
       {
         "symbol": "2383",
         "name": "台光電",
-        "change": 2.22
-      }
-    ],
-    "00982A": [
-      {
-        "symbol": "2330",
-        "name": "台積電",
-        "change": -0.47
-      },
-      {
-        "symbol": "6531",
-        "name": "愛普*",
-        "change": -0.41
-      },
-      {
-        "symbol": "2454",
-        "name": "聯發科",
-        "change": -0.4
-      },
-      {
-        "symbol": "2383",
-        "name": "台光電",
-        "change": 0.37
-      },
-      {
-        "symbol": "3017",
-        "name": "奇鋐",
-        "change": 0.34
-      }
-    ],
-    "00985A": [
-      {
-        "symbol": "2408",
-        "name": "南亞科",
-        "change": 4.32
+        "change": 2.55
       },
       {
         "symbol": "3653",
         "name": "健策",
-        "change": -3.61
-      },
-      {
-        "symbol": "2059",
-        "name": "川湖",
-        "change": 2.87
-      },
-      {
-        "symbol": "2376",
-        "name": "技嘉",
-        "change": 2.85
-      },
-      {
-        "symbol": "3081",
-        "name": "聯亞",
-        "change": -2.67
-      }
-    ],
-    "00980A": [
-      {
-        "symbol": "台灣證交所加權股價指數(FITXN12.TF)",
-        "name": "台灣證交所加權股價指數(FITXN12.TF)",
-        "change": 3.03
+        "change": 0.98
       },
       {
         "symbol": "3017",
         "name": "奇鋐",
-        "change": 2.83
+        "change": 0.93
+      }
+    ],
+    "00982A": [
+      {
+        "symbol": "2454",
+        "name": "聯發科",
+        "change": -0.73
       },
       {
-        "symbol": "台灣證交所加權股價指數(FITXN*1.TF)",
-        "name": "台灣證交所加權股價指數(FITXN*1.TF)",
-        "change": -2.69
+        "symbol": "6531",
+        "name": "愛普*",
+        "change": -0.58
       },
       {
-        "symbol": "3037",
-        "name": "欣興",
-        "change": -2.52
+        "symbol": "3491",
+        "name": "昇達科",
+        "change": 0.49
+      },
+      {
+        "symbol": "2330",
+        "name": "台積電",
+        "change": -0.36
       },
       {
         "symbol": "2383",
         "name": "台光電",
-        "change": 2.16
+        "change": 0.31
       }
     ],
-    "00984A": [
+    "00985A": [
       {
-        "symbol": "3443",
-        "name": "創意",
-        "change": -2.47
+        "symbol": "3653",
+        "name": "健策",
+        "change": -4.62
+      },
+      {
+        "symbol": "3711",
+        "name": "日月光投控",
+        "change": 3.49
+      },
+      {
+        "symbol": "3036",
+        "name": "文曄",
+        "change": 3.13
+      },
+      {
+        "symbol": "6442",
+        "name": "光聖",
+        "change": 3.04
       },
       {
         "symbol": "2059",
         "name": "川湖",
-        "change": 2.44
+        "change": 2.93
+      }
+    ],
+    "00980A": [
+      {
+        "symbol": "台灣證交所加權股價指數(FITXN*1.TF)",
+        "name": "台灣證交所加權股價指數(FITXN*1.TF)",
+        "change": -3.09
+      },
+      {
+        "symbol": "台灣證交所加權股價指數(FITXN12.TF)",
+        "name": "台灣證交所加權股價指數(FITXN12.TF)",
+        "change": 2.99
       },
       {
         "symbol": "3017",
         "name": "奇鋐",
-        "change": 0.43
+        "change": 2.86
       },
       {
-        "symbol": "1303",
-        "name": "南亞",
-        "change": 0.17
+        "symbol": "3037",
+        "name": "欣興",
+        "change": -2.45
+      },
+      {
+        "symbol": "2383",
+        "name": "台光電",
+        "change": 2.26
+      }
+    ],
+    "00984A": [
+      {
+        "symbol": "2059",
+        "name": "川湖",
+        "change": 2.5
+      },
+      {
+        "symbol": "3443",
+        "name": "創意",
+        "change": -2.26
+      },
+      {
+        "symbol": "3017",
+        "name": "奇鋐",
+        "change": 0.38
       },
       {
         "symbol": "6505",
         "name": "台塑化",
-        "change": -0.11
+        "change": 0.24
+      },
+      {
+        "symbol": "2603",
+        "name": "長榮",
+        "change": -0.16
       }
     ],
     "00403A": [
       {
         "symbol": "6669",
         "name": "緯穎",
-        "change": 2.68
+        "change": 2.7
       },
       {
         "symbol": "2327",
         "name": "國巨*",
-        "change": -2.68
-      },
-      {
-        "symbol": "2330",
-        "name": "台積電",
-        "change": -1.01
-      },
-      {
-        "symbol": "3443",
-        "name": "創意",
-        "change": -0.9
+        "change": -2.53
       },
       {
         "symbol": "3017",
         "name": "奇鋐",
-        "change": 0.78
+        "change": 1.23
+      },
+      {
+        "symbol": "3653",
+        "name": "健策",
+        "change": 0.76
+      },
+      {
+        "symbol": "2383",
+        "name": "台光電",
+        "change": 0.54
       }
     ]
   },
@@ -400833,6 +400833,2808 @@
           "weightChange": 0.16,
           "sharesChange": 0,
           "sharesChangePercent": 0.0,
+          "isNew": false,
+          "todayChange": NaN
+        }
+      ]
+    },
+    "2026-11-30": {
+      "0050": [
+        {
+          "symbol": "2330",
+          "name": "台積電",
+          "weight": 59.67,
+          "shares": 675985,
+          "weightChange": -0.14,
+          "sharesChange": 765,
+          "sharesChangePercent": 0.11,
+          "isNew": false,
+          "todayChange": NaN
+        },
+        {
+          "symbol": "2454",
+          "name": "聯發科",
+          "weight": 6.3,
+          "shares": 40712,
+          "weightChange": 0.22,
+          "sharesChange": 77,
+          "sharesChangePercent": 0.19,
+          "isNew": false,
+          "todayChange": NaN
+        },
+        {
+          "symbol": "2317",
+          "name": "鴻海",
+          "weight": 2.97,
+          "shares": 337647,
+          "weightChange": -0.03,
+          "sharesChange": 433,
+          "sharesChangePercent": 0.13,
+          "isNew": false,
+          "todayChange": NaN
+        },
+        {
+          "symbol": "2308",
+          "name": "台達電",
+          "weight": 2.41,
+          "shares": 53383,
+          "weightChange": -0.03,
+          "sharesChange": 69,
+          "sharesChangePercent": 0.13,
+          "isNew": false,
+          "todayChange": NaN
+        },
+        {
+          "symbol": "3711",
+          "name": "日月光投控",
+          "weight": 2.0,
+          "shares": 91751,
+          "weightChange": 0.09,
+          "sharesChange": 118,
+          "sharesChangePercent": 0.13,
+          "isNew": false,
+          "todayChange": NaN
+        },
+        {
+          "symbol": "1303",
+          "name": "南亞",
+          "weight": 1.37,
+          "shares": 136260,
+          "weightChange": 0.04,
+          "sharesChange": 175,
+          "sharesChangePercent": 0.13,
+          "isNew": false,
+          "todayChange": NaN
+        },
+        {
+          "symbol": "2891",
+          "name": "中信金",
+          "weight": 1.3,
+          "shares": 489279,
+          "weightChange": -0.07,
+          "sharesChange": 628,
+          "sharesChangePercent": 0.13,
+          "isNew": false,
+          "todayChange": NaN
+        },
+        {
+          "symbol": "2881",
+          "name": "富邦金",
+          "weight": 1.26,
+          "shares": 230705,
+          "weightChange": -0.05,
+          "sharesChange": 296,
+          "sharesChangePercent": 0.13,
+          "isNew": false,
+          "todayChange": NaN
+        },
+        {
+          "symbol": "2383",
+          "name": "台光電",
+          "weight": 1.23,
+          "shares": 8029,
+          "weightChange": 0.06,
+          "sharesChange": 11,
+          "sharesChangePercent": 0.14,
+          "isNew": false,
+          "todayChange": NaN
+        },
+        {
+          "symbol": "2303",
+          "name": "聯電",
+          "weight": 1.14,
+          "shares": 322530,
+          "weightChange": -0.01,
+          "sharesChange": 414,
+          "sharesChangePercent": 0.13,
+          "isNew": false,
+          "todayChange": NaN
+        }
+      ],
+      "006208": [
+        {
+          "symbol": "2330",
+          "name": "台積電",
+          "weight": 59.69,
+          "shares": 112603,
+          "weightChange": -0.13,
+          "sharesChange": 29,
+          "sharesChangePercent": 0.03,
+          "isNew": false,
+          "todayChange": NaN
+        },
+        {
+          "symbol": "2454",
+          "name": "聯發科",
+          "weight": 6.31,
+          "shares": 6793,
+          "weightChange": 0.22,
+          "sharesChange": 2,
+          "sharesChangePercent": 0.03,
+          "isNew": false,
+          "todayChange": NaN
+        },
+        {
+          "symbol": "2317",
+          "name": "鴻海",
+          "weight": 2.98,
+          "shares": 56342,
+          "weightChange": -0.03,
+          "sharesChange": 14,
+          "sharesChangePercent": 0.02,
+          "isNew": false,
+          "todayChange": NaN
+        },
+        {
+          "symbol": "2308",
+          "name": "台達電",
+          "weight": 2.41,
+          "shares": 8909,
+          "weightChange": -0.03,
+          "sharesChange": 2,
+          "sharesChangePercent": 0.02,
+          "isNew": false,
+          "todayChange": NaN
+        },
+        {
+          "symbol": "3711",
+          "name": "日月光投控",
+          "weight": 2.0,
+          "shares": 15309,
+          "weightChange": 0.08,
+          "sharesChange": 4,
+          "sharesChangePercent": 0.03,
+          "isNew": false,
+          "todayChange": NaN
+        },
+        {
+          "symbol": "1303",
+          "name": "南亞",
+          "weight": 1.37,
+          "shares": 22728,
+          "weightChange": 0.04,
+          "sharesChange": 5,
+          "sharesChangePercent": 0.02,
+          "isNew": false,
+          "todayChange": NaN
+        },
+        {
+          "symbol": "2891",
+          "name": "中信金",
+          "weight": 1.31,
+          "shares": 81630,
+          "weightChange": -0.06,
+          "sharesChange": 20,
+          "sharesChangePercent": 0.02,
+          "isNew": false,
+          "todayChange": NaN
+        },
+        {
+          "symbol": "2881",
+          "name": "富邦金",
+          "weight": 1.26,
+          "shares": 38485,
+          "weightChange": -0.05,
+          "sharesChange": 10,
+          "sharesChangePercent": 0.03,
+          "isNew": false,
+          "todayChange": NaN
+        },
+        {
+          "symbol": "2383",
+          "name": "台光電",
+          "weight": 1.24,
+          "shares": 1341,
+          "weightChange": 0.06,
+          "sharesChange": 0,
+          "sharesChangePercent": 0.0,
+          "isNew": false,
+          "todayChange": NaN
+        },
+        {
+          "symbol": "2303",
+          "name": "聯電",
+          "weight": 1.15,
+          "shares": 53821,
+          "weightChange": 0.0,
+          "sharesChange": 13,
+          "sharesChangePercent": 0.02,
+          "isNew": false,
+          "todayChange": NaN
+        }
+      ],
+      "0051": [
+        {
+          "symbol": "2379",
+          "name": "瑞昱",
+          "weight": 3.7,
+          "shares": 157,
+          "weightChange": -0.26,
+          "sharesChange": 0,
+          "sharesChangePercent": 0.0,
+          "isNew": false,
+          "todayChange": NaN
+        },
+        {
+          "symbol": "3661",
+          "name": "世芯-KY",
+          "weight": 3.36,
+          "shares": 26,
+          "weightChange": 0.17,
+          "sharesChange": 0,
+          "sharesChangePercent": 0.0,
+          "isNew": false,
+          "todayChange": NaN
+        },
+        {
+          "symbol": "3481",
+          "name": "群創",
+          "weight": 2.68,
+          "shares": 2361,
+          "weightChange": 0.12,
+          "sharesChange": 0,
+          "sharesChangePercent": 0.0,
+          "isNew": false,
+          "todayChange": NaN
+        },
+        {
+          "symbol": "3034",
+          "name": "聯詠",
+          "weight": 2.68,
+          "shares": 183,
+          "weightChange": -0.03,
+          "sharesChange": 0,
+          "sharesChangePercent": 0.0,
+          "isNew": false,
+          "todayChange": NaN
+        },
+        {
+          "symbol": "1301",
+          "name": "台塑",
+          "weight": 2.66,
+          "shares": 1328,
+          "weightChange": 0.0,
+          "sharesChange": 0,
+          "sharesChangePercent": 0.0,
+          "isNew": false,
+          "todayChange": NaN
+        },
+        {
+          "symbol": "1326",
+          "name": "台化",
+          "weight": 2.26,
+          "shares": 1078,
+          "weightChange": 0.02,
+          "sharesChange": 0,
+          "sharesChangePercent": 0.0,
+          "isNew": false,
+          "todayChange": NaN
+        },
+        {
+          "symbol": "2313",
+          "name": "華通",
+          "weight": 2.18,
+          "shares": 335,
+          "weightChange": 0.11,
+          "sharesChange": 0,
+          "sharesChangePercent": 0.0,
+          "isNew": false,
+          "todayChange": NaN
+        },
+        {
+          "symbol": "3044",
+          "name": "健鼎",
+          "weight": 2.18,
+          "shares": 133,
+          "weightChange": 0.02,
+          "sharesChange": 0,
+          "sharesChangePercent": 0.0,
+          "isNew": false,
+          "todayChange": NaN
+        },
+        {
+          "symbol": "5876",
+          "name": "上海商銀",
+          "weight": 2.1,
+          "shares": 1234,
+          "weightChange": 0.05,
+          "sharesChange": 0,
+          "sharesChangePercent": 0.0,
+          "isNew": false,
+          "todayChange": NaN
+        },
+        {
+          "symbol": "2002",
+          "name": "中鋼",
+          "weight": 2.09,
+          "shares": 3533,
+          "weightChange": null,
+          "sharesChange": null,
+          "sharesChangePercent": null,
+          "isNew": true,
+          "todayChange": NaN
+        }
+      ],
+      "0052": [
+        {
+          "symbol": "2330",
+          "name": "台積電",
+          "weight": 67.03,
+          "shares": 45095,
+          "weightChange": -0.42,
+          "sharesChange": 0,
+          "sharesChangePercent": 0.0,
+          "isNew": false,
+          "todayChange": NaN
+        },
+        {
+          "symbol": "2454",
+          "name": "聯發科",
+          "weight": 7.09,
+          "shares": 2723,
+          "weightChange": 0.21,
+          "sharesChange": 0,
+          "sharesChangePercent": 0.0,
+          "isNew": false,
+          "todayChange": NaN
+        },
+        {
+          "symbol": "2317",
+          "name": "鴻海",
+          "weight": 3.35,
+          "shares": 22587,
+          "weightChange": -0.04,
+          "sharesChange": 0,
+          "sharesChangePercent": 0.0,
+          "isNew": false,
+          "todayChange": NaN
+        },
+        {
+          "symbol": "3711",
+          "name": "日月光投控",
+          "weight": 2.25,
+          "shares": 6137,
+          "weightChange": 0.09,
+          "sharesChange": 0,
+          "sharesChangePercent": 0.0,
+          "isNew": false,
+          "todayChange": NaN
+        },
+        {
+          "symbol": "2383",
+          "name": "台光電",
+          "weight": 1.39,
+          "shares": 538,
+          "weightChange": 0.06,
+          "sharesChange": 0,
+          "sharesChangePercent": 0.0,
+          "isNew": false,
+          "todayChange": NaN
+        },
+        {
+          "symbol": "2303",
+          "name": "聯電",
+          "weight": 1.29,
+          "shares": 21577,
+          "weightChange": -0.01,
+          "sharesChange": 0,
+          "sharesChangePercent": 0.0,
+          "isNew": false,
+          "todayChange": NaN
+        },
+        {
+          "symbol": "3017",
+          "name": "奇鋐",
+          "weight": 1.17,
+          "shares": 592,
+          "weightChange": 0.03,
+          "sharesChange": 0,
+          "sharesChangePercent": 0.0,
+          "isNew": false,
+          "todayChange": NaN
+        },
+        {
+          "symbol": "3037",
+          "name": "欣興",
+          "weight": 1.13,
+          "shares": 2439,
+          "weightChange": 0.05,
+          "sharesChange": 0,
+          "sharesChangePercent": 0.0,
+          "isNew": false,
+          "todayChange": NaN
+        },
+        {
+          "symbol": "2382",
+          "name": "廣達",
+          "weight": 0.88,
+          "shares": 4889,
+          "weightChange": -0.05,
+          "sharesChange": 0,
+          "sharesChangePercent": 0.0,
+          "isNew": false,
+          "todayChange": NaN
+        },
+        {
+          "symbol": "2327",
+          "name": "國巨*",
+          "weight": 0.71,
+          "shares": 2912,
+          "weightChange": 0.02,
+          "sharesChange": 0,
+          "sharesChangePercent": 0.0,
+          "isNew": false,
+          "todayChange": NaN
+        }
+      ],
+      "0056": [
+        {
+          "symbol": "1303",
+          "name": "南亞",
+          "weight": 9.54,
+          "shares": 279924,
+          "weightChange": 0.38,
+          "sharesChange": 231,
+          "sharesChangePercent": 0.08,
+          "isNew": false,
+          "todayChange": NaN
+        },
+        {
+          "symbol": "2880",
+          "name": "華南金",
+          "weight": 4.59,
+          "shares": 770581,
+          "weightChange": 0.18,
+          "sharesChange": 635,
+          "sharesChangePercent": 0.08,
+          "isNew": false,
+          "todayChange": NaN
+        },
+        {
+          "symbol": "2891",
+          "name": "中信金",
+          "weight": 4.32,
+          "shares": 477247,
+          "weightChange": -0.14,
+          "sharesChange": 398,
+          "sharesChangePercent": 0.08,
+          "isNew": false,
+          "todayChange": NaN
+        },
+        {
+          "symbol": "2357",
+          "name": "華碩",
+          "weight": 4.05,
+          "shares": 37649,
+          "weightChange": -0.03,
+          "sharesChange": 32,
+          "sharesChangePercent": 0.09,
+          "isNew": false,
+          "todayChange": NaN
+        },
+        {
+          "symbol": "2890",
+          "name": "永豐金",
+          "weight": 3.83,
+          "shares": 827714,
+          "weightChange": -0.11,
+          "sharesChange": 590,
+          "sharesChangePercent": 0.07,
+          "isNew": false,
+          "todayChange": NaN
+        },
+        {
+          "symbol": "2886",
+          "name": "兆豐金",
+          "weight": 3.74,
+          "shares": 593784,
+          "weightChange": -0.05,
+          "sharesChange": 494,
+          "sharesChangePercent": 0.08,
+          "isNew": false,
+          "todayChange": NaN
+        },
+        {
+          "symbol": "3231",
+          "name": "緯創",
+          "weight": 3.74,
+          "shares": 170050,
+          "weightChange": 0.0,
+          "sharesChange": 142,
+          "sharesChangePercent": 0.08,
+          "isNew": false,
+          "todayChange": NaN
+        },
+        {
+          "symbol": "2603",
+          "name": "長榮",
+          "weight": 3.58,
+          "shares": 106776,
+          "weightChange": -0.03,
+          "sharesChange": 90,
+          "sharesChangePercent": 0.08,
+          "isNew": false,
+          "todayChange": NaN
+        },
+        {
+          "symbol": "2382",
+          "name": "廣達",
+          "weight": 3.36,
+          "shares": 92154,
+          "weightChange": -0.12,
+          "sharesChange": 76,
+          "sharesChangePercent": 0.08,
+          "isNew": false,
+          "todayChange": NaN
+        },
+        {
+          "symbol": "2408",
+          "name": "南亞科",
+          "weight": 3.23,
+          "shares": 72549,
+          "weightChange": 0.2,
+          "sharesChange": 61,
+          "sharesChangePercent": 0.08,
+          "isNew": false,
+          "todayChange": NaN
+        }
+      ],
+      "00878": [
+        {
+          "symbol": "2891",
+          "name": "中信金",
+          "weight": 9.98,
+          "shares": 882525,
+          "weightChange": -0.47,
+          "sharesChange": -18186,
+          "sharesChangePercent": -2.02,
+          "isNew": false,
+          "todayChange": NaN
+        },
+        {
+          "symbol": "2382",
+          "name": "廣達",
+          "weight": 8.37,
+          "shares": 183496,
+          "weightChange": -0.22,
+          "sharesChange": 0,
+          "sharesChangePercent": 0.0,
+          "isNew": false,
+          "todayChange": NaN
+        },
+        {
+          "symbol": "2412",
+          "name": "中華電",
+          "weight": 5.9,
+          "shares": 217487,
+          "weightChange": 0.48,
+          "sharesChange": 23018,
+          "sharesChangePercent": 11.84,
+          "isNew": false,
+          "todayChange": NaN
+        },
+        {
+          "symbol": "2357",
+          "name": "華碩",
+          "weight": 4.89,
+          "shares": 36388,
+          "weightChange": -0.16,
+          "sharesChange": -1141,
+          "sharesChangePercent": -3.04,
+          "isNew": false,
+          "todayChange": NaN
+        },
+        {
+          "symbol": "2882",
+          "name": "國泰金",
+          "weight": 4.64,
+          "shares": 270350,
+          "weightChange": -0.38,
+          "sharesChange": -21839,
+          "sharesChangePercent": -7.47,
+          "isNew": false,
+          "todayChange": NaN
+        },
+        {
+          "symbol": "2303",
+          "name": "聯電",
+          "weight": 4.3,
+          "shares": 285352,
+          "weightChange": 0.4,
+          "sharesChange": 20952,
+          "sharesChangePercent": 7.92,
+          "isNew": false,
+          "todayChange": NaN
+        },
+        {
+          "symbol": "2886",
+          "name": "兆豐金",
+          "weight": 4.25,
+          "shares": 539941,
+          "weightChange": 0.27,
+          "sharesChange": 38278,
+          "sharesChangePercent": 7.63,
+          "isNew": false,
+          "todayChange": NaN
+        },
+        {
+          "symbol": "2454",
+          "name": "聯發科",
+          "weight": 3.44,
+          "shares": 5234,
+          "weightChange": 0.2,
+          "sharesChange": 0,
+          "sharesChangePercent": 0.0,
+          "isNew": false,
+          "todayChange": NaN
+        },
+        {
+          "symbol": "3045",
+          "name": "台灣大",
+          "weight": 3.26,
+          "shares": 159229,
+          "weightChange": -0.02,
+          "sharesChange": 1780,
+          "sharesChangePercent": 1.13,
+          "isNew": false,
+          "todayChange": NaN
+        },
+        {
+          "symbol": "2887",
+          "name": "台新新光金",
+          "weight": 3.1,
+          "shares": 541290,
+          "weightChange": -0.19,
+          "sharesChange": -21821,
+          "sharesChangePercent": -3.88,
+          "isNew": false,
+          "todayChange": NaN
+        }
+      ],
+      "00919": [
+        {
+          "symbol": "2881",
+          "name": "富邦金",
+          "weight": 14.99,
+          "shares": 616820,
+          "weightChange": -0.08,
+          "sharesChange": 0,
+          "sharesChangePercent": 0.0,
+          "isNew": false,
+          "todayChange": NaN
+        },
+        {
+          "symbol": "2882",
+          "name": "國泰金",
+          "weight": 12.81,
+          "shares": 711270,
+          "weightChange": 0.15,
+          "sharesChange": 0,
+          "sharesChangePercent": 0.0,
+          "isNew": false,
+          "todayChange": NaN
+        },
+        {
+          "symbol": "2891",
+          "name": "中信金",
+          "weight": 11.17,
+          "shares": 941927,
+          "weightChange": -0.16,
+          "sharesChange": 0,
+          "sharesChangePercent": 0.0,
+          "isNew": false,
+          "todayChange": NaN
+        },
+        {
+          "symbol": "2382",
+          "name": "廣達",
+          "weight": 9.79,
+          "shares": 204670,
+          "weightChange": -0.14,
+          "sharesChange": 0,
+          "sharesChangePercent": 0.0,
+          "isNew": false,
+          "todayChange": NaN
+        },
+        {
+          "symbol": "2887",
+          "name": "台新新光金",
+          "weight": 7.78,
+          "shares": 1296802,
+          "weightChange": -0.08,
+          "sharesChange": 0,
+          "sharesChangePercent": 0.0,
+          "isNew": false,
+          "todayChange": NaN
+        },
+        {
+          "symbol": "2357",
+          "name": "華碩",
+          "weight": 5.53,
+          "shares": 39230,
+          "weightChange": 0.06,
+          "sharesChange": 0,
+          "sharesChangePercent": 0.0,
+          "isNew": false,
+          "todayChange": NaN
+        },
+        {
+          "symbol": "2603",
+          "name": "長榮",
+          "weight": 5.07,
+          "shares": 115593,
+          "weightChange": 0.05,
+          "sharesChange": 0,
+          "sharesChangePercent": 0.0,
+          "isNew": false,
+          "todayChange": NaN
+        },
+        {
+          "symbol": "2883",
+          "name": "凱基金",
+          "weight": 4.95,
+          "shares": 937190,
+          "weightChange": 0.05,
+          "sharesChange": 0,
+          "sharesChangePercent": 0.0,
+          "isNew": false,
+          "todayChange": NaN
+        },
+        {
+          "symbol": "2379",
+          "name": "瑞昱",
+          "weight": 3.07,
+          "shares": 24210,
+          "weightChange": -0.12,
+          "sharesChange": 0,
+          "sharesChangePercent": 0.0,
+          "isNew": false,
+          "todayChange": NaN
+        },
+        {
+          "symbol": "3034",
+          "name": "聯詠",
+          "weight": 2.86,
+          "shares": 36385,
+          "weightChange": 0.05,
+          "sharesChange": 0,
+          "sharesChangePercent": 0.0,
+          "isNew": false,
+          "todayChange": NaN
+        }
+      ],
+      "00929": [
+        {
+          "symbol": "2357",
+          "name": "華碩",
+          "weight": 4.15,
+          "shares": 7488,
+          "weightChange": 0.01,
+          "sharesChange": 30,
+          "sharesChangePercent": 0.4,
+          "isNew": false,
+          "todayChange": NaN
+        },
+        {
+          "symbol": "3034",
+          "name": "聯詠",
+          "weight": 3.95,
+          "shares": 12786,
+          "weightChange": 0.02,
+          "sharesChange": 0,
+          "sharesChangePercent": 0.0,
+          "isNew": false,
+          "todayChange": NaN
+        },
+        {
+          "symbol": "2379",
+          "name": "瑞昱",
+          "weight": 3.81,
+          "shares": 7640,
+          "weightChange": -0.02,
+          "sharesChange": 340,
+          "sharesChangePercent": 4.66,
+          "isNew": false,
+          "todayChange": NaN
+        },
+        {
+          "symbol": "3045",
+          "name": "台灣大",
+          "weight": 3.74,
+          "shares": 44354,
+          "weightChange": -0.07,
+          "sharesChange": 0,
+          "sharesChangePercent": 0.0,
+          "isNew": false,
+          "todayChange": NaN
+        },
+        {
+          "symbol": "2412",
+          "name": "中華電",
+          "weight": 3.65,
+          "shares": 32620,
+          "weightChange": -0.1,
+          "sharesChange": 0,
+          "sharesChangePercent": 0.0,
+          "isNew": false,
+          "todayChange": NaN
+        },
+        {
+          "symbol": "2474",
+          "name": "可成",
+          "weight": 3.64,
+          "shares": 27045,
+          "weightChange": -0.09,
+          "sharesChange": 103,
+          "sharesChangePercent": 0.38,
+          "isNew": false,
+          "todayChange": NaN
+        },
+        {
+          "symbol": "4904",
+          "name": "遠傳",
+          "weight": 3.08,
+          "shares": 43291,
+          "weightChange": -0.05,
+          "sharesChange": 0,
+          "sharesChangePercent": 0.0,
+          "isNew": false,
+          "todayChange": NaN
+        },
+        {
+          "symbol": "115/12台股期貨(FITXN12.TF)",
+          "name": "115/12台股期貨(FITXN12.TF)",
+          "weight": 3.07,
+          "shares": 0,
+          "weightChange": 0.06,
+          "sharesChange": 0,
+          "sharesChangePercent": 0.0,
+          "isNew": false,
+          "todayChange": null
+        },
+        {
+          "symbol": "2347",
+          "name": "聯強",
+          "weight": 3.03,
+          "shares": 60692,
+          "weightChange": 0.08,
+          "sharesChange": 2256,
+          "sharesChangePercent": 3.86,
+          "isNew": false,
+          "todayChange": NaN
+        },
+        {
+          "symbol": "2382",
+          "name": "廣達",
+          "weight": 2.85,
+          "shares": 15141,
+          "weightChange": -0.07,
+          "sharesChange": 0,
+          "sharesChangePercent": 0.0,
+          "isNew": false,
+          "todayChange": NaN
+        }
+      ],
+      "00940": [
+        {
+          "symbol": "2618",
+          "name": "長榮航",
+          "weight": 3.49,
+          "shares": 40085,
+          "weightChange": 0.19,
+          "sharesChange": -454,
+          "sharesChangePercent": -1.12,
+          "isNew": false,
+          "todayChange": NaN
+        },
+        {
+          "symbol": "6505",
+          "name": "台塑化",
+          "weight": 3.21,
+          "shares": 20467,
+          "weightChange": 0.1,
+          "sharesChange": 325,
+          "sharesChangePercent": 1.61,
+          "isNew": false,
+          "todayChange": NaN
+        },
+        {
+          "symbol": "3293",
+          "name": "鈊象",
+          "weight": 3.17,
+          "shares": 2244,
+          "weightChange": 0.03,
+          "sharesChange": 0,
+          "sharesChangePercent": 0.0,
+          "isNew": false,
+          "todayChange": NaN
+        },
+        {
+          "symbol": "2610",
+          "name": "華航",
+          "weight": 3.07,
+          "shares": 77069,
+          "weightChange": 0.09,
+          "sharesChange": 0,
+          "sharesChangePercent": 0.0,
+          "isNew": false,
+          "todayChange": NaN
+        },
+        {
+          "symbol": "2474",
+          "name": "可成",
+          "weight": 3.04,
+          "shares": 8774,
+          "weightChange": -0.05,
+          "sharesChange": 114,
+          "sharesChangePercent": 1.32,
+          "isNew": false,
+          "todayChange": NaN
+        },
+        {
+          "symbol": "6139",
+          "name": "亞翔",
+          "weight": 2.93,
+          "shares": 2693,
+          "weightChange": 0.05,
+          "sharesChange": 0,
+          "sharesChangePercent": 0.0,
+          "isNew": false,
+          "todayChange": NaN
+        },
+        {
+          "symbol": "2404",
+          "name": "漢唐",
+          "weight": 2.92,
+          "shares": 1698,
+          "weightChange": 0.1,
+          "sharesChange": 0,
+          "sharesChangePercent": 0.0,
+          "isNew": false,
+          "todayChange": NaN
+        },
+        {
+          "symbol": "2451",
+          "name": "創見",
+          "weight": 2.87,
+          "shares": 6681,
+          "weightChange": 0.01,
+          "sharesChange": 0,
+          "sharesChangePercent": 0.0,
+          "isNew": false,
+          "todayChange": NaN
+        },
+        {
+          "symbol": "1476",
+          "name": "儒鴻",
+          "weight": 2.8,
+          "shares": 4281,
+          "weightChange": 0.0,
+          "sharesChange": 37,
+          "sharesChangePercent": 0.87,
+          "isNew": false,
+          "todayChange": NaN
+        },
+        {
+          "symbol": "1513",
+          "name": "中興電",
+          "weight": 2.76,
+          "shares": 11006,
+          "weightChange": null,
+          "sharesChange": null,
+          "sharesChangePercent": null,
+          "isNew": true,
+          "todayChange": NaN
+        }
+      ],
+      "00939": [
+        {
+          "symbol": "2881",
+          "name": "富邦金",
+          "weight": 7.72,
+          "shares": 14062,
+          "weightChange": -0.06,
+          "sharesChange": -8,
+          "sharesChangePercent": -0.06,
+          "isNew": false,
+          "todayChange": NaN
+        },
+        {
+          "symbol": "2882",
+          "name": "國泰金",
+          "weight": 6.49,
+          "shares": 15958,
+          "weightChange": 0.0,
+          "sharesChange": -149,
+          "sharesChangePercent": -0.93,
+          "isNew": false,
+          "todayChange": NaN
+        },
+        {
+          "symbol": "2887",
+          "name": "台新新光金",
+          "weight": 6.21,
+          "shares": 45856,
+          "weightChange": -0.14,
+          "sharesChange": -427,
+          "sharesChangePercent": -0.92,
+          "isNew": false,
+          "todayChange": NaN
+        },
+        {
+          "symbol": "2891",
+          "name": "中信金",
+          "weight": 5.61,
+          "shares": 20947,
+          "weightChange": -0.15,
+          "sharesChange": -195,
+          "sharesChangePercent": -0.92,
+          "isNew": false,
+          "todayChange": NaN
+        },
+        {
+          "symbol": "2357",
+          "name": "華碩",
+          "weight": 5.56,
+          "shares": 1746,
+          "weightChange": -0.01,
+          "sharesChange": -17,
+          "sharesChangePercent": -0.96,
+          "isNew": false,
+          "todayChange": NaN
+        },
+        {
+          "symbol": "2884",
+          "name": "玉山金",
+          "weight": 5.26,
+          "shares": 34147,
+          "weightChange": -0.25,
+          "sharesChange": -318,
+          "sharesChangePercent": -0.92,
+          "isNew": false,
+          "todayChange": NaN
+        },
+        {
+          "symbol": "2885",
+          "name": "元大金",
+          "weight": 5.21,
+          "shares": 20842,
+          "weightChange": 0.0,
+          "sharesChange": -12,
+          "sharesChangePercent": -0.06,
+          "isNew": false,
+          "todayChange": NaN
+        },
+        {
+          "symbol": "2886",
+          "name": "兆豐金",
+          "weight": 5.14,
+          "shares": 27576,
+          "weightChange": 0.0,
+          "sharesChange": -51,
+          "sharesChangePercent": -0.18,
+          "isNew": false,
+          "todayChange": NaN
+        },
+        {
+          "symbol": "2880",
+          "name": "華南金",
+          "weight": 4.96,
+          "shares": 28157,
+          "weightChange": 0.23,
+          "sharesChange": -263,
+          "sharesChangePercent": -0.93,
+          "isNew": false,
+          "todayChange": NaN
+        },
+        {
+          "symbol": "2603",
+          "name": "長榮",
+          "weight": 4.36,
+          "shares": 4400,
+          "weightChange": -0.01,
+          "sharesChange": -41,
+          "sharesChangePercent": -0.92,
+          "isNew": false,
+          "todayChange": NaN
+        }
+      ],
+      "00713": [
+        {
+          "symbol": "3045",
+          "name": "台灣大",
+          "weight": 10.15,
+          "shares": 82589,
+          "weightChange": -0.02,
+          "sharesChange": 0,
+          "sharesChangePercent": 0.0,
+          "isNew": false,
+          "todayChange": NaN
+        },
+        {
+          "symbol": "1216",
+          "name": "統一",
+          "weight": 9.11,
+          "shares": 118888,
+          "weightChange": -0.12,
+          "sharesChange": 0,
+          "sharesChangePercent": 0.0,
+          "isNew": false,
+          "todayChange": NaN
+        },
+        {
+          "symbol": "2892",
+          "name": "第一金",
+          "weight": 6.72,
+          "shares": 190330,
+          "weightChange": -0.05,
+          "sharesChange": 0,
+          "sharesChangePercent": 0.0,
+          "isNew": false,
+          "todayChange": NaN
+        },
+        {
+          "symbol": "2912",
+          "name": "統一超",
+          "weight": 6.47,
+          "shares": 31507,
+          "weightChange": -0.05,
+          "sharesChange": 0,
+          "sharesChangePercent": 0.0,
+          "isNew": false,
+          "todayChange": NaN
+        },
+        {
+          "symbol": "4904",
+          "name": "遠傳",
+          "weight": 5.24,
+          "shares": 50581,
+          "weightChange": -0.01,
+          "sharesChange": -60,
+          "sharesChangePercent": -0.12,
+          "isNew": false,
+          "todayChange": NaN
+        },
+        {
+          "symbol": "2884",
+          "name": "玉山金",
+          "weight": 4.98,
+          "shares": 127650,
+          "weightChange": -0.21,
+          "sharesChange": -900,
+          "sharesChangePercent": -0.7,
+          "isNew": false,
+          "todayChange": NaN
+        },
+        {
+          "symbol": "2880",
+          "name": "華南金",
+          "weight": 4.62,
+          "shares": 103233,
+          "weightChange": 0.27,
+          "sharesChange": -325,
+          "sharesChangePercent": -0.31,
+          "isNew": false,
+          "todayChange": NaN
+        },
+        {
+          "symbol": "5876",
+          "name": "上海商銀",
+          "weight": 3.85,
+          "shares": 73519,
+          "weightChange": 0.2,
+          "sharesChange": 0,
+          "sharesChangePercent": 0.0,
+          "isNew": false,
+          "todayChange": NaN
+        },
+        {
+          "symbol": "1402",
+          "name": "遠東新",
+          "weight": 3.53,
+          "shares": 136352,
+          "weightChange": -0.06,
+          "sharesChange": -249,
+          "sharesChangePercent": -0.18,
+          "isNew": false,
+          "todayChange": NaN
+        },
+        {
+          "symbol": "2633",
+          "name": "台灣高鐵",
+          "weight": 2.17,
+          "shares": 86866,
+          "weightChange": -0.08,
+          "sharesChange": 0,
+          "sharesChangePercent": 0.0,
+          "isNew": false,
+          "todayChange": NaN
+        }
+      ],
+      "00850": [
+        {
+          "symbol": "2330",
+          "name": "台積電",
+          "weight": 30.87,
+          "shares": 4589,
+          "weightChange": -0.05,
+          "sharesChange": 0,
+          "sharesChangePercent": 0.0,
+          "isNew": false,
+          "todayChange": NaN
+        },
+        {
+          "symbol": "2454",
+          "name": "聯發科",
+          "weight": 9.1,
+          "shares": 772,
+          "weightChange": 0.32,
+          "sharesChange": 0,
+          "sharesChangePercent": 0.0,
+          "isNew": false,
+          "todayChange": NaN
+        },
+        {
+          "symbol": "2317",
+          "name": "鴻海",
+          "weight": 4.16,
+          "shares": 6194,
+          "weightChange": -0.03,
+          "sharesChange": 0,
+          "sharesChangePercent": 0.0,
+          "isNew": false,
+          "todayChange": NaN
+        },
+        {
+          "symbol": "2308",
+          "name": "台達電",
+          "weight": 3.31,
+          "shares": 962,
+          "weightChange": -0.04,
+          "sharesChange": 0,
+          "sharesChangePercent": 0.0,
+          "isNew": false,
+          "todayChange": NaN
+        },
+        {
+          "symbol": "臺股期貨 202612(FITXN12.TF)",
+          "name": "臺股期貨 202612(FITXN12.TF)",
+          "weight": 2.85,
+          "shares": 0,
+          "weightChange": 0.0,
+          "sharesChange": 0,
+          "sharesChangePercent": 0.0,
+          "isNew": false,
+          "todayChange": null
+        },
+        {
+          "symbol": "3711",
+          "name": "日月光投控",
+          "weight": 2.82,
+          "shares": 1700,
+          "weightChange": 0.12,
+          "sharesChange": 0,
+          "sharesChangePercent": 0.0,
+          "isNew": false,
+          "todayChange": NaN
+        },
+        {
+          "symbol": "1303",
+          "name": "南亞",
+          "weight": 1.89,
+          "shares": 2467,
+          "weightChange": 0.05,
+          "sharesChange": 0,
+          "sharesChangePercent": 0.0,
+          "isNew": false,
+          "todayChange": NaN
+        },
+        {
+          "symbol": "2891",
+          "name": "中信金",
+          "weight": 1.83,
+          "shares": 9034,
+          "weightChange": -0.09,
+          "sharesChange": 0,
+          "sharesChangePercent": 0.0,
+          "isNew": false,
+          "todayChange": NaN
+        },
+        {
+          "symbol": "2881",
+          "name": "富邦金",
+          "weight": 1.76,
+          "shares": 4235,
+          "weightChange": -0.07,
+          "sharesChange": 0,
+          "sharesChangePercent": 0.0,
+          "isNew": false,
+          "todayChange": NaN
+        },
+        {
+          "symbol": "2303",
+          "name": "聯電",
+          "weight": 1.69,
+          "shares": 6253,
+          "weightChange": 0.0,
+          "sharesChange": 0,
+          "sharesChangePercent": 0.0,
+          "isNew": false,
+          "todayChange": NaN
+        }
+      ],
+      "00881": [
+        {
+          "symbol": "2330",
+          "name": "台積電",
+          "weight": 45.18,
+          "shares": 26611,
+          "weightChange": -0.35,
+          "sharesChange": 0,
+          "sharesChangePercent": 0.0,
+          "isNew": false,
+          "todayChange": NaN
+        },
+        {
+          "symbol": "2454",
+          "name": "聯發科",
+          "weight": 10.55,
+          "shares": 3545,
+          "weightChange": 0.31,
+          "sharesChange": 0,
+          "sharesChangePercent": 0.0,
+          "isNew": false,
+          "todayChange": NaN
+        },
+        {
+          "symbol": "2317",
+          "name": "鴻海",
+          "weight": 4.88,
+          "shares": 28796,
+          "weightChange": -0.07,
+          "sharesChange": 0,
+          "sharesChangePercent": 0.0,
+          "isNew": false,
+          "todayChange": NaN
+        },
+        {
+          "symbol": "2308",
+          "name": "台達電",
+          "weight": 4.24,
+          "shares": 4882,
+          "weightChange": -0.07,
+          "sharesChange": 0,
+          "sharesChangePercent": 0.0,
+          "isNew": false,
+          "todayChange": NaN
+        },
+        {
+          "symbol": "3017",
+          "name": "奇鋐",
+          "weight": 2.74,
+          "shares": 1217,
+          "weightChange": 0.06,
+          "sharesChange": 0,
+          "sharesChangePercent": 0.0,
+          "isNew": false,
+          "todayChange": NaN
+        },
+        {
+          "symbol": "2383",
+          "name": "台光電",
+          "weight": 2.51,
+          "shares": 851,
+          "weightChange": 0.1,
+          "sharesChange": 0,
+          "sharesChangePercent": 0.0,
+          "isNew": false,
+          "todayChange": NaN
+        },
+        {
+          "symbol": "2345",
+          "name": "智邦",
+          "weight": 2.45,
+          "shares": 2031,
+          "weightChange": -0.03,
+          "sharesChange": 0,
+          "sharesChangePercent": 0.0,
+          "isNew": false,
+          "todayChange": NaN
+        },
+        {
+          "symbol": "2382",
+          "name": "廣達",
+          "weight": 2.45,
+          "shares": 11837,
+          "weightChange": -0.13,
+          "sharesChange": 0,
+          "sharesChangePercent": 0.0,
+          "isNew": false,
+          "todayChange": NaN
+        },
+        {
+          "symbol": "3037",
+          "name": "欣興",
+          "weight": 1.89,
+          "shares": 3578,
+          "weightChange": 0.08,
+          "sharesChange": 0,
+          "sharesChangePercent": 0.0,
+          "isNew": false,
+          "todayChange": NaN
+        },
+        {
+          "symbol": "2303",
+          "name": "聯電",
+          "weight": 1.85,
+          "shares": 27177,
+          "weightChange": -0.02,
+          "sharesChange": 0,
+          "sharesChangePercent": 0.0,
+          "isNew": false,
+          "todayChange": NaN
+        }
+      ],
+      "00946": [
+        {
+          "symbol": "2357",
+          "name": "華碩",
+          "weight": 9.06,
+          "shares": 574,
+          "weightChange": -1.48,
+          "sharesChange": -113,
+          "sharesChangePercent": -16.45,
+          "isNew": false,
+          "todayChange": NaN
+        },
+        {
+          "symbol": "3034",
+          "name": "聯詠",
+          "weight": 8.61,
+          "shares": 978,
+          "weightChange": 0.48,
+          "sharesChange": 22,
+          "sharesChangePercent": 2.3,
+          "isNew": false,
+          "todayChange": NaN
+        },
+        {
+          "symbol": "4938",
+          "name": "和碩",
+          "weight": 7.92,
+          "shares": 4798,
+          "weightChange": 0.99,
+          "sharesChange": 519,
+          "sharesChangePercent": 12.13,
+          "isNew": false,
+          "todayChange": NaN
+        },
+        {
+          "symbol": "台指期202612(FITXN12.TF)",
+          "name": "台指期202612(FITXN12.TF)",
+          "weight": 6.36,
+          "shares": 0,
+          "weightChange": null,
+          "sharesChange": null,
+          "sharesChangePercent": null,
+          "isNew": true,
+          "todayChange": null
+        },
+        {
+          "symbol": "6669",
+          "name": "緯穎",
+          "weight": 5.15,
+          "shares": 153,
+          "weightChange": null,
+          "sharesChange": null,
+          "sharesChangePercent": null,
+          "isNew": true,
+          "todayChange": NaN
+        },
+        {
+          "symbol": "2379",
+          "name": "瑞昱",
+          "weight": 4.76,
+          "shares": 335,
+          "weightChange": -7.15,
+          "sharesChange": -487,
+          "sharesChangePercent": -59.25,
+          "isNew": false,
+          "todayChange": NaN
+        },
+        {
+          "symbol": "3260",
+          "name": "威剛",
+          "weight": 4.45,
+          "shares": 818,
+          "weightChange": null,
+          "sharesChange": null,
+          "sharesChangePercent": null,
+          "isNew": true,
+          "todayChange": NaN
+        },
+        {
+          "symbol": "8112",
+          "name": "至上",
+          "weight": 4.35,
+          "shares": 2856,
+          "weightChange": -1.34,
+          "sharesChange": -917,
+          "sharesChangePercent": -24.3,
+          "isNew": false,
+          "todayChange": NaN
+        },
+        {
+          "symbol": "6409",
+          "name": "旭隼",
+          "weight": 4.18,
+          "shares": 294,
+          "weightChange": -2.35,
+          "sharesChange": -160,
+          "sharesChangePercent": -35.24,
+          "isNew": false,
+          "todayChange": NaN
+        },
+        {
+          "symbol": "2451",
+          "name": "創見",
+          "weight": 4.14,
+          "shares": 870,
+          "weightChange": null,
+          "sharesChange": null,
+          "sharesChangePercent": null,
+          "isNew": true,
+          "todayChange": NaN
+        }
+      ],
+      "00944": [
+        {
+          "symbol": "台灣證交所加權股價指數(FITXN12.TF)",
+          "name": "台灣證交所加權股價指數(FITXN12.TF)",
+          "weight": 4.14,
+          "shares": 0,
+          "weightChange": 0.13,
+          "sharesChange": 0,
+          "sharesChangePercent": 0.0,
+          "isNew": false,
+          "todayChange": null
+        },
+        {
+          "symbol": "3293",
+          "name": "鈊象",
+          "weight": 3.09,
+          "shares": 38,
+          "weightChange": 0.07,
+          "sharesChange": 0,
+          "sharesChangePercent": 0.0,
+          "isNew": false,
+          "todayChange": NaN
+        },
+        {
+          "symbol": "2618",
+          "name": "長榮航",
+          "weight": 3.06,
+          "shares": 612,
+          "weightChange": 0.23,
+          "sharesChange": 0,
+          "sharesChangePercent": 0.0,
+          "isNew": false,
+          "todayChange": NaN
+        },
+        {
+          "symbol": "2027",
+          "name": "大成鋼",
+          "weight": 2.85,
+          "shares": 631,
+          "weightChange": 0.02,
+          "sharesChange": 0,
+          "sharesChangePercent": 0.0,
+          "isNew": false,
+          "todayChange": NaN
+        },
+        {
+          "symbol": "1402",
+          "name": "遠東新",
+          "weight": 2.84,
+          "shares": 1080,
+          "weightChange": -0.06,
+          "sharesChange": 0,
+          "sharesChangePercent": 0.0,
+          "isNew": false,
+          "todayChange": NaN
+        },
+        {
+          "symbol": "2603",
+          "name": "長榮",
+          "weight": 2.81,
+          "shares": 110,
+          "weightChange": 0.02,
+          "sharesChange": 0,
+          "sharesChangePercent": 0.0,
+          "isNew": false,
+          "todayChange": NaN
+        },
+        {
+          "symbol": "4967",
+          "name": "十銓",
+          "weight": 2.78,
+          "shares": 116,
+          "weightChange": 0.0,
+          "sharesChange": 0,
+          "sharesChangePercent": 0.0,
+          "isNew": false,
+          "todayChange": NaN
+        },
+        {
+          "symbol": "3231",
+          "name": "緯創",
+          "weight": 2.68,
+          "shares": 160,
+          "weightChange": 0.04,
+          "sharesChange": 0,
+          "sharesChangePercent": 0.0,
+          "isNew": false,
+          "todayChange": NaN
+        },
+        {
+          "symbol": "1216",
+          "name": "統一",
+          "weight": 2.68,
+          "shares": 345,
+          "weightChange": -0.06,
+          "sharesChange": 0,
+          "sharesChangePercent": 0.0,
+          "isNew": false,
+          "todayChange": NaN
+        },
+        {
+          "symbol": "1102",
+          "name": "亞泥",
+          "weight": 2.52,
+          "shares": 765,
+          "weightChange": -0.07,
+          "sharesChange": 0,
+          "sharesChangePercent": 0.0,
+          "isNew": false,
+          "todayChange": NaN
+        }
+      ],
+      "00947": [
+        {
+          "symbol": "2454",
+          "name": "聯發科",
+          "weight": 11.63,
+          "shares": 351,
+          "weightChange": 0.12,
+          "sharesChange": 0,
+          "sharesChangePercent": 0.0,
+          "isNew": false,
+          "todayChange": NaN
+        },
+        {
+          "symbol": "2308",
+          "name": "台達電",
+          "weight": 10.05,
+          "shares": 1040,
+          "weightChange": -0.37,
+          "sharesChange": 0,
+          "sharesChangePercent": 0.0,
+          "isNew": false,
+          "todayChange": NaN
+        },
+        {
+          "symbol": "2408",
+          "name": "南亞科",
+          "weight": 8.77,
+          "shares": 3124,
+          "weightChange": 0.2,
+          "sharesChange": 0,
+          "sharesChangePercent": 0.0,
+          "isNew": false,
+          "todayChange": NaN
+        },
+        {
+          "symbol": "3443",
+          "name": "創意",
+          "weight": 8.45,
+          "shares": 182,
+          "weightChange": 0.2,
+          "sharesChange": 0,
+          "sharesChangePercent": 0.0,
+          "isNew": false,
+          "todayChange": NaN
+        },
+        {
+          "symbol": "2344",
+          "name": "華邦電",
+          "weight": 8.16,
+          "shares": 8631,
+          "weightChange": 0.16,
+          "sharesChange": 0,
+          "sharesChangePercent": 0.0,
+          "isNew": false,
+          "todayChange": NaN
+        },
+        {
+          "symbol": "8299",
+          "name": "群聯",
+          "weight": 7.97,
+          "shares": 554,
+          "weightChange": 0.17,
+          "sharesChange": 0,
+          "sharesChangePercent": 0.0,
+          "isNew": false,
+          "todayChange": NaN
+        },
+        {
+          "symbol": "3661",
+          "name": "世芯-KY",
+          "weight": 7.93,
+          "shares": 242,
+          "weightChange": 0.18,
+          "sharesChange": 0,
+          "sharesChangePercent": 0.0,
+          "isNew": false,
+          "todayChange": NaN
+        },
+        {
+          "symbol": "5274",
+          "name": "信驊",
+          "weight": 7.14,
+          "shares": 81,
+          "weightChange": 0.17,
+          "sharesChange": 0,
+          "sharesChangePercent": 0.0,
+          "isNew": false,
+          "todayChange": NaN
+        },
+        {
+          "symbol": "台指202612(FITXN12.TF)",
+          "name": "台指202612(FITXN12.TF)",
+          "weight": 3.69,
+          "shares": 0,
+          "weightChange": -0.1,
+          "sharesChange": 0,
+          "sharesChangePercent": 0.0,
+          "isNew": false,
+          "todayChange": null
+        },
+        {
+          "symbol": "2379",
+          "name": "瑞昱",
+          "weight": 3.64,
+          "shares": 597,
+          "weightChange": -0.38,
+          "sharesChange": 0,
+          "sharesChangePercent": 0.0,
+          "isNew": false,
+          "todayChange": NaN
+        }
+      ],
+      "00981A": [
+        {
+          "symbol": "2330",
+          "name": "台積電",
+          "weight": 15.8,
+          "shares": 20216,
+          "weightChange": -0.05,
+          "sharesChange": 0,
+          "sharesChangePercent": 0.0,
+          "isNew": false,
+          "todayChange": NaN
+        },
+        {
+          "symbol": "2454",
+          "name": "聯發科",
+          "weight": 8.65,
+          "shares": 6316,
+          "weightChange": 0.89,
+          "sharesChange": 455,
+          "sharesChangePercent": 7.76,
+          "isNew": false,
+          "todayChange": NaN
+        },
+        {
+          "symbol": "3017",
+          "name": "奇鋐",
+          "weight": 8.01,
+          "shares": 7732,
+          "weightChange": 0.4,
+          "sharesChange": 190,
+          "sharesChangePercent": 2.52,
+          "isNew": false,
+          "todayChange": NaN
+        },
+        {
+          "symbol": "2383",
+          "name": "台光電",
+          "weight": 5.79,
+          "shares": 4256,
+          "weightChange": 0.38,
+          "sharesChange": 84,
+          "sharesChangePercent": 2.01,
+          "isNew": false,
+          "todayChange": NaN
+        },
+        {
+          "symbol": "3037",
+          "name": "欣興",
+          "weight": 4.8,
+          "shares": 19739,
+          "weightChange": 0.21,
+          "sharesChange": 0,
+          "sharesChangePercent": 0.0,
+          "isNew": false,
+          "todayChange": NaN
+        },
+        {
+          "symbol": "3711",
+          "name": "日月光投控",
+          "weight": 4.73,
+          "shares": 24525,
+          "weightChange": 0.64,
+          "sharesChange": 2420,
+          "sharesChangePercent": 10.95,
+          "isNew": false,
+          "todayChange": NaN
+        },
+        {
+          "symbol": "3653",
+          "name": "健策",
+          "weight": 4.56,
+          "shares": 2552,
+          "weightChange": 0.08,
+          "sharesChange": 0,
+          "sharesChangePercent": 0.0,
+          "isNew": false,
+          "todayChange": NaN
+        },
+        {
+          "symbol": "2345",
+          "name": "智邦",
+          "weight": 4.47,
+          "shares": 8056,
+          "weightChange": -0.04,
+          "sharesChange": 0,
+          "sharesChangePercent": 0.0,
+          "isNew": false,
+          "todayChange": NaN
+        },
+        {
+          "symbol": "台指期貨 2026/12(FITXN12.TF)",
+          "name": "台指期貨 2026/12(FITXN12.TF)",
+          "weight": 4.34,
+          "shares": 1,
+          "weightChange": 0.0,
+          "sharesChange": 0,
+          "sharesChangePercent": 0.0,
+          "isNew": false,
+          "todayChange": null
+        },
+        {
+          "symbol": "6223",
+          "name": "旺矽",
+          "weight": 4.17,
+          "shares": 2813,
+          "weightChange": 0.19,
+          "sharesChange": 0,
+          "sharesChangePercent": 0.0,
+          "isNew": false,
+          "todayChange": NaN
+        }
+      ],
+      "00991A": [
+        {
+          "symbol": "2330",
+          "name": "台積電",
+          "weight": 16.72,
+          "shares": 4800,
+          "weightChange": -0.68,
+          "sharesChange": -300,
+          "sharesChangePercent": -5.88,
+          "isNew": false,
+          "todayChange": NaN
+        },
+        {
+          "symbol": "2383",
+          "name": "台光電",
+          "weight": 8.79,
+          "shares": 1450,
+          "weightChange": 0.61,
+          "sharesChange": 0,
+          "sharesChangePercent": 0.0,
+          "isNew": false,
+          "todayChange": NaN
+        },
+        {
+          "symbol": "3017",
+          "name": "奇鋐",
+          "weight": 8.31,
+          "shares": 1800,
+          "weightChange": 0.41,
+          "sharesChange": 0,
+          "sharesChangePercent": 0.0,
+          "isNew": false,
+          "todayChange": NaN
+        },
+        {
+          "symbol": "2454",
+          "name": "聯發科",
+          "weight": 7.94,
+          "shares": 1300,
+          "weightChange": 0.45,
+          "sharesChange": 0,
+          "sharesChangePercent": 0.0,
+          "isNew": false,
+          "todayChange": NaN
+        },
+        {
+          "symbol": "2059",
+          "name": "川湖",
+          "weight": 6.39,
+          "shares": 550,
+          "weightChange": 0.34,
+          "sharesChange": 0,
+          "sharesChangePercent": 0.0,
+          "isNew": false,
+          "todayChange": NaN
+        },
+        {
+          "symbol": "3037",
+          "name": "欣興",
+          "weight": 6.29,
+          "shares": 5800,
+          "weightChange": 0.42,
+          "sharesChange": 0,
+          "sharesChangePercent": 0.0,
+          "isNew": false,
+          "todayChange": NaN
+        },
+        {
+          "symbol": "1303",
+          "name": "南亞",
+          "weight": 5.94,
+          "shares": 15000,
+          "weightChange": 0.28,
+          "sharesChange": 0,
+          "sharesChangePercent": 0.0,
+          "isNew": false,
+          "todayChange": NaN
+        },
+        {
+          "symbol": "3189",
+          "name": "景碩",
+          "weight": 4.42,
+          "shares": 5000,
+          "weightChange": 0.29,
+          "sharesChange": 0,
+          "sharesChangePercent": 0.0,
+          "isNew": false,
+          "todayChange": NaN
+        },
+        {
+          "symbol": "3711",
+          "name": "日月光投控",
+          "weight": 4.13,
+          "shares": 4800,
+          "weightChange": 0.27,
+          "sharesChange": 0,
+          "sharesChangePercent": 0.0,
+          "isNew": false,
+          "todayChange": NaN
+        },
+        {
+          "symbol": "8046",
+          "name": "南電",
+          "weight": 4.11,
+          "shares": 3600,
+          "weightChange": 0.09,
+          "sharesChange": 0,
+          "sharesChangePercent": 0.0,
+          "isNew": false,
+          "todayChange": NaN
+        }
+      ],
+      "00992A": [
+        {
+          "symbol": "3665",
+          "name": "貿聯-KY",
+          "weight": 7.52,
+          "shares": 1731,
+          "weightChange": 0.07,
+          "sharesChange": 0,
+          "sharesChangePercent": 0.0,
+          "isNew": false,
+          "todayChange": NaN
+        },
+        {
+          "symbol": "2330",
+          "name": "台積電",
+          "weight": 6.76,
+          "shares": 1246,
+          "weightChange": -0.2,
+          "sharesChange": 0,
+          "sharesChangePercent": 0.0,
+          "isNew": false,
+          "todayChange": NaN
+        },
+        {
+          "symbol": "3017",
+          "name": "奇鋐",
+          "weight": 6.62,
+          "shares": 921,
+          "weightChange": 0.0,
+          "sharesChange": 0,
+          "sharesChangePercent": 0.0,
+          "isNew": false,
+          "todayChange": NaN
+        },
+        {
+          "symbol": "2383",
+          "name": "台光電",
+          "weight": 5.76,
+          "shares": 610,
+          "weightChange": 0.12,
+          "sharesChange": 0,
+          "sharesChangePercent": 0.0,
+          "isNew": false,
+          "todayChange": NaN
+        },
+        {
+          "symbol": "2345",
+          "name": "智邦",
+          "weight": 5.23,
+          "shares": 1355,
+          "weightChange": -0.17,
+          "sharesChange": 0,
+          "sharesChangePercent": 0.0,
+          "isNew": false,
+          "todayChange": NaN
+        },
+        {
+          "symbol": "3037",
+          "name": "欣興",
+          "weight": 5.12,
+          "shares": 3032,
+          "weightChange": 0.1,
+          "sharesChange": 0,
+          "sharesChangePercent": 0.0,
+          "isNew": false,
+          "todayChange": NaN
+        },
+        {
+          "symbol": "3008",
+          "name": "大立光",
+          "weight": 4.52,
+          "shares": 414,
+          "weightChange": 0.03,
+          "sharesChange": 0,
+          "sharesChangePercent": 0.0,
+          "isNew": false,
+          "todayChange": NaN
+        },
+        {
+          "symbol": "2059",
+          "name": "川湖",
+          "weight": 4.38,
+          "shares": 242,
+          "weightChange": 0.02,
+          "sharesChange": 0,
+          "sharesChangePercent": 0.0,
+          "isNew": false,
+          "todayChange": NaN
+        },
+        {
+          "symbol": "8996",
+          "name": "高力",
+          "weight": 4.19,
+          "shares": 1743,
+          "weightChange": 0.07,
+          "sharesChange": 0,
+          "sharesChangePercent": 0.0,
+          "isNew": false,
+          "todayChange": NaN
+        },
+        {
+          "symbol": "6223",
+          "name": "旺矽",
+          "weight": 3.74,
+          "shares": 364,
+          "weightChange": 0.07,
+          "sharesChange": 0,
+          "sharesChangePercent": 0.0,
+          "isNew": false,
+          "todayChange": NaN
+        }
+      ],
+      "00987A": [
+        {
+          "symbol": "2330",
+          "name": "台積電",
+          "weight": 8.27,
+          "shares": 70,
+          "weightChange": -0.29,
+          "sharesChange": 0,
+          "sharesChangePercent": 0.0,
+          "isNew": false,
+          "todayChange": NaN
+        },
+        {
+          "symbol": "3017",
+          "name": "奇鋐",
+          "weight": 8.13,
+          "shares": 52,
+          "weightChange": -0.05,
+          "sharesChange": 0,
+          "sharesChangePercent": 0.0,
+          "isNew": false,
+          "todayChange": NaN
+        },
+        {
+          "symbol": "2383",
+          "name": "台光電",
+          "weight": 7.8,
+          "shares": 38,
+          "weightChange": 0.11,
+          "sharesChange": 0,
+          "sharesChangePercent": 0.0,
+          "isNew": false,
+          "todayChange": NaN
+        },
+        {
+          "symbol": "2454",
+          "name": "聯發科",
+          "weight": 5.59,
+          "shares": 27,
+          "weightChange": 0.02,
+          "sharesChange": 0,
+          "sharesChangePercent": 0.0,
+          "isNew": false,
+          "todayChange": NaN
+        },
+        {
+          "symbol": "3443",
+          "name": "創意",
+          "weight": 4.93,
+          "shares": 17,
+          "weightChange": 0.07,
+          "sharesChange": 0,
+          "sharesChangePercent": 0.0,
+          "isNew": false,
+          "todayChange": NaN
+        },
+        {
+          "symbol": "3653",
+          "name": "健策",
+          "weight": 4.86,
+          "shares": 18,
+          "weightChange": -0.07,
+          "sharesChange": 0,
+          "sharesChangePercent": 0.0,
+          "isNew": false,
+          "todayChange": NaN
+        },
+        {
+          "symbol": "6223",
+          "name": "旺矽",
+          "weight": 4.7,
+          "shares": 21,
+          "weightChange": 0.07,
+          "sharesChange": 0,
+          "sharesChangePercent": 0.0,
+          "isNew": false,
+          "todayChange": NaN
+        },
+        {
+          "symbol": "3491",
+          "name": "昇達科",
+          "weight": 4.38,
+          "shares": 52,
+          "weightChange": 0.06,
+          "sharesChange": 0,
+          "sharesChangePercent": 0.0,
+          "isNew": false,
+          "todayChange": NaN
+        },
+        {
+          "symbol": "3037",
+          "name": "欣興",
+          "weight": 4.27,
+          "shares": 116,
+          "weightChange": 0.07,
+          "sharesChange": 0,
+          "sharesChangePercent": 0.0,
+          "isNew": false,
+          "todayChange": NaN
+        },
+        {
+          "symbol": "3665",
+          "name": "貿聯-KY",
+          "weight": 4.16,
+          "shares": 44,
+          "weightChange": 0.01,
+          "sharesChange": 0,
+          "sharesChangePercent": 0.0,
+          "isNew": false,
+          "todayChange": NaN
+        }
+      ],
+      "00982A": [
+        {
+          "symbol": "2454",
+          "name": "聯發科",
+          "weight": 9.19,
+          "shares": 957,
+          "weightChange": 0.12,
+          "sharesChange": 0,
+          "sharesChangePercent": 0.0,
+          "isNew": false,
+          "todayChange": NaN
+        },
+        {
+          "symbol": "2330",
+          "name": "台積電",
+          "weight": 8.82,
+          "shares": 1609,
+          "weightChange": -0.22,
+          "sharesChange": 0,
+          "sharesChangePercent": 0.0,
+          "isNew": false,
+          "todayChange": NaN
+        },
+        {
+          "symbol": "3105",
+          "name": "穩懋",
+          "weight": 8.29,
+          "shares": 7059,
+          "weightChange": 0.21,
+          "sharesChange": 0,
+          "sharesChangePercent": 0.0,
+          "isNew": false,
+          "todayChange": NaN
+        },
+        {
+          "symbol": "6531",
+          "name": "愛普*",
+          "weight": 6.14,
+          "shares": 4637,
+          "weightChange": -0.06,
+          "sharesChange": 0,
+          "sharesChangePercent": 0.0,
+          "isNew": false,
+          "todayChange": NaN
+        },
+        {
+          "symbol": "6139",
+          "name": "亞翔",
+          "weight": 6.04,
+          "shares": 4018,
+          "weightChange": -0.14,
+          "sharesChange": 0,
+          "sharesChangePercent": 0.0,
+          "isNew": false,
+          "todayChange": NaN
+        },
+        {
+          "symbol": "3491",
+          "name": "昇達科",
+          "weight": 5.2,
+          "shares": 1330,
+          "weightChange": 0.13,
+          "sharesChange": 0,
+          "sharesChangePercent": 0.0,
+          "isNew": false,
+          "todayChange": NaN
+        },
+        {
+          "symbol": "2383",
+          "name": "台光電",
+          "weight": 3.52,
+          "shares": 369,
+          "weightChange": 0.09,
+          "sharesChange": 0,
+          "sharesChangePercent": 0.0,
+          "isNew": false,
+          "todayChange": NaN
+        },
+        {
+          "symbol": "3017",
+          "name": "奇鋐",
+          "weight": 3.41,
+          "shares": 470,
+          "weightChange": 0.01,
+          "sharesChange": 0,
+          "sharesChangePercent": 0.0,
+          "isNew": false,
+          "todayChange": NaN
+        },
+        {
+          "symbol": "6223",
+          "name": "旺矽",
+          "weight": 3.13,
+          "shares": 301,
+          "weightChange": 0.08,
+          "sharesChange": 0,
+          "sharesChangePercent": 0.0,
+          "isNew": false,
+          "todayChange": NaN
+        },
+        {
+          "symbol": "3008",
+          "name": "大立光",
+          "weight": 2.98,
+          "shares": 270,
+          "weightChange": 0.03,
+          "sharesChange": 0,
+          "sharesChangePercent": 0.0,
+          "isNew": false,
+          "todayChange": NaN
+        }
+      ],
+      "00985A": [
+        {
+          "symbol": "2330",
+          "name": "台積電",
+          "weight": 13.49,
+          "shares": 1583,
+          "weightChange": -0.21,
+          "sharesChange": 0,
+          "sharesChangePercent": 0.0,
+          "isNew": false,
+          "todayChange": NaN
+        },
+        {
+          "symbol": "2308",
+          "name": "台達電",
+          "weight": 4.03,
+          "shares": 926,
+          "weightChange": -0.1,
+          "sharesChange": 0,
+          "sharesChangePercent": 0.0,
+          "isNew": false,
+          "todayChange": NaN
+        },
+        {
+          "symbol": "6669",
+          "name": "緯穎",
+          "weight": 3.57,
+          "shares": 551,
+          "weightChange": -0.08,
+          "sharesChange": 0,
+          "sharesChangePercent": 0.0,
+          "isNew": false,
+          "todayChange": NaN
+        },
+        {
+          "symbol": "2383",
+          "name": "台光電",
+          "weight": 3.5,
+          "shares": 236,
+          "weightChange": 0.12,
+          "sharesChange": 0,
+          "sharesChangePercent": 0.0,
+          "isNew": false,
+          "todayChange": NaN
+        },
+        {
+          "symbol": "3711",
+          "name": "日月光投控",
+          "weight": 3.49,
+          "shares": 1659,
+          "weightChange": null,
+          "sharesChange": null,
+          "sharesChangePercent": null,
+          "isNew": true,
+          "todayChange": NaN
+        },
+        {
+          "symbol": "3036",
+          "name": "文曄",
+          "weight": 3.13,
+          "shares": 4791,
+          "weightChange": -0.16,
+          "sharesChange": 0,
+          "sharesChangePercent": 0.0,
+          "isNew": false,
+          "todayChange": NaN
+        },
+        {
+          "symbol": "3037",
+          "name": "欣興",
+          "weight": 3.13,
+          "shares": 1180,
+          "weightChange": 0.1,
+          "sharesChange": 0,
+          "sharesChangePercent": 0.0,
+          "isNew": false,
+          "todayChange": NaN
+        },
+        {
+          "symbol": "6442",
+          "name": "光聖",
+          "weight": 3.04,
+          "shares": 781,
+          "weightChange": null,
+          "sharesChange": null,
+          "sharesChangePercent": null,
+          "isNew": true,
+          "todayChange": NaN
+        },
+        {
+          "symbol": "7769",
+          "name": "鴻勁",
+          "weight": 2.96,
+          "shares": 236,
+          "weightChange": 0.1,
+          "sharesChange": 0,
+          "sharesChangePercent": 0.0,
+          "isNew": false,
+          "todayChange": NaN
+        },
+        {
+          "symbol": "2059",
+          "name": "川湖",
+          "weight": 2.93,
+          "shares": 103,
+          "weightChange": 0.06,
+          "sharesChange": 0,
+          "sharesChangePercent": 0.0,
+          "isNew": false,
+          "todayChange": NaN
+        }
+      ],
+      "00980A": [
+        {
+          "symbol": "2330",
+          "name": "台積電",
+          "weight": 10.37,
+          "shares": 753,
+          "weightChange": -0.16,
+          "sharesChange": 0,
+          "sharesChangePercent": 0.0,
+          "isNew": false,
+          "todayChange": NaN
+        },
+        {
+          "symbol": "2454",
+          "name": "聯發科",
+          "weight": 6.39,
+          "shares": 265,
+          "weightChange": 0.13,
+          "sharesChange": 0,
+          "sharesChangePercent": 0.0,
+          "isNew": false,
+          "todayChange": NaN
+        },
+        {
+          "symbol": "2383",
+          "name": "台光電",
+          "weight": 5.58,
+          "shares": 233,
+          "weightChange": 0.19,
+          "sharesChange": 0,
+          "sharesChangePercent": 0.0,
+          "isNew": false,
+          "todayChange": NaN
+        },
+        {
+          "symbol": "1303",
+          "name": "南亞",
+          "weight": 4.54,
+          "shares": 2900,
+          "weightChange": 0.06,
+          "sharesChange": 0,
+          "sharesChangePercent": 0.0,
+          "isNew": false,
+          "todayChange": NaN
+        },
+        {
+          "symbol": "2059",
+          "name": "川湖",
+          "weight": 3.86,
+          "shares": 84,
+          "weightChange": 0.07,
+          "sharesChange": 0,
+          "sharesChangePercent": 0.0,
+          "isNew": false,
+          "todayChange": NaN
+        },
+        {
+          "symbol": "3653",
+          "name": "健策",
+          "weight": 3.02,
+          "shares": 96,
+          "weightChange": 0.01,
+          "sharesChange": 0,
+          "sharesChangePercent": 0.0,
+          "isNew": false,
+          "todayChange": NaN
+        },
+        {
+          "symbol": "台灣證交所加權股價指數(FITXN12.TF)",
+          "name": "台灣證交所加權股價指數(FITXN12.TF)",
+          "weight": 2.99,
+          "shares": 0,
+          "weightChange": -0.04,
+          "sharesChange": 0,
+          "sharesChangePercent": 0.0,
+          "isNew": false,
+          "todayChange": null
+        },
+        {
+          "symbol": "2317",
+          "name": "鴻海",
+          "weight": 2.9,
+          "shares": 2108,
+          "weightChange": -0.06,
+          "sharesChange": 0,
+          "sharesChangePercent": 0.0,
+          "isNew": false,
+          "todayChange": NaN
+        },
+        {
+          "symbol": "3017",
+          "name": "奇鋐",
+          "weight": 2.86,
+          "shares": 157,
+          "weightChange": 0.03,
+          "sharesChange": 0,
+          "sharesChangePercent": 0.0,
+          "isNew": false,
+          "todayChange": NaN
+        },
+        {
+          "symbol": "2308",
+          "name": "台達電",
+          "weight": 2.84,
+          "shares": 404,
+          "weightChange": -0.08,
+          "sharesChange": 0,
+          "sharesChangePercent": 0.0,
+          "isNew": false,
+          "todayChange": NaN
+        }
+      ],
+      "00984A": [
+        {
+          "symbol": "3017",
+          "name": "奇鋐",
+          "weight": 3.97,
+          "shares": 120,
+          "weightChange": 0.08,
+          "sharesChange": 0,
+          "sharesChangePercent": 0.0,
+          "isNew": false,
+          "todayChange": NaN
+        },
+        {
+          "symbol": "6505",
+          "name": "台塑化",
+          "weight": 3.68,
+          "shares": 3730,
+          "weightChange": -0.04,
+          "sharesChange": 0,
+          "sharesChangePercent": 0.0,
+          "isNew": false,
+          "todayChange": NaN
+        },
+        {
+          "symbol": "1303",
+          "name": "南亞",
+          "weight": 3.26,
+          "shares": 1151,
+          "weightChange": 0.05,
+          "sharesChange": 0,
+          "sharesChangePercent": 0.0,
+          "isNew": false,
+          "todayChange": NaN
+        },
+        {
+          "symbol": "2603",
+          "name": "長榮",
+          "weight": 2.8,
+          "shares": 1003,
+          "weightChange": -0.09,
+          "sharesChange": 0,
+          "sharesChangePercent": 0.0,
+          "isNew": false,
+          "todayChange": NaN
+        },
+        {
+          "symbol": "2059",
+          "name": "川湖",
+          "weight": 2.5,
+          "shares": 30,
+          "weightChange": 0.06,
+          "sharesChange": 0,
+          "sharesChangePercent": 0.0,
+          "isNew": false,
+          "todayChange": NaN
+        },
+        {
+          "symbol": "2395",
+          "name": "研華",
+          "weight": 2.43,
+          "shares": 360,
+          "weightChange": -0.07,
+          "sharesChange": 0,
+          "sharesChangePercent": 0.0,
+          "isNew": false,
+          "todayChange": NaN
+        },
+        {
+          "symbol": "1326",
+          "name": "台化",
+          "weight": 2.37,
+          "shares": 3306,
+          "weightChange": -0.01,
+          "sharesChange": 0,
+          "sharesChangePercent": 0.0,
+          "isNew": false,
+          "todayChange": NaN
+        },
+        {
+          "symbol": "2330",
+          "name": "台積電",
+          "weight": 2.32,
+          "shares": 93,
+          "weightChange": -0.02,
+          "sharesChange": 0,
+          "sharesChangePercent": 0.0,
+          "isNew": false,
+          "todayChange": NaN
+        },
+        {
+          "symbol": "3711",
+          "name": "日月光投控",
+          "weight": 2.31,
+          "shares": 374,
+          "weightChange": 0.09,
+          "sharesChange": 0,
+          "sharesChangePercent": 0.0,
+          "isNew": false,
+          "todayChange": NaN
+        },
+        {
+          "symbol": "2408",
+          "name": "南亞科",
+          "weight": 2.29,
+          "shares": 619,
+          "weightChange": 0.09,
+          "sharesChange": 0,
+          "sharesChangePercent": 0.0,
+          "isNew": false,
+          "todayChange": NaN
+        }
+      ],
+      "00403A": [
+        {
+          "symbol": "2330",
+          "name": "台積電",
+          "weight": 15.92,
+          "shares": 8750,
+          "weightChange": -0.12,
+          "sharesChange": 0,
+          "sharesChangePercent": 0.0,
+          "isNew": false,
+          "todayChange": NaN
+        },
+        {
+          "symbol": "3017",
+          "name": "奇鋐",
+          "weight": 6.82,
+          "shares": 2830,
+          "weightChange": 0.26,
+          "sharesChange": 50,
+          "sharesChangePercent": 1.8,
+          "isNew": false,
+          "todayChange": NaN
+        },
+        {
+          "symbol": "2454",
+          "name": "聯發科",
+          "weight": 6.38,
+          "shares": 2000,
+          "weightChange": 0.34,
+          "sharesChange": 50,
+          "sharesChangePercent": 2.56,
+          "isNew": false,
+          "todayChange": NaN
+        },
+        {
+          "symbol": "3653",
+          "name": "健策",
+          "weight": 4.28,
+          "shares": 1030,
+          "weightChange": 0.05,
+          "sharesChange": 0,
+          "sharesChangePercent": 0.0,
+          "isNew": false,
+          "todayChange": NaN
+        },
+        {
+          "symbol": "3037",
+          "name": "欣興",
+          "weight": 4.08,
+          "shares": 7200,
+          "weightChange": 0.17,
+          "sharesChange": 0,
+          "sharesChangePercent": 0.0,
+          "isNew": false,
+          "todayChange": NaN
+        },
+        {
+          "symbol": "2383",
+          "name": "台光電",
+          "weight": 3.98,
+          "shares": 1256,
+          "weightChange": 0.34,
+          "sharesChange": 56,
+          "sharesChangePercent": 4.67,
+          "isNew": false,
+          "todayChange": NaN
+        },
+        {
+          "symbol": "3443",
+          "name": "創意",
+          "weight": 3.57,
+          "shares": 800,
+          "weightChange": 0.14,
+          "sharesChange": 0,
+          "sharesChangePercent": 0.0,
+          "isNew": false,
+          "todayChange": NaN
+        },
+        {
+          "symbol": "6223",
+          "name": "旺矽",
+          "weight": 3.21,
+          "shares": 930,
+          "weightChange": 0.14,
+          "sharesChange": 0,
+          "sharesChangePercent": 0.0,
+          "isNew": false,
+          "todayChange": NaN
+        },
+        {
+          "symbol": "1303",
+          "name": "南亞",
+          "weight": 3.12,
+          "shares": 15100,
+          "weightChange": 0.06,
+          "sharesChange": 0,
+          "sharesChangePercent": 0.0,
+          "isNew": false,
+          "todayChange": NaN
+        },
+        {
+          "symbol": "6669",
+          "name": "緯穎",
+          "weight": 2.7,
+          "shares": 1950,
+          "weightChange": 0.02,
+          "sharesChange": 40,
+          "sharesChangePercent": 2.09,
           "isNew": false,
           "todayChange": NaN
         }

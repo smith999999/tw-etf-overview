@@ -1,19 +1,19 @@
 {
-  "updateTime": "2026-11-27T18:20:24.370683",
+  "updateTime": "2026-11-30T21:34:09.498065",
   "data": {
     "0050": {
-      "nav": 92.72,
-      "price": 92.4,
+      "nav": 97.19,
+      "price": 96.9,
       "returns": {
-        "threeMonth": NaN,
-        "sixMonth": NaN,
-        "oneYear": NaN,
-        "threeYear": NaN
+        "threeMonth": -8.8,
+        "sixMonth": -7.51,
+        "oneYear": 60.76,
+        "threeYear": 216.16
       }
     },
     "006208": {
-      "nav": 208.61,
-      "price": 208.0,
+      "nav": 218.68,
+      "price": 217.35,
       "returns": {
         "threeMonth": NaN,
         "sixMonth": NaN,
@@ -22,28 +22,28 @@
       }
     },
     "0051": {
-      "nav": 113.12,
-      "price": 114.0,
+      "nav": 117.83,
+      "price": 117.7,
       "returns": {
-        "threeMonth": NaN,
-        "sixMonth": NaN,
-        "oneYear": NaN,
-        "threeYear": NaN
+        "threeMonth": -15.46,
+        "sixMonth": -13.76,
+        "oneYear": 36.73,
+        "threeYear": 85.56
       }
     },
     "0052": {
-      "nav": 53.66,
-      "price": 53.45,
+      "nav": 56.47,
+      "price": 56.0,
       "returns": {
-        "threeMonth": NaN,
-        "sixMonth": NaN,
-        "oneYear": NaN,
-        "threeYear": NaN
+        "threeMonth": -9.46,
+        "sixMonth": -8.94,
+        "oneYear": 62.26,
+        "threeYear": 228.99
       }
     },
     "0056": {
-      "nav": 46.97,
-      "price": 46.97,
+      "nav": 48.47,
+      "price": 48.19,
       "returns": {
         "threeMonth": NaN,
         "sixMonth": NaN,
@@ -52,88 +52,88 @@
       }
     },
     "00878": {
-      "nav": 29.22,
-      "price": 29.26,
+      "nav": 29.94,
+      "price": 29.84,
       "returns": {
-        "threeMonth": NaN,
-        "sixMonth": NaN,
-        "oneYear": NaN,
-        "threeYear": NaN
+        "threeMonth": -6.46,
+        "sixMonth": 4.01,
+        "oneYear": 59.9,
+        "threeYear": 92.22
       }
     },
     "00919": {
-      "nav": 28.73,
-      "price": 28.72,
+      "nav": 29.05,
+      "price": 28.92,
       "returns": {
-        "threeMonth": NaN,
-        "sixMonth": NaN,
-        "oneYear": NaN,
-        "threeYear": NaN
+        "threeMonth": -6.37,
+        "sixMonth": 6.63,
+        "oneYear": 52.79,
+        "threeYear": 89.72
       }
     },
     "00929": {
-      "nav": 22.9,
-      "price": 22.89,
+      "nav": 23.48,
+      "price": 23.45,
       "returns": {
-        "threeMonth": NaN,
-        "sixMonth": NaN,
-        "oneYear": NaN,
-        "threeYear": NaN
+        "threeMonth": -16.07,
+        "sixMonth": -16.2,
+        "oneYear": 48.61,
+        "threeYear": 64.18
       }
     },
     "00940": {
-      "nav": 11.3,
-      "price": 11.27,
+      "nav": 11.62,
+      "price": 11.54,
       "returns": {
-        "threeMonth": NaN,
-        "sixMonth": NaN,
-        "oneYear": NaN,
+        "threeMonth": -8.49,
+        "sixMonth": -1.18,
+        "oneYear": 31.59,
         "threeYear": null
       }
     },
     "00939": {
-      "nav": 21.81,
-      "price": 21.68,
+      "nav": 22.15,
+      "price": 22.18,
       "returns": {
-        "threeMonth": NaN,
-        "sixMonth": NaN,
-        "oneYear": NaN,
+        "threeMonth": -2.67,
+        "sixMonth": 12.91,
+        "oneYear": 69.36,
         "threeYear": null
       }
     },
     "00713": {
-      "nav": 59.59,
-      "price": 59.75,
+      "nav": 60.13,
+      "price": 60.0,
       "returns": {
-        "threeMonth": NaN,
-        "sixMonth": NaN,
-        "oneYear": NaN,
-        "threeYear": NaN
+        "threeMonth": -1.17,
+        "sixMonth": 9.96,
+        "oneYear": 27.81,
+        "threeYear": 53.61
       }
     },
     "00850": {
-      "nav": 76.77,
-      "price": 76.5,
+      "nav": 80.42,
+      "price": 80.0,
       "returns": {
-        "threeMonth": NaN,
-        "sixMonth": NaN,
-        "oneYear": NaN,
-        "threeYear": NaN
+        "threeMonth": -10.92,
+        "sixMonth": -8.2,
+        "oneYear": 57.76,
+        "threeYear": 173.62
       }
     },
     "00881": {
-      "nav": 40.73,
-      "price": 40.64,
+      "nav": 42.93,
+      "price": 42.99,
       "returns": {
-        "threeMonth": NaN,
-        "sixMonth": NaN,
-        "oneYear": NaN,
-        "threeYear": NaN
+        "threeMonth": -13.29,
+        "sixMonth": -14.57,
+        "oneYear": 63.58,
+        "threeYear": 228.15
       }
     },
     "00946": {
-      "nav": 13.26,
-      "price": 13.21,
+      "nav": 13.34,
+      "price": 13.3,
       "returns": {
         "threeMonth": NaN,
         "sixMonth": NaN,
@@ -142,8 +142,8 @@
       }
     },
     "00944": {
-      "nav": 18.67,
-      "price": 18.64,
+      "nav": 18.97,
+      "price": 18.88,
       "returns": {
         "threeMonth": NaN,
         "sixMonth": NaN,
@@ -152,18 +152,28 @@
       }
     },
     "00947": {
-      "nav": 26.29,
-      "price": 26.17,
+      "nav": 28.25,
+      "price": 28.5,
       "returns": {
-        "threeMonth": NaN,
-        "sixMonth": NaN,
-        "oneYear": NaN,
+        "threeMonth": -20.55,
+        "sixMonth": -21.74,
+        "oneYear": 74.53,
         "threeYear": null
       }
     },
     "00981A": {
-      "nav": 21.69,
-      "price": 21.58,
+      "nav": 23.05,
+      "price": 23.04,
+      "returns": {
+        "threeMonth": -19.88,
+        "sixMonth": -23.79,
+        "oneYear": 54.48,
+        "threeYear": null
+      }
+    },
+    "00991A": {
+      "nav": 13.22,
+      "price": 13.25,
       "returns": {
         "threeMonth": NaN,
         "sixMonth": NaN,
@@ -171,73 +181,63 @@
         "threeYear": null
       }
     },
-    "00991A": {
-      "nav": 12.35,
-      "price": 12.32,
-      "returns": {
-        "threeMonth": NaN,
-        "sixMonth": NaN,
-        "oneYear": null,
-        "threeYear": null
-      }
-    },
     "00992A": {
-      "nav": 12.33,
-      "price": 12.39,
+      "nav": 13.26,
+      "price": 13.33,
       "returns": {
-        "threeMonth": NaN,
-        "sixMonth": NaN,
+        "threeMonth": -24.17,
+        "sixMonth": -21.74,
         "oneYear": null,
         "threeYear": null
       }
     },
     "00987A": {
-      "nav": 11.71,
-      "price": 11.72,
+      "nav": 12.69,
+      "price": 12.73,
       "returns": {
-        "threeMonth": NaN,
-        "sixMonth": NaN,
+        "threeMonth": -23.41,
+        "sixMonth": -28.88,
         "oneYear": null,
         "threeYear": null
       }
     },
     "00982A": {
-      "nav": 15.77,
-      "price": 15.76,
+      "nav": 16.89,
+      "price": 16.89,
       "returns": {
-        "threeMonth": NaN,
-        "sixMonth": NaN,
-        "oneYear": NaN,
+        "threeMonth": -21.13,
+        "sixMonth": -25.41,
+        "oneYear": 41.19,
         "threeYear": null
       }
     },
     "00985A": {
-      "nav": 16.91,
-      "price": 16.84,
+      "nav": 17.96,
+      "price": 18.0,
       "returns": {
-        "threeMonth": NaN,
-        "sixMonth": NaN,
-        "oneYear": NaN,
+        "threeMonth": -13.65,
+        "sixMonth": -10.41,
+        "oneYear": 56.74,
         "threeYear": null
       }
     },
     "00980A": {
-      "nav": 17.73,
-      "price": 17.7,
+      "nav": 18.84,
+      "price": 18.8,
       "returns": {
-        "threeMonth": NaN,
-        "sixMonth": NaN,
-        "oneYear": NaN,
+        "threeMonth": -21.26,
+        "sixMonth": -18.36,
+        "oneYear": 43.36,
         "threeYear": null
       }
     },
     "00984A": {
-      "nav": 11.86,
-      "price": 11.86,
+      "nav": 12.52,
+      "price": 12.5,
       "returns": {
-        "threeMonth": NaN,
-        "sixMonth": NaN,
-        "oneYear": NaN,
+        "threeMonth": -17.85,
+        "sixMonth": -18.21,
+        "oneYear": 31.0,
         "threeYear": null
       }
     },
@@ -245,8 +245,8 @@
       "nav": 9.63,
       "price": 9.66,
       "returns": {
-        "threeMonth": NaN,
-        "sixMonth": NaN,
+        "threeMonth": -18.59,
+        "sixMonth": -22.24,
         "oneYear": null,
         "threeYear": null
       }
