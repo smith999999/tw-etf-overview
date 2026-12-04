@@ -978,7 +978,7 @@
   {
     "time": "2024-06-07",
     "open": 83.91,
-    "high": 84.19,
+    "high": 84.18,
     "low": 83.46,
     "close": 83.73,
     "volume": 488000
@@ -5813,6 +5813,14 @@
     "high": 210.0,
     "low": 198.0,
     "close": 209.5,
-    "volume": 1999662
+    "volume": 1960592
+  },
+  {
+    "time": "2026-12-04",
+    "open": NaN,
+    "high": NaN,
+    "low": NaN,
+    "close": NaN,
+    "volume": 2261296
   }
 ]
