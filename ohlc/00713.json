@@ -5800,11 +5800,19 @@
     "volume": 3420727
   },
   {
+    "time": "2026-12-15",
+    "open": 58.75,
+    "high": 58.8,
+    "low": 58.35,
+    "close": 58.45,
+    "volume": 3659514
+  },
+  {
     "time": "2026-12-16",
-    "open": 58.25,
-    "high": 58.25,
-    "low": 57.5,
-    "close": 58.2,
-    "volume": 3700428
+    "open": NaN,
+    "high": NaN,
+    "low": NaN,
+    "close": NaN,
+    "volume": 5238417
   }
 ]
