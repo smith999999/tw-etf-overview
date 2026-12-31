@@ -5793,10 +5793,18 @@
   },
   {
     "time": "2026-12-30",
+    "open": 46.05,
+    "high": 47.75,
+    "low": 45.95,
+    "close": 47.5,
+    "volume": 20040103
+  },
+  {
+    "time": "2026-12-31",
     "open": NaN,
     "high": NaN,
     "low": NaN,
     "close": NaN,
-    "volume": 20132323
+    "volume": 55734579
   }
 ]
